@@ -330,11 +330,20 @@ IST = {"abierta": ("ok", "Abierta"), "proxima": ("warn", "Abre pronto"), "contin
 def icard(o):
     cid = o["id"]
     is_new = is_new_card(o)
-    dl_iso = extract_iso_date(o["deadline"], o.get("dl_sort", ""))
-    cl, lab = IST[o["status"]]
+    status = o["status"]
+    if status == "continua":
+        dl_iso = ""
+        dl_kind = ""
+    elif status == "proxima":
+        dl_iso = extract_iso_date(o["deadline"], o.get("dl_sort", ""))
+        dl_kind = "open" if dl_iso else ""
+    else:
+        dl_iso = extract_iso_date(o["deadline"], o.get("dl_sort", ""))
+        dl_kind = "close" if dl_iso else ""
+    cl, lab = IST[status]
     flag = CTRY[o["country"]].split(" ")[0]
     new_badge = '<span class="badge newb">🆕 Nueva esta semana</span>' if is_new else ""
-    dl_badge = f'<span class="badge dl-live" data-dl="{H(dl_iso)}"></span>' if dl_iso else ""
+    dl_badge = f'<span class="badge dl-live" data-dl="{H(dl_iso)}" data-dl-kind="{H(dl_kind)}"></span>' if dl_iso else ""
     default_lang = "fr" if o["country"] == "FR" and o["id"] != "iter" and o["id"] != "oecd-nea" else "en"
 
     extra_btns = [
@@ -344,11 +353,13 @@ def icard(o):
         f'data-why="{H(o["why"])}" data-url="{H(o["url"])}">✉️ Plantilla contacto / carta</button>'
     ]
     if dl_iso:
+        ics_prefix = "Apertura solicitudes" if dl_kind == "open" else "Plazo internacional"
+        ics_lbl = "📅 Recordar apertura" if dl_kind == "open" else "📅 Añadir al calendario"
         extra_btns.append(
             f'<button type="button" class="act-btn ics-btn" '
-            f'data-title="Plazo internacional: {H(o["org"])} – {H(o["title"])}" '
+            f'data-title="{ics_prefix}: {H(o["org"])} – {H(o["title"])}" '
             f'data-date="{H(dl_iso)}" data-url="{H(o["url"])}" '
-            f'data-desc="{H(o["why"])}">📅 Añadir al calendario</button>'
+            f'data-desc="{H(o["why"])}">{ics_lbl}</button>'
         )
     actions_html = f'<div class="card-actions">{"".join(extra_btns)}</div>'
 
@@ -445,6 +456,8 @@ for o in opps:
             "url": f"#card-{o['id']}",
         })
 for o in intl:
+    if o["status"] == "continua":
+        continue
     iso = extract_iso_date(o["deadline"], o.get("dl_sort", ""))
     if iso:
         all_deadlines.append({
@@ -452,6 +465,7 @@ for o in intl:
             "org": o["org"],
             "title": o["title"],
             "date": iso,
+            "kind": "open" if o["status"] == "proxima" else "close",
             "label": o["deadline"],
             "scope": "Internacional",
             "caveat": o["country_label"],
@@ -496,6 +510,7 @@ page = f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name
 .alert-box{{margin:18px 0 0;display:grid;gap:10px}}
 .alert{{background:#fef2f2;border:1px solid #fecaca;color:#7f1d1d;border-radius:14px;padding:13px 16px;font-size:14px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}}
 .alert.amber{{background:#fffbeb;border-color:#fde68a;color:#78350f}}
+.alert.info{{background:#eff6ff;border-color:#bfdbfe;color:#1e3a8a}}
 .alert a{{color:inherit;font-weight:700;text-decoration:underline}}
 
 /* Panel de Novedades de la semana */
@@ -794,10 +809,21 @@ function initDeadlines() {{
   document.querySelectorAll(".dl-live[data-dl]").forEach(b => {{
     const iso = b.dataset.dl;
     if (!iso) return;
+    const kind = b.dataset.dlKind || "close";
     const [y, m, d] = iso.split("-").map(Number);
     const target = new Date(y, m - 1, d);
     const diff = Math.round((target - today) / 86400000);
     b.classList.remove("dl-red", "dl-amber", "dl-ok", "dl-past");
+    if (kind === "open") {{
+      if (diff <= 0) {{
+        b.textContent = "🟢 Ya debería estar abierta (comprobar)";
+        b.classList.add("dl-ok");
+      }} else {{
+        b.textContent = `🟢 Abre aprox. en ${{diff}} d`;
+        b.classList.add("dl-ok");
+      }}
+      return;
+    }}
     if (diff < 0) {{
       b.textContent = "Plazo cerrado";
       b.classList.add("dl-past");
@@ -826,9 +852,13 @@ function initDeadlines() {{
   }}).filter(x => x.diff >= 0 && x.diff <= 21).sort((a, b) => a.diff - b.diff);
 
   alertBox.innerHTML = upcoming.map(u => {{
-    const when = u.diff === 0 ? "cierra <strong>HOY</strong>" : `cierra en <strong>${{u.diff}} días</strong> (${{u.date.split("-").reverse().join("/")}})`;
-    const cls = u.diff <= 5 ? "alert" : "alert amber";
-    const icon = u.diff <= 5 ? "⏰" : "📅";
+    const isOpen = u.kind === "open";
+    const dStr = u.date.split("-").reverse().join("/");
+    const when = isOpen
+      ? (u.diff === 0 ? "abre aprox. <strong>HOY</strong>" : `abre aprox. en <strong>${{u.diff}} días</strong> (hacia el ${{dStr}})`)
+      : (u.diff === 0 ? "cierra <strong>HOY</strong>" : `cierra en <strong>${{u.diff}} días</strong> (${{dStr}})`);
+    const cls = isOpen ? "alert info" : (u.diff <= 5 ? "alert" : "alert amber");
+    const icon = isOpen ? "🟢" : (u.diff <= 5 ? "⏰" : "📅");
     return `<div class="${{cls}}"><span>${{icon}} <strong>[${{u.scope}}] ${{u.org}}</strong> — ${{u.title}} ${{when}} · <small>${{u.caveat}}</small></span><a href="${{u.url}}">Ver ficha →</a></div>`;
   }}).join("");
 }}

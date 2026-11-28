@@ -52,47 +52,49 @@ La semana 48 de 2026 (la del 25/11) no hizo el carril 0: hizo un pase de huecos.
 
 ## Cómo buscar
 
-En LinkedIn: prácticas, becario o beca, más energía, nuclear, baterías, hidrógeno, I+D o radioquímica, ubicación Madrid, último mes, tipo internship. Unas 15 fichas relevantes o hasta el primer 429. Luego pasa a portales de empresa.
+Para ahorrar tokens, **abre siempre primero el enlace directo del portal listado abajo** en lugar de buscar en Google dónde está la página de empleo de cada empresa.
 
-En Talentoteca (`https://www.talentoteca.es/finder`): Madrid, prácticas, química, energía o nuclear. Abre la ficha. Si pone 35 h, 7 h/día o jornada completa, no va a `opportunities`.
+En LinkedIn (`https://www.linkedin.com/jobs/search/?location=Madrid%2C%20Spain&f_E=1&f_TPR=r2592000`): prácticas, becario o beca, más energía, nuclear, baterías, hidrógeno, I+D o radioquímica, ubicación Madrid, último mes, tipo internship. Unas 15 fichas relevantes o hasta el primer 429. Luego pasa a portales de empresa.
 
-En InfoJobs e Indeed: una búsqueda, «prácticas energía Madrid» y otra «beca I+D química Madrid». Una página de resultados. Si hay captcha, log y fuera.
+En Talentoteca (`https://www.talentoteca.es/finder/`): Madrid, prácticas, química, energía o nuclear. Abre la ficha. Si pone 35 h, 7 h/día o jornada completa, no va a `opportunities`.
 
-Euraxess: Madrid, chemistry o nuclear, research fellow / internship. Sirve sobre todo para contratos de investigación, que casi nunca cumplen las 30 h: van a `radar` si el tema es muy afín.
+En InfoJobs (`https://www.infojobs.net/`) e Indeed (`https://es.indeed.com/`): una búsqueda, «prácticas energía Madrid» y otra «beca I+D química Madrid». Una página de resultados. Si hay captcha o 403, log y fuera.
 
-COIE de la UPM: hace falta la cuenta de Aaron. Si no hay sesión, escríbelo en «No se pudo revisar». No inventes las ofertas de dentro.
+Euraxess (`https://euraxess.ec.europa.eu/jobs/search`): Madrid, chemistry o nuclear, research fellow / internship. Sirve sobre todo para contratos de investigación, que casi nunca cumplen las 30 h: van a `radar` si el tema es muy afín.
+
+COIE de la UPM (`https://www.upm.es/`): hace falta la cuenta de Aaron. Si no hay sesión, escríbelo en «No se pudo revisar». No inventes las ofertas de dentro.
 
 Para una empresa que ya está en el JSON, abre primero el `url` guardado. Solo crea otra ficha si el anuncio es otro puesto.
 
 ## Lista A — energéticas (carril 1)
 
-Prioridad, en este orden. La primera pendiente del log manda sobre el orden.
+Prioridad, en este orden. La primera pendiente del log manda sobre el orden. Ir directo al enlace del ATS para no gastar tokens en búsquedas.
 
-- Repsol. Workday ya enlazado en el JSON. Preguntar siempre por media jornada en Technology Lab, no por data o estrategia.
-- Iberdrola. Alumni y prácticas. El JSON ya tiene el anuncio de 2027.
-- Naturgy. Impulsa y, aparte, generación renovable. El anuncio de data y renewables (Power BI, Databricks, 20–25 h) es otro puesto: perfil de datos, no de química. No lo subas de `radar` salvo que el trabajo real sea de energía química.
-- ACCIONA. Innovación en energía y la beca de I+D en agua. Hay otra de inversiones y estrategia en economía circular: no es laboratorio.
-- Moeve, programa Welcome U. Pendiente del 25/11/2026: varios agregadores describen «Analytical Innovation» en el Centro de Innovación de Madrid para ingeniería química (biomasa, biometano, hidrógeno, Py-GC-MS, remunerada, mínimo 6 meses, presencial). No está en el informe porque no apareció en moeve.com y los agregadores no coinciden en el plazo ni dicen las horas. Entra solo con el enlace oficial y las horas leídas ahí.
-- Endesa / Enel, `https://jobs.enel.com`. El programa SWING visto el 25/11/2026 es de 35 h o 7 h/día (finanzas, terrenos, medio ambiente) e incluye un máster propio. Radar solo si el tema es químico; si no, ni radar.
-- Siemens. WeSTEM ya está en el JSON.
-- Redeia. START suele ser jornada completa y, a menudo, de otras titulaciones.
-- Enagás, Ignis, Sonnedix, Creara. Ya hubo fichas; reabrir el enlace, no duplicar.
-- Segunda tanda, solo si la prioridad cupo en la sesión: Capital Energy, Grenergy, Solaria, Statkraft España, Engie España, EDP España, Fertiberia (hidrógeno), Air Liquide, Carburos Metálicos, Linde, Nippon Gases. Misma criba de horas y de «no es diseño de plantas».
+- Repsol, `https://repsol.wd3.myworkdayjobs.com/en-US/Repsol`. Workday ya enlazado en el JSON. Preguntar siempre por media jornada en Technology Lab, no por data o estrategia.
+- Iberdrola, `https://iberdrola.wd3.myworkdayjobs.com/en-US/Iberdrola`. Alumni y prácticas. El JSON ya tiene el anuncio de 2027.
+- Naturgy, `https://www.naturgy.com/empleo`. Impulsa y, aparte, generación renovable. El anuncio de data y renewables (Power BI, Databricks, 20–25 h) es otro puesto: perfil de datos, no de química. No lo subas de `radar` salvo que el trabajo real sea de energía química.
+- ACCIONA, `https://acciona.wd3.myworkdayjobs.com/ACCIONA_Employment_Channel` y `https://www.acciona.com/es/nuestro-proposito/trabaja-con-nosotros/graduados-becas`. Innovación en energía y la beca de I+D en agua. Hay otra de inversiones y estrategia en economía circular: no es laboratorio.
+- Moeve, `https://www.moeveglobal.com/es/empleo` (programa Welcome U). Pendiente del 25/11/2026: varios agregadores describen «Analytical Innovation» en el Centro de Innovación de Madrid para ingeniería química (biomasa, biometano, hidrógeno, Py-GC-MS, remunerada, mínimo 6 meses, presencial). No está en el informe porque no apareció en moeveglobal.com y los agregadores no coinciden en el plazo ni dicen las horas. Entra solo con el enlace oficial y las horas leídas ahí.
+- Endesa / Enel, `https://jobs.enel.com/en_US/careers`. El programa SWING visto el 25/11/2026 es de 35 h o 7 h/día (finanzas, terrenos, medio ambiente) e incluye un máster propio. Radar solo si el tema es químico; si no, ni radar.
+- Siemens, `https://jobs.siemens.com/en_US/externaljobs` (y Siemens Energy: `https://www.omterra.com/global/en/home/careers/working-with-us.html?sitc=wwsei10002`). WeSTEM ya está en el JSON.
+- Redeia, `https://talento.carrerasenred.com/`. START suele ser jornada completa y, a menudo, de otras titulaciones.
+- Enagás (`https://www.enagas.es/es/conocenos/personas-talento/unete-enagas/`), Ignis (`https://www.ignis.es/`), Sonnedix (`https://www.sonnedix.com/careers`), Creara (`https://www.creara.es/trabaja-con-nosotros/`). Ya hubo fichas; reabrir el enlace, no duplicar.
+- Segunda tanda, solo si la prioridad cupo en la sesión: Capital Energy (`https://capitalenergy.com/trabaja-con-nosotros` y `https://capitalenergyholding.jobs.personio.com/`), Grenergy (`https://grenergy.eu/company/careers/`), Solaria (`https://career.solariaenergia.com/jobs`), Statkraft (`https://www.statkraft.com/careers/`), Engie (`https://jobs.engie.com/`), EDP (`https://jobs.edp.com/`), Fertiberia (`https://www.fertiberia.com/es/unete/`), Air Liquide (`https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer`), Carburos Metálicos (`https://www.carburos.com/careers`), Linde (`https://www.lindecareers.com/`), Nippon Gases (`https://nippongases.csod.com/ux/ats/careersite/1/home?c=nippongases`). Misma criba de horas y de «no es diseño de plantas».
 
 ## Lista B — nuclear y laboratorios (carril 2)
 
 - EAG (Empresarios Agrupados – GHESA), `https://empre.teamtailor.com/`. La beca de estudiantes ya está en el JSON. Vigilar si publican sueldo o si separan el Departamento de Seguridad.
-- Westinghouse Electric Spain (San Sebastián de los Reyes) y Tecnatom.
-- Framatome España (Pozuelo). La de IA que ya está en `radar` era de 35 h.
+- Westinghouse Electric Spain (San Sebastián de los Reyes) y Tecnatom, `https://careers.westinghousenuclear.com/` (web corporativa: `https://www.westinghousenuclear.com/careers`).
+- Framatome España (Pozuelo), `https://framatome-career.talent-soft.com/`. La de IA que ya está en `radar` era de 35 h.
 - ENRESA, `https://www.enresa.es/empleo-trabaja-con-nosotros/`. La práctica de El Cabril de 2026 era de obra civil y ya cerró en julio. Buscar una beca de máster, no reabrir esa.
-- ENUSA.
+- ENUSA, `https://www.enusa.es/trabaja-con-nosotros/`.
 - CSN, `https://www.csn.es/becas`. La última convocatoria colgada es la de 2024 (BOE de abril, cierre en junio). Mirar el BOE en primavera. Mientras no haya extracto nuevo, no hay ficha.
-- CIEMAT (Moncloa). Separar prácticas universitarias de las de FP. Las de FP no entran.
-- CSIC. JAE Intro en `https://sede.csic.gob.es`. Institutos: ICMM, ICP, IQFR, IEM, CENIM. JAE Intro 2026 cerró del 12/03 al 11/04; la de 2027 se espera hacia marzo, sin fecha oficial.
-- IMDEA Energía, IMDEA Materiales (`https://jobs.materials.imdea.org/internship`) e IMDEA Nanociencia. La convocatoria de prácticas de IMDEA Energía 2027 cerró el 07/11/2026; vuelve en otoño.
-- UAM, convocatorias conjuntas de investigación, cada mes: `https://www.uam.es/uam/investigacion/ofertas-empleo`. UPM HRS4R. UC3M, UCM, URJC y UAH.
-- IDAE.
-- Técnicas Reunidas, `https://www.tecnicasreunidas.es/es/empleo/programas-practicas/` y su portal de empleo. IDOM, Sener y GDES. Casi todo es EPC o proceso: radar como mucho, y solo si el texto es nuclear o de I+D, no de tuberías.
+- CIEMAT (Moncloa), `https://www.ciemat.es/ofertas-de-empleo`. Separar prácticas universitarias de las de FP. Las de FP no entran.
+- CSIC, JAE Intro en `https://sede.csic.gob.es/tramites/programa-jae`. Institutos: ICMM, ICP, IQFR, IEM, CENIM. JAE Intro 2026 cerró del 12/03 al 11/04; la de 2027 se espera hacia marzo, sin fecha oficial.
+- IMDEA Energía (`https://jobs.energy.imdea.org/`), IMDEA Materiales (`https://jobs.materials.imdea.org/internship`) e IMDEA Nanociencia (`https://www.nanociencia.imdea.org/es/empleo`). La convocatoria de prácticas de IMDEA Energía 2027 cerró el 07/11/2026; vuelve en otoño.
+- Universidades de Madrid: UAM (`https://www.uam.es/uam/investigacion/ofertas-empleo`, convocatorias conjuntas cada mes), UPM HRS4R (`https://web.upm.es/hrs4r/`), UC3M (`https://www.uc3m.es/empleo/inicio`), UCM (`https://www.ucm.es/investigacion/convocatorias-de-personal-investigador`), URJC (`https://www.urjc.es/i-d-i/servicio-de-investigacion`) y UAH (`https://www.uah.es/es/investigacion/`).
+- IDAE, `https://www.idae.es/conozcanos/recursos-humanos/bolsas-de-trabajo`.
+- Técnicas Reunidas (`https://www.tecnicasreunidas.es/es/empleo/programas-practicas/`), IDOM (`https://www.idom.com/empleos/`), Sener (`https://www.engineering-jobs.sener/jobs`) y GDES (`https://gdes.com/corporate/es/unete-a-nuestro-equipo/`). Casi todo es EPC o proceso: radar como mucho, y solo si el texto es nuclear o de I+D, no de tuberías.
 
 ENS A (Maliaño) queda fuera de Madrid. Una práctica de ciberseguridad que apareció en 2026 no es de este perfil.
 
@@ -101,20 +103,20 @@ ENS A (Maliaño) queda fuera de Madrid. Una práctica de ciberseguridad que apar
 Programas con fecha, en el orden del calendario:
 
 - ITER, `https://www.iter.org/public/jobs/internships`. Ola 1 hasta el 13/12/2026. Ola 2 del 01/03 al 28/03/2027.
-- PSI Summer Student, `https://www.psi.ch/en/summerstudents/activities`. Abre a mediados de diciembre de 2026. Programa central 02/07–20/08/2027.
-- CERN Summer, `https://careers.cern`. Cierra el 21/01/2027 a las 23:59 de Ginebra. El slug de la oferta puede seguir diciendo 2026: lee el título, que es 2027. Inicio ideal 14/06/2027. Hace falta seguir matriculada, no estar en doctorado, y llevar al menos 3 años de carrera.
-- CERN Short Term Internship. Abierta el año entero; el ciclo visto cierra el 01/11/2027.
-- CERN Technical Studentship. Mirar si hay ronda nueva. La 2027-1 cerró el 16/10/2026.
+- PSI Summer Student, `https://www.psi.ch/en/summerstudents/how-to-apply` (y `https://www.psi.ch/en/summerstudents/activities`). **Aún cerrada** (los enlaces de proyectos de la web siguen apuntando a 2026). Abre a mediados de diciembre de 2026 (fecha de cierre 2027 no publicada todavía; en ediciones anteriores suele cerrar a finales de febrero). Programa central 02/07–20/08/2027 (8–12 semanas); resolución esperada en abril de 2027. Portal general de vacantes de PSI: `https://www.psi.ch/en/hr/job-opportunities`.
+- CERN Summer, `https://careers.cern/programmes/summer-studentship/` y `https://careers.cern/jobs/`. Cierra el 21/01/2027 a las 23:59 de Ginebra. El slug de la oferta puede seguir diciendo 2026: lee el título, que es 2027. Inicio ideal 14/06/2027. Hace falta seguir matriculada, no estar en doctorado, y llevar al menos 3 años de carrera.
+- CERN Short Term Internship, `https://careers.cern/programmes/short-term-internship/`. Abierta el año entero; el ciclo visto cierra el 01/11/2027.
+- CERN Technical Studentship, `https://careers.cern/programmes/technical-studentship/`. Mirar si hay ronda nueva. La 2027-1 cerró el 16/10/2026.
 - F4E, `https://fusionforenergy.europa.eu/traineeships/`. La convocatoria 2026-2027 cerró el 12/05/2026 y la web sigue en «applications are now closed». La siguiente, si repite el patrón, cae en primavera. Barcelona 1.400 €/mes.
 - JRC Graduate Trainees, `https://recruitment.jrc.ec.europa.eu/graduate-trainees`. Cerró el 28/10/2026.
 - OCDE, prácticas continuas, `https://www.oecd.org/en/about/careers/internships.html`. La NEA y la IEA están en la lista oficial. 1.000 € por mes completo en París, 1–6 meses, 40 h, tiempo parcial solo como excepción (mínimo 20 h). Hace falta matrícula durante toda la estancia. El proceso tarda hasta unos tres meses.
-- IAEA, `https://www.iaea.org/about/employment/internships`. No hay una convocatoria anual: cada plaza tiene su cierre en el tablón. 1.450 €/mes a jornada completa, 3–12 meses, dos cartas firmadas. Química, materiales y nuclear entran en los campos habituales. No des por buena una plaza que solo citan Impactpool u otra bolsa.
-- SCK CEN, temas de TFM en continuo.
-- EPFL LRS y PSI LNM: no hay convocatoria. Solo se anota el contacto; no se escribe un correo salvo que Aaron lo pida.
-- CEA. Volver a descargar el catálogo DAM y el PDF de IRESNE que están en `international.extra_links`. No reutilices identificadores de oferta del mes pasado: se retiran sin avisar.
-- ASNR, Framatome, EDF (división de combustible y DP2D) y Orano. Andra, sobre todo corrosión y Cigéo.
-- newcleo, Jimmy Energy y Stellaria: solo la web de empleo de cada una. Naarea no se busca: liquidación en 2026 y el proyecto XAMR se abandonó.
-- EUROfusion, Max-Planck-IPP (Garching), KIT y NRG (Petten).
+- IAEA, `https://www.iaea.org/about/employment/internships` y tablón directo de vacantes `https://iaea.taleo.net/careersection/ex/jobsearch.ftl`. No hay una convocatoria anual: cada plaza tiene su cierre en el tablón. 1.450 €/mes a jornada completa, 3–12 meses, dos cartas firmadas. Química, materiales y nuclear entran en los campos habituales. No des por buena una plaza que solo citan Impactpool u otra bolsa.
+- SCK CEN, `https://www.sckcen.be/en/thesis-and-internship-topics` (temas de TFM en continuo).
+- EPFL LRS (`https://www.epfl.ch/labs/lrs/project-proposals-for-students/`) y PSI LNM (`https://www.psi.ch/en/lnm/list-of-master-theses`): no hay convocatoria. Solo se anota el contacto; no se escribe un correo salvo que Aaron lo pida.
+- CEA, `https://www.emploi.cea.fr/`. Volver a descargar el catálogo DAM y el PDF de IRESNE que están en `international.extra_links`. No reutilices identificadores de oferta del mes pasado: se retiran sin avisar.
+- ASNR (`https://asnr-career.talent-soft.com/`), Framatome (`https://framatome-career.talent-soft.com/`), EDF (`https://www.edf.fr/edf-recrute`, división de combustible y DP2D), Orano (`https://jobs.orano.group/en_US/jobs`) y Andra (`https://andra-career.talent-soft.com/`, sobre todo corrosión y Cigéo).
+- newcleo (`https://www.newcleo.com/`), Jimmy Energy (`https://www.welcometothejungle.com/en/companies/jimmy`) y Stellaria (`https://www.welcometothejungle.com/en/companies/stellaria` y `https://www.stellaria.fr/`): solo la web de empleo de cada una. Naarea no se busca: liquidación en 2026 y el proyecto XAMR se abandonó.
+- EUROfusion (`https://euro-fusion.org/programme/training-and-education/`), Max-Planck-IPP Garching (`https://www.ipp.mpg.de/en`), KIT (`https://www.pse.kit.edu/english/karriere/joboffer.php`) y NRG PALLAS Petten (`https://www.werkenbijnrgpallas.nl/`).
 - UKAEA, `https://careers.ukaea.uk/early-careers/`. El graduate de 2027 cerró en octubre de 2026. FOSTER paga a universidades del Reino Unido para que ellas contraten a estudiantes británicos de grado: no es una solicitud desde la UPM.
 
 ## Calendario que sí o sí se comprueba
