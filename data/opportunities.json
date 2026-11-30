@@ -1,5 +1,5 @@
 {
-  "updated": "25/11/2026",
+  "updated": "30/11/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -32,7 +32,7 @@
       "status": "por_confirmar",
       "url": "https://repsol.wd3.myworkdayjobs.com/en-US/Repsol/job/Prcticas-Talent-Energy-2027---Primer-Semestre_84151-1",
       "source": "Portal de empleo de Repsol (Workday)",
-      "verified_on": "2026-11-25",
+      "verified_on": "2026-11-30",
       "first_seen": "2026-11-25"
     },
     {
@@ -57,7 +57,7 @@
       "status": "por_confirmar",
       "url": "https://iberdrola.wd3.myworkdayjobs.com/en-US/Iberdrola/job/XMLNAME------Programa-Prcticas-Alumni-2027_R-35158",
       "source": "Portal de empleo de Iberdrola (Workday)",
-      "verified_on": "2026-11-25",
+      "verified_on": "2026-11-30",
       "first_seen": "2026-11-25"
     },
     {
@@ -96,7 +96,7 @@
       "hours_confirmed": true,
       "pay": "No indicada (Programa de Becas ACCIONA)",
       "pay_confirmed": false,
-      "deadline": "No indicada",
+      "deadline": "15/12/2026 (fecha de fin del anuncio en Workday; el texto no da otro plazo)",
       "start": "6 meses, de enero a junio de 2027",
       "fit": 4,
       "fit_reason": "Pide Ingeniería Química explícitamente; investigación aplicada con plantas piloto, muestreo, análisis fisicoquímico y datos experimentales.",
@@ -106,16 +106,16 @@
         "innovacion"
       ],
       "status": "por_confirmar",
-      "url": "https://www.linkedin.com/jobs/view/4474286262/",
-      "source": "LinkedIn",
-      "verified_on": "2026-11-25",
+      "url": "https://acciona.wd3.myworkdayjobs.com/en-US/ACCIONA_Employment_Channel/job/Madrid/Beca-Apoyo-a-la-Innovacin_20098182",
+      "source": "Portal de empleo de ACCIONA (Workday)",
+      "verified_on": "2026-11-30",
       "first_seen": "2026-11-25"
     },
     {
       "id": "siemens-westem-si",
       "org": "Siemens S.A.",
       "title": "WeSTEM: Prácticas para talento femenino STEM – Digital Industries / Smart Infrastructure",
-      "location": "Madrid",
+      "location": "Tres Cantos (Madrid)",
       "modality": "hibrido",
       "modality_label": "Semipresencial (telepráctica)",
       "hours": "5 h/día (25 h/semana), jornada de mañana",
@@ -134,7 +134,7 @@
       "status": "cumple",
       "url": "https://www.talentoteca.es/finder/details/72902544/westem-practicas-para-talento-femenino-stem-digital-industries-smart-infrastructure",
       "source": "Talentoteca (FUE)",
-      "verified_on": "2026-11-25",
+      "verified_on": "2026-11-30",
       "first_seen": "2026-11-25"
     },
     {
@@ -268,32 +268,6 @@
       "first_seen": "2026-11-25"
     },
     {
-      "id": "uam-baterias-pr14",
-      "org": "Universidad Autónoma de Madrid – Dpto. Física de la Materia Condensada",
-      "title": "Técnico/a de apoyo a la investigación: baterías de ion-Na (PR14/11/2026)",
-      "location": "Facultad de Ciencias, UAM (Cantoblanco)",
-      "modality": "presencial",
-      "modality_label": "Presencial (laboratorio)",
-      "hours": "10 h/semana",
-      "hours_confirmed": true,
-      "pay": "600 €/mes brutos",
-      "pay_confirmed": true,
-      "deadline": "25/11/2026 (cierra HOY)",
-      "start": "01/01/2027 – 31/05/2027",
-      "fit": 3,
-      "fit_reason": "Tema muy afín (electrodos de baterías, caracterización electroquímica, AFM, Raman) y solo 10 h/semana. Sin embargo, exige tener ya el título de Máster y piden perfil de Física.",
-      "caveats": "Solicitud por la Sede Electrónica de la UAM. Solo merece la pena si ya tiene un máster terminado. La UAM publica convocatorias así cada mes, así que conviene vigilar la de diciembre.",
-      "categories": [
-        "almacenamiento",
-        "investigacion"
-      ],
-      "status": "cumple",
-      "url": "https://www.uam.es/uam/investigacion/ofertas-empleo/contrato-conjuntanoviembre2026nacional",
-      "source": "UAM – Ofertas de empleo de investigación (Anexo I, plaza PR14/11/2026)",
-      "verified_on": "2026-11-25",
-      "first_seen": "2026-11-25"
-    },
-    {
       "id": "enertis-testing-lab",
       "org": "Enertis Applus+",
       "title": "Beca Testing – Laboratorio (módulos fotovoltaicos)",
@@ -366,7 +340,7 @@
       "status": "por_confirmar",
       "url": "https://empre.teamtailor.com/jobs/7096801-becarios-as-career-opportunities",
       "source": "Portal de empleo de EAG (Teamtailor)",
-      "verified_on": "2026-11-25",
+      "verified_on": "2026-11-30",
       "first_seen": "2026-11-25"
     }
   ],
@@ -384,22 +358,6 @@
       "why": "Jornada completa (22–25 k€/año), 100 % presencial en Móstoles; exige Máster oficial. Muy afín si se plantea un doctorado.",
       "deadline": "01/12/2026",
       "url": "https://jobs.energy.imdea.org/es/offer/453",
-      "first_seen": "2026-11-25"
-    },
-    {
-      "org": "UPM – ETSI Minas y Energía",
-      "title": "Ayudante de investigación: recuperación de metales y caracterización de materiales (HRS2026/480-398)",
-      "why": "37,5 h/semana y 28.000 €/año; admite Grado en Ingeniería Química (ICP-OES, FTIR, SEM-EDS).",
-      "deadline": "Web 27/11/2026 (el PDF dice 30/11/2026)",
-      "url": "https://web.upm.es/hrs4r/hrs2026480-398-ayudante-de-investigacion-research-assistant",
-      "first_seen": "2026-11-25"
-    },
-    {
-      "org": "CIEMAT",
-      "title": "4 plazas indefinidas (incl. Materiales y Química EUROfusion; materiales de confinamiento de residuos radiactivos)",
-      "why": "Contrato indefinido a jornada completa; perfil con experiencia.",
-      "deadline": "27/11/2026",
-      "url": "https://www.linkedin.com/posts/ciemat_madrid-ciemat-empleop%C3%BAblico-activity-7528023848034885632-EKuZ",
       "first_seen": "2026-11-25"
     },
     {
@@ -437,7 +395,7 @@
     },
     {
       "name": "UAM – Convocatorias conjuntas mensuales",
-      "detail": "En noviembre hubo plazas parciales de 10–20 h/semana. Vigila la convocatoria de diciembre.",
+      "detail": "La conjunta nacional de noviembre cerró el 25/11/2026 y el 30/11 figura «En evaluación». La de diciembre no estaba publicada.",
       "url": "https://www.uam.es/uam/investigacion/ofertas-empleo/contrato-conjuntanoviembre2026nacional"
     },
     {
@@ -505,6 +463,11 @@
     {
       "name": "CSN, ENRESA, CIEMAT, UKAEA, IAEA",
       "detail": "CSN sigue en la convocatoria de becas de 2024. ENRESA no tiene una beca de máster en Madrid abierta. CIEMAT, en lo visto, ofrece prácticas de FP y empleo a jornada completa. UKAEA Graduate 2027 está cerrado. El tablón de la IAEA no se dio por bueno a partir de agregadores.",
+      "status": "parcial"
+    },
+    {
+      "name": "Carril 1 · energéticas de Madrid (30/11/2026)",
+      "detail": "Workday de Repsol, Iberdrola y ACCIONA; Talentoteca (WeSTEM); Teamtailor de EAG; páginas de Moeve, Enagás, Creara y Redeia. Naturgy bloqueó el portal. LinkedIn devolvió 429 al reabrir Creara.",
       "status": "parcial"
     }
   ],
@@ -585,7 +548,7 @@
         "org": "Paul Scherrer Institut (PSI)",
         "title": "Summer Student Programme 2027",
         "location": "Villigen",
-        "deadline": "Aún cerrada: abre a mediados de diciembre de 2026 (fecha de cierre 2027 aún no publicada)",
+        "deadline": "Aún cerrada el 30/11/2026: abre a mediados de diciembre de 2026 (los enlaces siguen en la edición 2026; el cierre de 2027 no está publicado)",
         "dl_sort": "2026-12-15",
         "start": "Programa central: 02/07–20/08/2027",
         "duration": "Normalmente 8–12 semanas",

@@ -2,6 +2,53 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2026-11-30 · carril 1 · semana ISO 49
+
+Plazos hasta el 21/12/2026 y portales de la lista A. La primera pendiente era Moeve.
+
+Aplicar esta semana:
+- ACCIONA (negocio de Agua) — Beca Apoyo a la Innovación, la misma ficha. Workday la mantiene: 6 meses, media jornada o completa, Ingeniería Química, EDAR y vehículo propio. El texto no dice la bolsa. El anuncio acaba el 15/12/2026. El enlace pasa al portal oficial. https://acciona.wd3.myworkdayjobs.com/en-US/ACCIONA_Employment_Channel/job/Madrid/Beca-Apoyo-a-la-Innovacin_20098182
+- Repsol — Talent Energy 2027, primer semestre, sigue en Workday: 500–900 € según jornada y hasta un 40 % en remoto. https://repsol.wd3.myworkdayjobs.com/en-US/Repsol/job/Campus-Repsol-Madrid/Prcticas-Talent-Energy-2027---Primer-Semestre_84151-1
+- Iberdrola — Alumni 2027 sigue en Workday, tiempo parcial, horario de mañana, anuncio hasta el 30/06/2027. El sueldo sigue sin salir. https://iberdrola.wd3.myworkdayjobs.com/en-US/Iberdrola/job/Spain-Madrid/XMLNAME------Programa-Prcticas-Alumni-2027_R-35158
+- Siemens — WeSTEM en Talentoteca sigue: 800 €, 5 h/día de mañana, semipresencial, Tres Cantos. https://www.talentoteca.es/finder/details/72902544/westem-practicas-para-talento-femenino-stem-digital-industries-smart-infrastructure
+- EAG — el anuncio de becarios en Madrid sigue, 25–30 h de mañana. El sueldo no aparece. https://empre.teamtailor.com/jobs/7096801-becarios-as-career-opportunities
+
+Preguntar antes de aplicar:
+- ACCIONA Agua — si la incorporación puede ser solo media jornada y cuál es la bolsa. El anuncio oficial no lo fija.
+- EAG — la remuneración, que el anuncio sigue sin publicar.
+- Iberdrola Alumni — la bolsa, que Workday tampoco publica.
+- Moeve Welcome U — la página de talento joven dice que las prácticas son remuneradas, pero no lista Analytical Innovation ni las horas. No entra. https://www.moeveglobal.com/es/empleo/tu-lugar-en-moeve/talento-joven-programas-para-estudiantes-y-graduados
+
+Radar o largo plazo:
+- IMDEA Energía — la predoctoral de reactores SMR sigue abierta y cierra el 01/12/2026. Jornada completa: se queda en el radar. https://jobs.energy.imdea.org/es/offer/453
+- ITER — la página de internships sigue invitando a solicitar. Hoy no imprime la fecha del 13/12/2026, así que no la cambio. https://www.iter.org/public/jobs/internships
+- PSI Summer 2027 — el 30/11 sigue cerrada. La web dice que 2027 abre a mediados de diciembre y que los enlaces siguen en la edición 2026. https://www.psi.ch/en/summerstudents/how-to-apply
+- CERN Summer — sigue abierta, título 2027, cierra el 21/01/2027 a las 23:59 de Ginebra. El slug de la URL sigue en 2026. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+- Enagás — la web describe becas y un graduate, sin una práctica nueva de química en Madrid con horas. La de asuntos regulatorios no se duplica.
+
+Descartadas:
+- UAM, técnico de baterías de ion-Na (PR14) — plazo del 12/11/2026 al 25/11/2026 y estado «En evaluación». Sale de oportunidades.
+- UPM HRS2026/480-398 — la ficha oficial cierra la inscripción el 27/11/2026. Sale del radar.
+- CIEMAT, plazas con plazo 27/11/2026 — esa fecha ya pasó. Sale del radar. No reabrí el post de LinkedIn.
+- ACCIONA, becas de Madrid en finanzas, fiscalidad, redes, contabilidad y la de Calidad, Medio Ambiente y Sostenibilidad — no son química, energía de I+D ni nuclear.
+- Endesa SWING — el buscador de jobs.enel.com no devolvió el programa. No hay ficha nueva.
+
+No se pudo revisar:
+- Naturgy — el portal de empleo paró en un muro de bot. El enlace guardado de LinkedIn respondió 404 con el cuerpo vacío. No reintenté y dejo la ficha.
+- Creara en LinkedIn — 429. No reintento. La web corporativa no da las horas de la beca de eficiencia.
+- Redeia — el portal solo muestra la cáscara «Becas Campus», sin ofertas en el HTML.
+- Ignis — la home respondió 202 y vino vacía.
+- Sonnedix — la página de careers no lista prácticas en el HTML.
+- Buscador de Siemens — la API de ofertas respondió 404. WeSTEM se leyó en Talentoteca.
+- Tablón SAP de ITER — no salió el listado de la ola 1.
+- InfoJobs, Indeed, Euraxess y COIE — este run es el carril 1, no el 0.
+
+Pendiente para el próximo run:
+- Si Analytical Innovation aparece en jobs.moeveglobal.com con horas leídas ahí, decidir si entra.
+- Quitar del radar la predoctoral de IMDEA si el 01/12/2026 ya ha pasado.
+- El carril 0 (LinkedIn, Talentoteca a fondo, InfoJobs, Indeed, Euraxess, COIE) sigue sin hacerse.
+- La segunda tanda de la lista A (Capital Energy, Grenergy, Solaria y el resto) no cupo.
+
 ## 2026-11-25 · pase de huecos · semana ISO 48
 
 No fue el carril 0. Se revisaron empresas y programas que el informe del mismo día había dejado a medias. El carril 0 (LinkedIn, Talentoteca, InfoJobs, Indeed, Euraxess, COIE) sigue sin hacerse a fondo.
