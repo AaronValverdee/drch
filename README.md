@@ -1,6 +1,4 @@
-# dreachambea
-
-Informe estático de prácticas y becas (Madrid e internacional) para publicarlo con GitHub Pages desde la raíz de `main`.
+# Personalize with your agent this environment for job search and monitoring
 
 ## Archivos
 
