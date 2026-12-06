@@ -2,6 +2,53 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2026-12-06 · carril 1 · semana ISO 49
+
+Sigue siendo la semana 49: el 30/11 ya cubrió la prioridad de la lista A. Esta pasada cierra plazos, lo pendiente del log y la segunda tanda.
+
+Aplicar esta semana:
+- ACCIONA (negocio de Agua) — Beca Apoyo a la Innovación, la misma ficha. Workday la mantiene abierta hasta el 15/12/2026 (quedan 8 días) y la planta sale como ESP - EDAR ARR.CCB II. Sigue siendo media jornada o completa, y el texto no dice la bolsa. https://acciona.wd3.myworkdayjobs.com/en-US/ACCIONA_Employment_Channel/job/Madrid/Beca-Apoyo-a-la-Innovacin_20098182
+- ITER — ola 1 sigue abierta. La página de internships no imprime la fecha, pero las fichas de iter.jobs.hr.cloud.sap cierran el 13/12/2026. Hay 23 temas de ingeniería, simulación y seguridad; el más cercano es neutrónica (INT.27.W1.CID). No hay laboratorio de química. https://www.iter.org/public/jobs/internships
+- CERN Summer — sigue abierta, título 2027, cierra el 21/01/2027 a las 23:59 de Ginebra. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+- CERN Short Term, química y materiales — la ficha oficial sigue con «Apply now» hasta el 01/11/2027 y 1.593 CHF/mes. El enlace pasa de LinkedIn a careers.cern. https://careers.cern/jobs/short-term-internship-2027-chemical-materials-process-engineering/
+
+Preguntar antes de aplicar:
+- ACCIONA Agua — si la incorporación puede ser solo media jornada y cuál es la bolsa. Workday no lo fija.
+- PSI Summer 2027 — todavía no admite solicitudes. La web dice que abre a mediados de diciembre y cierra el 31/01/2027. Las fichas de ingeniería nuclear y de energía redirigen al tablón general. https://www.psi.ch/en/summerstudents/how-to-apply
+
+Radar o largo plazo:
+- PSI Summer 2027 — sigue en próxima. Cierre nuevo: 31/01/2027. Programa central 02/07–20/08/2027.
+- SCK CEN — el catálogo sigue publicado, con residuos, corrosión en un reactor de plomo y radiofarmacia. https://www.sckcen.be/en/thesis-and-internship-topics
+- OCDE — la página de prácticas sigue igual: 1.000 € por mes completo en París, 40 h, y la NEA está en la lista. La comprobación del 31/12 todavía no toca. https://www.oecd.org/en/about/careers/internships.html
+- Statkraft — describe prácticas para estudiantes y un trainee internacional de 16 meses. El HTML no lista una práctica de química en Madrid.
+- Grenergy — el listado embebido solo muestra Grid Engineer.
+
+Descartadas:
+- IMDEA Energía, predoctoral SMR 26.76 TN6 PRE — el registro cerró el 01/12/2026. Sale del radar.
+- Moeve, Analytical Innovation — el RSS oficial de jobs.moeveglobal.com no tiene esa oferta (la búsqueda por Py-GC, biometano e innovación analítica sale vacía). No entra.
+- Moeve Welcome U en Madrid (cumplimiento, pricing, combustibles y HVO, Renewables & Power) — son control, mercados o datos, no laboratorio de química.
+- Solaria — becas de recién graduados, centro de control, compras y contabilidad. Piden titulado o no son química.
+- Engie Madrid — prácticas de compliance, finanzas, informática y ciberseguridad.
+- EDP — la búsqueda no trae una práctica de química en Madrid.
+- Carburos Metálicos / Air Products — en Madrid solo hay conducción de furgoneta y de camión, jornada completa.
+- Capital Energy (Personio) — responsable de parque, portfolio junior y administración de personal.
+
+No se pudo revisar:
+- Naturgy — /empleo redirige a la página de transición justa, sin tablón de ofertas.
+- Air Liquide (Workday) — 429. No reintento.
+- Capital Energy (Workday) — 429. No reintento. Personio sí se leyó.
+- Fertiberia — 403.
+- Nippon Gases — la página de empleo es una cáscara y no salió el listado.
+- Linde — el buscador no listó ofertas en el HTML.
+- IAEA — 403 y el segundo intento agotó el tiempo. No reintento.
+- Informe público — falta `.page-password` en esta máquina. No regeneré `index.html` para no publicarlo en claro ni cambiar la contraseña.
+
+Pendiente para el próximo run:
+- Si el PSI ya admite solicitudes, leer las fichas de ingeniería nuclear y de energía y pasar el estado a abierta.
+- Reabrir el tablón de la IAEA: es de todo el año y esta vez no se pudo leer.
+- Regenerar `index.html` cuando `.page-password` esté en la raíz del repo.
+- En el próximo carril 1, reabrir Naturgy, Air Liquide, el Workday de Capital Energy, Fertiberia, Nippon Gases y Linde. No antes.
+
 ## 2026-11-30 · carril 1 · semana ISO 49
 
 Plazos hasta el 21/12/2026 y portales de la lista A. La primera pendiente era Moeve.
