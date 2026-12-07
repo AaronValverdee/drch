@@ -2,6 +2,47 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2026-12-07 · carril 1 · semana ISO 49
+
+Plazos hasta el 28/12/2026. La primera pendiente era Moeve. También se releyeron los plazos del 05/12 que no habían llegado al repo.
+
+Aplicar esta semana:
+- ACCIONA (negocio de Agua) — Beca Apoyo a la Innovación. Workday sigue con fin de anuncio el 15/12/2026. Misma ficha, sin sueldo en el texto. https://acciona.wd3.myworkdayjobs.com/en-US/ACCIONA_Employment_Channel/job/Madrid/Beca-Apoyo-a-la-Innovacin_20098182
+- ITER — se mantiene la ola 1 hasta el 13/12/2026. La página pública sigue sin imprimir esa fecha. https://www.iter.org/public/jobs/internships
+- CERN Summer 2027 — sigue abierta. Cierra el 21/01/2027 a las 23:59 de Ginebra. El slug sigue en 2026. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+- CEA Saclay — stage M2 de microestructuras 3D en aceros de componentes nucleares, 6 meses, puesto disponible el 15/03/2027. Nueva ficha `cea-micro-3d`. Horas y sueldo no salen en el anuncio. https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-master-2-6-mois-h-f-revelation-de-microstructures-cristallines-3d_42728.aspx
+
+Preguntar antes de aplicar:
+- ACCIONA Agua — media jornada y bolsa, que el anuncio no fija.
+- CEA Saclay, microestructuras — horas y gratificación, no indicadas.
+- Moeve Welcome U, Analytical Innovation — el buscador oficial no lista el puesto ni las horas. No entra. https://jobs.moeveglobal.com/search-jobs/analytical/Madrid/26531/1/2/6252001-3117735/40/2
+
+Radar o largo plazo:
+- PSI Summer 2027 — el 07/12 aún no está abierta. La web oficial dice que abre a mediados de diciembre y cierra el 31/01/2027. https://www.psi.ch/en/summerstudents/how-to-apply
+- CEA — el catálogo marca 331 stages. Solo se abrió ficha del de Saclay leído entero.
+- ASNR — 68 convenios de stage en el catálogo oficial. Sin ficha nueva en este pase. https://asnr-career.talent-soft.com/offre-de-emploi/liste-offres.aspx?motscles=stage&LCID=1036
+- Framatome — 126 stages en el catálogo. Sin ficha nueva. https://framatome-career.talent-soft.com/offre-de-emploi/liste-offres.aspx?motscles=stage&LCID=1036
+- SCK CEN — la página de temas de TFM y prácticas responde. El listado de temas no viene en el HTML. Sigue la ficha continua. https://www.sckcen.be/en/thesis-and-internship-topics
+
+Descartadas:
+- IMDEA Energía, predoctoral SMR 26.76 TN6 PRE — la inscripción terminó el 01/12/2026. Sale del radar. https://jobs.energy.imdea.org/es/offer/453
+- Andra — la búsqueda de stage no dejó un stage de corrosión o Cigéo legible como práctica; lo visto son empleos. Sin ficha. https://andra-career.talent-soft.com/offre-de-emploi/liste-offres.aspx?motscles=stage&LCID=1036
+
+No se pudo revisar:
+- Repsol e Iberdrola en Workday — 429 al reabrir la ficha. No reintento. Las fichas se quedan.
+- Naturgy — otra vez el muro de bot. No reintento.
+- EDF reclutamiento — 403. No reintento. https://www.edf.fr/edf-recrute
+- Orano — el buscador carga sin listado en el HTML. https://jobs.orano.group/en_US/jobs
+- newcleo — la home no devolvió ofertas. https://www.newcleo.com/
+- EUROfusion — el certificado TLS de la web de formación no se pudo validar desde aquí. https://euro-fusion.org/programme/training-and-education/
+- Segunda tanda de la lista A y el carril 0 — no tocan este pase.
+
+Pendiente para el próximo run:
+- Abrir fichas sueltas de ASNR y Framatome (corrosión, materiales, combustible) cuando el pase sea el carril 3.
+- Reintentar EDF, Orano, newcleo y EUROfusion.
+- Si Analytical Innovation sale en el ATS de Moeve con horas, decidir si entra.
+- El 13/12 confirmar si la ola 1 de ITER sigue abierta; el 15/12 si el anuncio de ACCIONA Agua sigue en Workday.
+
 ## 2026-11-30 · carril 1 · semana ISO 49
 
 Plazos hasta el 21/12/2026 y portales de la lista A. La primera pendiente era Moeve.
