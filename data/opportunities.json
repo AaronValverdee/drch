@@ -1,5 +1,5 @@
 {
-  "updated": "07/12/2026",
+  "updated": "08/12/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -108,7 +108,7 @@
       "status": "por_confirmar",
       "url": "https://acciona.wd3.myworkdayjobs.com/en-US/ACCIONA_Employment_Channel/job/Madrid/Beca-Apoyo-a-la-Innovacin_20098182",
       "source": "Portal de empleo de ACCIONA (Workday)",
-      "verified_on": "2026-12-07",
+      "verified_on": "2026-12-08",
       "first_seen": "2026-11-25"
     },
     {
@@ -340,7 +340,7 @@
       "status": "por_confirmar",
       "url": "https://empre.teamtailor.com/jobs/7096801-becarios-as-career-opportunities",
       "source": "Portal de empleo de EAG (Teamtailor)",
-      "verified_on": "2026-11-30",
+      "verified_on": "2026-12-08",
       "first_seen": "2026-11-25"
     }
   ],
@@ -372,8 +372,8 @@
   "upcoming": [
     {
       "name": "CSIC – JAE Intro",
-      "detail": "Formato ideal: 20 h/semana, 600 €/mes, 7 meses en un instituto CSIC (ICMM, ICP…). La edición 2026 estuvo abierta del 12/03 al 11/04/2026, así que la de 2027 se espera hacia marzo (sin confirmar).",
-      "url": "https://sede.csic.gob.es/tramites/programa-jae/jae-intro-2026"
+      "detail": "El 08/12/2026 la sede dice «JAE Intro ICU 2027 (Próximamente)» y «JAE INTRO 2026 (CERRADA)». Sigue sin fecha de la convocatoria 2027. El formato de 2026 fue 20 h/semana y 600 €/mes.",
+      "url": "https://sede.csic.gob.es/tramites/programa-jae"
     },
     {
       "name": "IMDEA Energía – Prácticas 2027",
@@ -382,7 +382,7 @@
     },
     {
       "name": "IMDEA Materiales – Research Initiation Fellowship",
-      "detail": "3 meses en un grupo de investigación. La convocatoria abre en primavera; ahora mismo no hay vacantes de prácticas.",
+      "detail": "El 08/12/2026 la página de prácticas dice que hay 0 ofertas. La convocatoria Research Initiation Fellowship sigue sin vacantes abiertas.",
       "url": "https://jobs.materials.imdea.org/internship"
     },
     {
@@ -466,6 +466,11 @@
       "name": "Pase del 07/12/2026 · carril 1 y plazos",
       "detail": "IMDEA cerrado el 01/12. ACCIONA Agua sigue con fin de anuncio el 15/12. PSI: abre a mediados de diciembre y cierra el 31/01/2027. CERN Summer sigue al 21/01/2027. CEA lista 331 stages; se leyó el de microestructuras en Saclay. ASNR 68 convenios de stage y Framatome 126 stages en el catálogo, sin abrir ficha nueva. Naturgy y Workday de Repsol e Iberdrola devolvieron bloqueo o 429.",
       "status": "parcial"
+    },
+    {
+      "name": "Pase del 08/12/2026 · carril 2",
+      "detail": "Plazos: ITER sigue sin fecha impresa en la web (se mantiene el 13/12), ACCIONA Agua sigue con fin el 15/12, PSI sigue cerrada hasta mediados de diciembre y cierra el 31/01/2027. Lista B: EAG sin sueldo nuevo; documentalista EPC de Madrid no entra. JAE Intro 2027 próximamente. IMDEA Materiales, 0 prácticas. CIEMAT no se pudo abrir por el certificado.",
+      "status": "parcial"
     }
   ],
   "international": {
@@ -545,7 +550,7 @@
         "org": "Paul Scherrer Institut (PSI)",
         "title": "Summer Student Programme 2027",
         "location": "Villigen",
-        "deadline": "Aún no abierta el 07/12/2026: abre a mediados de diciembre de 2026 y cierra el 31/01/2027. Los enlaces de proyectos pueden seguir en la edición 2026.",
+        "deadline": "Aún no abierta el 08/12/2026: abre a mediados de diciembre de 2026 y cierra el 31/01/2027. Los enlaces de proyectos pueden seguir en la edición 2026.",
         "dl_sort": "2026-12-15",
         "start": "Programa central: 02/07–20/08/2027",
         "duration": "Normalmente 8–12 semanas",

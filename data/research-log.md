@@ -2,6 +2,45 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2026-12-08 · carril 2 · semana ISO 50
+
+Plazos hasta el 29/12/2026. En el log del 07/12 no hay pendiente de este carril: ASNR, Framatome Francia, EDF, Orano, newcleo, EUROfusion y Moeve quedan para otros carriles. Se empieza por EAG.
+
+Aplicar esta semana:
+- ACCIONA (negocio de Agua) — el anuncio de Workday sigue con fin el 15/12/2026. No cambia el plazo. https://acciona.wd3.myworkdayjobs.com/en-US/ACCIONA_Employment_Channel/job/Madrid/Beca-Apoyo-a-la-Innovacin_20098182
+- ITER — la página de internships sigue sin imprimir el 13/12/2026. Se mantiene esa fecha. https://www.iter.org/public/jobs/internships
+- EAG — la beca de Madrid sigue: 25–30 h de mañana. El sueldo no aparece. https://empre.teamtailor.com/jobs/7096801-becarios-as-career-opportunities
+
+Preguntar antes de aplicar:
+- EAG — la remuneración, que el anuncio sigue sin publicar.
+- ACCIONA Agua — media jornada y bolsa, que el texto no fija.
+
+Radar o largo plazo:
+- PSI Summer 2027 — el 08/12 sigue sin abrir. La web dice que abre a mediados de diciembre y cierra el 31/01/2027. Sin cambio de fecha. https://www.psi.ch/en/summerstudents/how-to-apply
+- CSIC JAE Intro — la sede pone «JAE Intro ICU 2027 (Próximamente)» y la de 2026 cerrada. Sin fecha nueva. https://sede.csic.gob.es/tramites/programa-jae
+- IMDEA Materiales — la página de prácticas dice que hay 0 ofertas. https://jobs.materials.imdea.org/internship
+- Técnicas Reunidas — INICIA es un programa genérico de proyectos, con ayuda al estudio y sin horas. START es internacional (ICEX-Vives). No hay un puesto nuclear o de I+D con horas. Sin ficha. https://www.tecnicasreunidas.es/es/empleo/programas-practicas/
+
+Descartadas:
+- EAG, Beca Documentalista EPC Projects (Madrid, 25–30 h de mañana) — es documentación de proyectos EPC, no química, nuclear de I+D ni laboratorio. El anuncio no publica sueldo. https://empre.teamtailor.com/jobs/8704783-beca-documentalista
+- ENRESA — la página de empleo no muestra una beca de máster. No se reabre El Cabril. https://www.enresa.es/empleo-trabaja-con-nosotros/
+- CSN — la página de becas no trae un extracto nuevo. Sigue sin ficha. https://www.csn.es/becas
+
+No se pudo revisar:
+- CIEMAT — el certificado TLS de la web de empleo no se pudo validar. https://www.ciemat.es/ofertas-de-empleo
+- Westinghouse — el buscador «intern» en España carga la cáscara y no lista plazas en el HTML. https://careers.westinghousenuclear.com/search/?q=intern&locationsearch=Spain
+- Framatome España — la búsqueda «Pozuelo» no devolvió una práctica de Madrid distinta de la de IA que ya está en el radar (35 h, Talentoteca). No se recorrió el catálogo francés de stages.
+- ENUSA, UCM, URJC, UAH, IDOM y GDES — el HTML no trae una práctica de química, energía de I+D o nuclear con horas y sueldo.
+- Sener — el buscador tiene el filtro «Prácticas» y sedes en Madrid, pero no una oferta nuclear o de I+D leíble. https://www.engineering-jobs.sener/jobs
+- IMDEA Nanociencia y el tablón de IMDEA Energía — no salió una práctica de estudiante nueva en el HTML.
+
+Pendiente para el próximo run:
+- El 13/12 mirar si la ola 1 de ITER sigue abierta.
+- El 15/12 mirar si el anuncio de ACCIONA Agua sigue en Workday.
+- Cuando abra PSI, a mediados de diciembre, comprobar que el cierre sigue siendo el 31/01/2027.
+- Reintentar CIEMAT y el listado de prácticas de Westinghouse España.
+- ASNR, Framatome Francia, EDF, Orano, newcleo, EUROfusion y Moeve siguen para sus carriles.
+
 ## 2026-12-07 · carril 1 · semana ISO 49
 
 Plazos hasta el 28/12/2026. La primera pendiente era Moeve. También se releyeron los plazos del 05/12 que no habían llegado al repo.
