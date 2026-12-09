@@ -2,6 +2,43 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2026-12-09 · carril 3 · semana ISO 50
+
+Plazos hasta el 30/12/2026. El primer pendiente de este carril es abrir fichas sueltas de ASNR y Framatome (corrosión, materiales, combustible).
+
+Aplicar esta semana:
+- ITER — la página pública sigue sin imprimir el 13/12/2026. Se mantiene esa fecha. https://www.iter.org/public/jobs/internships
+- ACCIONA Agua — Workday sigue con fin de anuncio el 15/12/2026. No cambia. https://acciona.wd3.myworkdayjobs.com/en-US/ACCIONA_Employment_Channel/job/Madrid/Beca-Apoyo-a-la-Innovacin_20098182
+- ASNR Fontenay-aux-Roses — stage de seguimiento de uranio en aguas superficiales, laboratorio LT2S, inicio 01/02/2027. Nueva ficha `asnr-uranio-aguas`. Horas, duración y sueldo no salen en el anuncio. https://asnr-career.talent-soft.com/offre-de-emploi/emploi-stage-suivi-d-uranium-dans-les-eaux-de-surface-h-f_1871.aspx
+- CERN Summer 2027 — sigue abierta y cierra el 21/01/2027 a las 23:59 de Ginebra. Fuera de los 21 días, pero la ventana del calendario sigue abierta. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+
+Preguntar antes de aplicar:
+- ASNR, uranio en aguas — horas, duración y gratificación, que la ficha no indica.
+- ACCIONA Agua — media jornada y bolsa, que el texto no fija.
+
+Radar o largo plazo:
+- PSI Summer 2027 — el 09/12 sigue sin abrir. La web repite mediados de diciembre y cierre el 31/01/2027. Sin cambio de fecha. https://www.psi.ch/en/summerstudents/how-to-apply
+- Framatome — el catálogo marca 118 stages. La búsqueda por corrosión, materiales y combustible no aisló una ficha nueva leíble. Sin ficha nueva. https://framatome-career.talent-soft.com/offre-de-emploi/liste-offres.aspx?LCID=1036
+- ASNR — el filtro de convenio de stage muestra 12 títulos en la primera página (el catálogo dice 68). El de tectónica y el de proveedores no son de este perfil.
+
+Descartadas:
+- ASNR, stage de sourcing de proveedores — no es laboratorio ni química. https://asnr-career.talent-soft.com/offre-de-emploi/emploi-stage-master-2-sourcing-et-identification-fournisseurs-h-f_1881.aspx
+- ASNR, stage de tectónica del Mont Dore — geología, no química ni materiales nucleares. https://asnr-career.talent-soft.com/offre-de-emploi/emploi-stage-activite-tectonique-recente-des-failles-du-mont-dore-massif-central-h-f_1763.aspx
+
+No se pudo revisar:
+- EDF — 403. No reintento. https://www.edf.fr/edf-recrute
+- Orano — el buscador no lista ofertas en el HTML. https://jobs.orano.group/en_US/jobs
+- newcleo — la home no devolvió vacantes. https://www.newcleo.com/
+- EUROfusion — el certificado TLS no se pudo validar. https://euro-fusion.org/programme/training-and-education/
+- Moeve, CIEMAT y Westinghouse — son de otros carriles. No se recorren hoy.
+
+Pendiente para el próximo run:
+- El 13/12 confirmar si la ola 1 de ITER sigue abierta.
+- El 15/12 confirmar si ACCIONA Agua sigue en Workday.
+- Cuando abra PSI, comprobar que el cierre sigue siendo el 31/01/2027.
+- Seguir con fichas sueltas de Framatome (corrosión y combustible) y el resto de stages de ASNR que no cupieron en la primera página.
+- Reintentar EDF, Orano, newcleo y EUROfusion.
+
 ## 2026-12-08 · carril 2 · semana ISO 50
 
 Plazos hasta el 29/12/2026. En el log del 07/12 no hay pendiente de este carril: ASNR, Framatome Francia, EDF, Orano, newcleo, EUROfusion y Moeve quedan para otros carriles. Se empieza por EAG.

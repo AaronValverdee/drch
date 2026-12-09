@@ -1,5 +1,5 @@
 {
-  "updated": "08/12/2026",
+  "updated": "09/12/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -108,7 +108,7 @@
       "status": "por_confirmar",
       "url": "https://acciona.wd3.myworkdayjobs.com/en-US/ACCIONA_Employment_Channel/job/Madrid/Beca-Apoyo-a-la-Innovacin_20098182",
       "source": "Portal de empleo de ACCIONA (Workday)",
-      "verified_on": "2026-12-08",
+      "verified_on": "2026-12-09",
       "first_seen": "2026-11-25"
     },
     {
@@ -471,6 +471,11 @@
       "name": "Pase del 08/12/2026 · carril 2",
       "detail": "Plazos: ITER sigue sin fecha impresa en la web (se mantiene el 13/12), ACCIONA Agua sigue con fin el 15/12, PSI sigue cerrada hasta mediados de diciembre y cierra el 31/01/2027. Lista B: EAG sin sueldo nuevo; documentalista EPC de Madrid no entra. JAE Intro 2027 próximamente. IMDEA Materiales, 0 prácticas. CIEMAT no se pudo abrir por el certificado.",
       "status": "parcial"
+    },
+    {
+      "name": "Pase del 09/12/2026 · carril 3",
+      "detail": "ITER, PSI, CERN Summer y ACCIONA Agua releídos: las fechas no cambian. ASNR: stage de uranio en Fontenay-aux-Roses leído en la ficha oficial. Framatome sigue con 118 stages en el catálogo; la búsqueda no aisló corrosión o combustible. EDF 403. Orano, newcleo y EUROfusion sin listado usable.",
+      "status": "parcial"
     }
   ],
   "international": {
@@ -550,7 +555,7 @@
         "org": "Paul Scherrer Institut (PSI)",
         "title": "Summer Student Programme 2027",
         "location": "Villigen",
-        "deadline": "Aún no abierta el 08/12/2026: abre a mediados de diciembre de 2026 y cierra el 31/01/2027. Los enlaces de proyectos pueden seguir en la edición 2026.",
+        "deadline": "Aún no abierta el 09/12/2026: abre a mediados de diciembre de 2026 y cierra el 31/01/2027. Los enlaces de proyectos pueden seguir en la edición 2026.",
         "dl_sort": "2026-12-15",
         "start": "Programa central: 02/07–20/08/2027",
         "duration": "Normalmente 8–12 semanas",
@@ -1201,6 +1206,28 @@
         "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-master-2-6-mois-h-f-revelation-de-microstructures-cristallines-3d_42728.aspx",
         "source": "emploi.cea.fr",
         "first_seen": "2026-12-07"
+      },
+      {
+        "id": "asnr-uranio-aguas",
+        "group": "stage",
+        "country": "FR",
+        "country_label": "Francia",
+        "org": "ASNR (LT2S, Fontenay-aux-Roses)",
+        "title": "Seguimiento de uranio en aguas superficiales con sensores DGT",
+        "location": "Fontenay-aux-Roses (Altos del Sena)",
+        "deadline": "No indicado",
+        "dl_sort": "",
+        "start": "01/02/2027",
+        "duration": "No indicada",
+        "pay": "No indicada en la oferta (en Francia la gratificación es obligatoria en prácticas de más de 2 meses)",
+        "hours": "No indicada",
+        "fit": 4,
+        "status": "abierta",
+        "why": "Laboratorio de transferencias en suelos contaminados: comparar resinas y sensores DGT para estimar la concentración media de uranio en aguas de superficie.",
+        "req": "Máster 2 o último año de ingeniería, con química ambiental, geoquímica o química analítica.",
+        "url": "https://asnr-career.talent-soft.com/offre-de-emploi/emploi-stage-suivi-d-uranium-dans-les-eaux-de-surface-h-f_1871.aspx",
+        "source": "asnr-career (TalentSoft)",
+        "first_seen": "2026-12-09"
       }
     ],
     "extra_links": [
