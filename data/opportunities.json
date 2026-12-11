@@ -1,5 +1,5 @@
 {
-  "updated": "10/12/2026",
+  "updated": "11/12/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -108,7 +108,7 @@
       "status": "por_confirmar",
       "url": "https://acciona.wd3.myworkdayjobs.com/en-US/ACCIONA_Employment_Channel/job/Madrid/Beca-Apoyo-a-la-Innovacin_20098182",
       "source": "Portal de empleo de ACCIONA (Workday)",
-      "verified_on": "2026-12-09",
+      "verified_on": "2026-12-11",
       "first_seen": "2026-11-25"
     },
     {
@@ -481,6 +481,11 @@
       "name": "Pase del 10/12/2026 · carril 0",
       "detail": "ITER, PSI y CERN Summer releídos: las fechas no cambian. ACCIONA Agua en Workday devolvió 429, así que el 15/12 no se releyó. LinkedIn mostró una página y el segundo acceso fue 429. Talentoteca Madrid: ambiental de Iberian Mining Enterprises (5 h/día, 500 €) y construcción de biometano de Verdalia (7 h/día). InfoJobs 405, Indeed 403, Euraxess 403. CIEMAT sigue con el certificado TLS inválido. COIE sin sesión.",
       "status": "parcial"
+    },
+    {
+      "name": "Pase del 11/12/2026 · carril 1",
+      "detail": "ITER, PSI y CERN Summer releídos: las fechas no cambian. ACCIONA Agua en Workday vuelve a mostrar fin el 15/12/2026. Repsol e Iberdrola devolvieron 429. Moeve no lista Analytical Innovation. Naturgy, Siemens, Redeia, Enagás, Ignis, Sonnedix y Creara no muestran una práctica nueva de Madrid con horas. CIEMAT sigue con TLS inválido.",
+      "status": "parcial"
     }
   ],
   "international": {
@@ -560,7 +565,7 @@
         "org": "Paul Scherrer Institut (PSI)",
         "title": "Summer Student Programme 2027",
         "location": "Villigen",
-        "deadline": "Aún no abierta el 10/12/2026: abre a mediados de diciembre de 2026 y cierra el 31/01/2027. Los enlaces de proyectos pueden seguir en la edición 2026.",
+        "deadline": "Aún no abierta el 11/12/2026: abre a mediados de diciembre de 2026 y cierra el 31/01/2027. Los enlaces de proyectos pueden seguir en la edición 2026.",
         "dl_sort": "2026-12-15",
         "start": "Programa central: 02/07–20/08/2027",
         "duration": "Normalmente 8–12 semanas",

@@ -2,6 +2,39 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2026-12-11 · carril 1 · semana ISO 50
+
+Plazos hasta el 01/01/2027. El primer pendiente de este carril era releer ACCIONA Agua en Workday, que ayer dio 429.
+
+Aplicar esta semana:
+- ACCIONA (negocio de Agua) — Workday responde de nuevo. El anuncio sigue y acaba el 15/12/2026. No cambia el plazo ni la bolsa. https://acciona.wd3.myworkdayjobs.com/en-US/ACCIONA_Employment_Channel/job/Madrid/Beca-Apoyo-a-la-Innovacin_20098182
+- ITER — la página pública sigue sin imprimir el 13/12/2026. Se mantiene esa fecha. https://www.iter.org/public/jobs/internships
+- CERN Summer 2027 — sigue abierta y cierra el 21/01/2027 a las 23:59 de Ginebra. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+
+Preguntar antes de aplicar:
+- ACCIONA Agua — media jornada y bolsa, que el texto sigue sin fijar.
+
+Radar o largo plazo:
+- PSI Summer 2027 — el 11/12 sigue sin abrir. La web repite mediados de diciembre y cierre el 31/01/2027. Sin cambio de fecha. https://www.psi.ch/en/summerstudents/how-to-apply
+- Endesa — el portal lista una práctica de centrales hidráulicas en Chile, enero 2027. Fuera de Madrid. Sin ficha. https://jobs.enel.com/en_US/careers
+
+Descartadas:
+- Moeve, Analytical Innovation — el buscador oficial sigue sin listar el puesto ni las horas. No entra. https://jobs.moeveglobal.com/search-jobs/analytical/Madrid/26531/1/2/6252001-3117735/40/2
+
+No se pudo revisar:
+- Repsol e Iberdrola en Workday — 429. No reintento. Las fichas se quedan.
+- CIEMAT — el certificado TLS de la web de empleo sigue sin validarse. https://www.ciemat.es/ofertas-de-empleo
+- Naturgy — la página de empleo redirige a transición justa y no lista prácticas.
+- Siemens, Redeia, Enagás, Sonnedix y Creara — el HTML no trae una práctica nueva de Madrid con horas y sueldo.
+- Ignis — la home respondió 202 y vino vacía.
+
+Pendiente para el próximo run:
+- El 13/12 confirmar si la ola 1 de ITER sigue abierta.
+- El 15/12 confirmar si ACCIONA Agua sigue en Workday.
+- Cuando abra PSI, comprobar que el cierre sigue siendo el 31/01/2027.
+- Reintentar CIEMAT.
+- Framatome, el resto de stages de ASNR, EDF, Orano, newcleo y EUROfusion siguen en el carril 3.
+
 ## 2026-12-10 · carril 0 · semana ISO 50
 
 Plazos hasta el 31/12/2026. El carril 0 no se había hecho a fondo. InfoJobs, Indeed, Euraxess y el COIE seguían pendientes.
