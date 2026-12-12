@@ -1,5 +1,5 @@
 {
-  "updated": "11/12/2026",
+  "updated": "12/12/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -340,7 +340,7 @@
       "status": "por_confirmar",
       "url": "https://empre.teamtailor.com/jobs/7096801-becarios-as-career-opportunities",
       "source": "Portal de empleo de EAG (Teamtailor)",
-      "verified_on": "2026-12-08",
+      "verified_on": "2026-12-12",
       "first_seen": "2026-11-25"
     }
   ],
@@ -486,6 +486,11 @@
       "name": "Pase del 11/12/2026 · carril 1",
       "detail": "ITER, PSI y CERN Summer releídos: las fechas no cambian. ACCIONA Agua en Workday vuelve a mostrar fin el 15/12/2026. Repsol e Iberdrola devolvieron 429. Moeve no lista Analytical Innovation. Naturgy, Siemens, Redeia, Enagás, Ignis, Sonnedix y Creara no muestran una práctica nueva de Madrid con horas. CIEMAT sigue con TLS inválido.",
       "status": "parcial"
+    },
+    {
+      "name": "Pase del 12/12/2026 · carril 2",
+      "detail": "ITER sigue sin fecha impresa (se mantiene el 13/12). ACCIONA Agua en Workday dio 429. PSI sigue sin abrir y cierra el 31/01/2027. CERN Summer sigue al 21/01/2027. EAG sigue a 25–30 h sin sueldo. Westinghouse España: el buscador sí listó un intern de diseño en San Sebastián de los Reyes, 25 h y pagado, de vídeo. CIEMAT sigue con TLS inválido. JAE Intro 2027 próximamente. IMDEA Materiales, 0 prácticas.",
+      "status": "parcial"
     }
   ],
   "international": {
@@ -565,7 +570,7 @@
         "org": "Paul Scherrer Institut (PSI)",
         "title": "Summer Student Programme 2027",
         "location": "Villigen",
-        "deadline": "Aún no abierta el 11/12/2026: abre a mediados de diciembre de 2026 y cierra el 31/01/2027. Los enlaces de proyectos pueden seguir en la edición 2026.",
+        "deadline": "Aún no abierta el 12/12/2026: abre a mediados de diciembre de 2026 y cierra el 31/01/2027. Los enlaces de proyectos pueden seguir en la edición 2026.",
         "dl_sort": "2026-12-15",
         "start": "Programa central: 02/07–20/08/2027",
         "duration": "Normalmente 8–12 semanas",

@@ -2,6 +2,41 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2026-12-12 · carril 2 · semana ISO 50
+
+Plazos hasta el 02/01/2027. El primer pendiente de este carril era reintentar CIEMAT y el listado de prácticas de Westinghouse España.
+
+Aplicar esta semana:
+- ITER — la página pública sigue invitando a solicitar y no imprime el 13/12/2026. Se mantiene esa fecha. Mañana es el cierre anotado. https://www.iter.org/public/jobs/internships
+- EAG — la beca de Madrid sigue: 25–30 h de mañana. El sueldo no aparece. https://empre.teamtailor.com/jobs/7096801-becarios-as-career-opportunities
+- CERN Summer 2027 — sigue abierta y cierra el 21/01/2027 a las 23:59 de Ginebra. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+
+Preguntar antes de aplicar:
+- EAG — la remuneración, que el anuncio sigue sin publicar.
+
+Radar o largo plazo:
+- PSI Summer 2027 — el 12/12 sigue sin abrir. La web repite mediados de diciembre y cierre el 31/01/2027. Sin cambio de fecha. https://www.psi.ch/en/summerstudents/how-to-apply
+- CSIC JAE Intro — la sede sigue en «JAE Intro ICU 2027 (Próximamente)» y 2026 cerrada. https://sede.csic.gob.es/tramites/programa-jae
+- IMDEA Materiales — la página de prácticas sigue en 0 ofertas. https://jobs.materials.imdea.org/internship
+
+Descartadas:
+- Westinghouse, Innovative Training Intern (Designer), San Sebastián de los Reyes — 25 h/semana, pagada, híbrida, 6 meses desde septiembre-octubre. El trabajo es edición de vídeo, After Effects e ilustración, no química ni nuclear de laboratorio. https://careers.westinghousenuclear.com/job/SAN-SEBASTIAN-DE-LOS-REYES-Innovative-Training-Intern-%28Designer%29-M-28703/1455881100/
+- ENRESA — la página de empleo no muestra una beca de máster. https://www.enresa.es/empleo-trabaja-con-nosotros/
+- CSN — la página de becas no trae un extracto nuevo. https://www.csn.es/becas
+
+No se pudo revisar:
+- ACCIONA Agua en Workday — 429. No reintento. El fin de anuncio del 15/12/2026 se queda como estaba.
+- CIEMAT — el certificado TLS de la web de empleo sigue sin validarse. https://www.ciemat.es/ofertas-de-empleo
+- Westinghouse, Chemical Engineering Intern en L'Hospitalet de l'Infant — el enlace existe, pero el cuerpo de la oferta no cargó. Sin horas ni sueldo, y no es Madrid. Sin ficha.
+- ENUSA — el HTML de empleo no lista una práctica.
+
+Pendiente para el próximo run:
+- El 13/12 confirmar si la ola 1 de ITER sigue abierta.
+- El 15/12 confirmar si ACCIONA Agua sigue en Workday, cuando no devuelva 429.
+- Cuando abra PSI, comprobar que el cierre sigue siendo el 31/01/2027.
+- Reintentar CIEMAT.
+- Framatome, el resto de stages de ASNR, EDF, Orano, newcleo y EUROfusion siguen en el carril 3.
+
 ## 2026-12-11 · carril 1 · semana ISO 50
 
 Plazos hasta el 01/01/2027. El primer pendiente de este carril era releer ACCIONA Agua en Workday, que ayer dio 429.
