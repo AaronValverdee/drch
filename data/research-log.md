@@ -2,6 +2,40 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2026-12-13 · carril 3 · semana ISO 50
+
+Hoy cierra la fecha anotada de la ola 1 de ITER. El primer pendiente de este carril era Framatome y el resto de stages de ASNR, más EDF, Orano, newcleo y EUROfusion.
+
+Aplicar esta semana:
+- ITER — la página pública sigue invitando a solicitar. No imprime el 13/12/2026 ni dice que la ola esté cerrada. Se mantiene la fecha y la ficha abierta. https://www.iter.org/public/jobs/internships
+- Framatome Lyon — stage de química del sodio para reactores rápidos refrigerados por sodio. Publicado el 11/12/2026. La ficha da 12.600–17.400 € anuales y no dice duración, horas ni inicio. Nueva ficha `fra-chimie-sodium`. https://framatome-career.talent-soft.com/offre-de-emploi/emploi-stage-ingenieur-chimie-du-sodium-f-h_28297.aspx
+- CERN Summer 2027 — sigue abierta y cierra el 21/01/2027 a las 23:59 de Ginebra. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+
+Preguntar antes de aplicar:
+- Framatome, química del sodio — duración, horas e inicio, y si el rango anual es el importe del stage.
+
+Radar o largo plazo:
+- PSI Summer 2027 — el 13/12 sigue sin abrir. La web repite mediados de diciembre y cierre el 31/01/2027. Sin cambio de fecha. https://www.psi.ch/en/summerstudents/how-to-apply
+- Framatome — el filtro de stage muestra, entre otros, granallado, mecánica y gestión documental. Solo se leyó entero el de química del sodio.
+
+Descartadas:
+- ASNR, modelización del transporte de gas en medio poroso (Fontenay-aux-Roses, inicio 15/02/2027) — pide mecánica, ingeniería civil o matemáticas aplicadas, no química. https://asnr-career.talent-soft.com/offre-de-emploi/emploi-modelisation-du-transport-de-gaz-en-milieu-poreux-h-f_1877.aspx
+
+No se pudo revisar:
+- ACCIONA Agua en Workday — 429. No reintento. El fin de anuncio del 15/12/2026 se queda como estaba.
+- EDF — 403. No reintento. https://www.edf.fr/edf-recrute
+- Orano — el buscador no lista ofertas en el HTML. https://jobs.orano.group/en_US/jobs
+- newcleo — la home no devolvió vacantes. https://www.newcleo.com/
+- EUROfusion — el certificado TLS no se pudo validar. https://euro-fusion.org/programme/training-and-education/
+- CIEMAT — sigue en el carril 2. No se reabre hoy.
+
+Pendiente para el próximo run:
+- El 15/12 confirmar si ACCIONA Agua sigue en Workday, cuando no devuelva 429.
+- Cuando abra PSI, comprobar que el cierre sigue siendo el 31/01/2027.
+- Leer el stage de granallado de Framatome si hace falta una segunda ficha de materiales.
+- Reintentar EDF, Orano, newcleo y EUROfusion.
+- Reintentar CIEMAT en el carril 2.
+
 ## 2026-12-12 · carril 2 · semana ISO 50
 
 Plazos hasta el 02/01/2027. El primer pendiente de este carril era reintentar CIEMAT y el listado de prácticas de Westinghouse España.
