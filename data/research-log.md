@@ -2,6 +2,38 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2026-12-14 · carril 0 · semana ISO 51
+
+Plazos hasta el 04/01/2027. El primer pendiente era releer ACCIONA Agua; Workday volvió a dar 429. El carril 0 sigue con InfoJobs, Indeed, Euraxess y el COIE sin listado.
+
+Aplicar esta semana:
+- ITER — la web imprime ahora la primera tanda del 16/11/2026 al 13/12/2026 y la segunda del 01 al 28/03/2027. No dice que la ola esté cerrada y sigue invitando a solicitar. El cierre del 13/12 no cambia. https://www.iter.org/public/jobs/internships
+- CERN Summer 2027 — sigue abierta y cierra el 21/01/2027 a las 23:59 de Ginebra. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+
+Preguntar antes de aplicar:
+- ACCIONA Agua — media jornada y bolsa. Hoy no se pudo releer Workday.
+
+Radar o largo plazo:
+- PSI Summer 2027 — el 14/12 sigue sin abrir. La web repite mediados de diciembre y cierre el 31/01/2027. Sin cambio de fecha. https://www.psi.ch/en/summerstudents/how-to-apply
+
+Descartadas:
+- Talentoteca, «Prácticas en innovación y tecnología del agua», ACCIONA Agua, Getafe (T/2026/51412) — 5 h/día y 650 €, plantas piloto. Solo está en el agregador; no hay otro enlace oficial en la ficha. No se duplica la ficha de Workday ni se copian esas horas. https://www.talentoteca.es/finder/details/99208268/practicas-en-innovacion-y-tecnologia-del-agua
+
+No se pudo revisar:
+- ACCIONA Agua en Workday — 429. No reintento. El fin de anuncio del 15/12/2026 se queda como estaba.
+- LinkedIn — 429. No reintento.
+- InfoJobs — 405.
+- Indeed — 403.
+- Euraxess — 403.
+- COIE UPM — la home responde y las ofertas de dentro piden la cuenta de Aaron.
+- CIEMAT — el certificado TLS sigue sin validarse. https://www.ciemat.es/ofertas-de-empleo
+
+Pendiente para el próximo run:
+- El 15/12 confirmar si ACCIONA Agua sigue en Workday, cuando no devuelva 429.
+- Cuando abra PSI, comprobar que el cierre sigue siendo el 31/01/2027.
+- Reintentar CIEMAT.
+- El stage de granallado de Framatome, EDF, Orano, newcleo y EUROfusion siguen en el carril 3.
+
 ## 2026-12-13 · carril 3 · semana ISO 50
 
 Hoy cierra la fecha anotada de la ola 1 de ITER. El primer pendiente de este carril era Framatome y el resto de stages de ASNR, más EDF, Orano, newcleo y EUROfusion.

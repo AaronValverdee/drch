@@ -1,5 +1,5 @@
 {
-  "updated": "13/12/2026",
+  "updated": "14/12/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -496,6 +496,11 @@
       "name": "Pase del 13/12/2026 · carril 3",
       "detail": "ITER sigue invitando a solicitar y no imprime el 13/12 ni dice que la ola esté cerrada. ACCIONA Agua dio 429. PSI sigue sin abrir y cierra el 31/01/2027. CERN Summer sigue al 21/01/2027. Framatome: stage de química del sodio en Lyon, publicado el 11/12/2026. ASNR de transporte de gas en medio poroso pide mecánica o ingeniería civil, no química. EDF 403. Orano, newcleo y EUROfusion sin listado usable.",
       "status": "parcial"
+    },
+    {
+      "name": "Pase del 14/12/2026 · carril 0",
+      "detail": "ITER publica ahora la primera tanda del 16/11 al 13/12/2026 y la segunda del 01 al 28/03/2027, y no dice que esté cerrada. PSI sigue sin abrir y cierra el 31/01/2027. CERN Summer sigue al 21/01/2027. ACCIONA Agua dio 429. LinkedIn 429. Talentoteca Madrid: una práctica de innovación del agua de ACCIONA en Getafe (5 h/día, 650 €) solo en el agregador. InfoJobs 405, Indeed 403, Euraxess 403. CIEMAT sigue con TLS inválido.",
+      "status": "parcial"
     }
   ],
   "international": {
@@ -509,7 +514,7 @@
         "org": "ITER Organization",
         "title": "Internships 2027 (Categoría A: estudiantes de máster)",
         "location": "Saint-Paul-lez-Durance (Provenza)",
-        "deadline": "Ola 1: hasta 13/12/2026 · Ola 2: 01–28/03/2027",
+        "deadline": "Primera tanda: 16/11/2026–13/12/2026. Segunda tanda: 01–28/03/2027. El 14/12/2026 la página no dice que esté cerrada y sigue invitando a solicitar.",
         "dl_sort": "2026-12-13",
         "start": "A acordar en la entrevista (indicarlo en la carta)",
         "duration": "Hasta 6 meses (ampliable a 1 año)",
@@ -575,7 +580,7 @@
         "org": "Paul Scherrer Institut (PSI)",
         "title": "Summer Student Programme 2027",
         "location": "Villigen",
-        "deadline": "Aún no abierta el 13/12/2026: abre a mediados de diciembre de 2026 y cierra el 31/01/2027. Los enlaces de proyectos pueden seguir en la edición 2026.",
+        "deadline": "Aún no abierta el 14/12/2026: abre a mediados de diciembre de 2026 y cierra el 31/01/2027. Los enlaces de proyectos pueden seguir en la edición 2026.",
         "dl_sort": "2026-12-15",
         "start": "Programa central: 02/07–20/08/2027",
         "duration": "Normalmente 8–12 semanas",
