@@ -2,6 +2,52 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2026-12-19 · carril 1 · semana ISO 51
+
+Plazos hasta el 09/01/2027. Los pases del 15, 16, 17 y 18/12 no corrieron. El primer pendiente era confirmar ACCIONA Agua en Workday. El carril 1 es la lista A.
+
+Aplicar esta semana:
+- PSI Summer 2027 — ya está abierta. La página de solicitud dice que las candidaturas están abiertas y cierran el 31/01/2027. Los anuncios de centro, entre ellos Ingeniería y Ciencias Nucleares y Energía y Medio Ambiente, están publicados el 14/12/2026 y piden solicitar antes del 31/01/2027. https://www.psi.ch/en/summerstudents/how-to-apply
+- ITER — la página sigue imprimiendo la primera tanda del 16/11/2026 al 13/12/2026 y la segunda del 01 al 28/03/2027. No dice que esté cerrada y sigue invitando a solicitar. https://www.iter.org/public/jobs/internships
+- CERN Summer 2027 — sigue abierta y cierra el 21/01/2027 a las 23:59 de Ginebra. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+- Siemens WeSTEM — la ficha de Talentoteca sigue: 5 h/día, 800 €, febrero 2027, Tres Cantos. https://www.talentoteca.es/finder/details/72902544/westem-practicas-para-talento-femenino-stem-digital-industries-smart-infrastructure
+- ACCIONA Energía, prácticas de innovación — la ficha sigue: 5 h/día, 650 €, inicio diciembre 2026. https://www.talentoteca.es/finder/details/87794817/practicas-innovacion
+
+Preguntar antes de aplicar:
+- ACCIONA Agua — el fin de anuncio anotado era el 15/12/2026. Hoy Workday no dejó releer el puesto: primero mantenimiento y después 429. La ficha se queda hasta poder confirmar si el anuncio sigue o ha cerrado.
+- Naturgy Impulsa — la web del programa sigue abierta desde el 2/11, con ayuda remunerada y Madrid. No publica horas ni un plazo de cierre. https://www.naturgy.com/programa-impulso
+
+Radar o largo plazo:
+- OCDE — el 19/12 la página sigue en admisión continua, con NEA e IEA en la lista. La comprobación de republicación queda para el 31/12/2026. https://www.oecd.org/en/about/careers/internships.html
+- ACCIONA, programa de becas — la web corporativa sigue hablando de becas de 6 meses y jornada parcial o completa, sin un anuncio nuevo de laboratorio. https://www.acciona.com/es/nuestro-proposito/trabaja-con-nosotros/graduados-becas
+
+Descartadas:
+- Creara, Becario/a proyectos de Eficiencia Energética — el enlace guardado de LinkedIn da 404 y la web oficial de empleo ya no lista esa beca. Sale de la lista activa. https://www.linkedin.com/jobs/view/4491509316/
+- Creara, Becario Consultoría Estratégica sector energía — remunerada (800 € máster) e híbrida, pero el trabajo es consultoría estratégica y no publica horas. No es química ni I+D de laboratorio. https://www.creara.es/ofertas-de-trabajo/becario-consultoria-estrategica-sector-energia/
+- Moeve, Beca Welcome U Combustibles y HVO — comercial, CRM y ADE o marketing. No publica horas. https://jobs.moeveglobal.com/job/Torre-MOEVE-Beca-Welcome-U-Combustibles-y-HVO-Madr/1457585533/
+- Moeve, Beca Welcome U Pricing Excellence — Power BI, SQL y datos. No es química. https://jobs.moeveglobal.com/job/Torre-MOEVE-Beca-Welcome-U-Pricing-Excellence-Madr/1458369033/
+- Moeve, Beca Welcome U Eventos Internos — comunicación y eventos. Publicada el 18/12/2026. https://jobs.moeveglobal.com/job/Torre-MOEVE-Beca-Welcome-U-Eventos-Internos-Madr/1465986933/
+- Moeve, Analytical Innovation — el sitemap oficial de jobs.moeveglobal.com no lista ese puesto. Sigue sin enlace oficial ni horas.
+- Endesa, Ingenieros/as nuevas oportunidades — contrato indefinido a jornada completa, no prácticas. https://jobs.enel.com/en_US/careers/JobDetail/25007?team=GridsandInnovation
+- Enagás — Talento STEM y las becas publicadas son de FP o de recién titulados. https://www.enagas.es/es/conocenos/personas-talento/unete-enagas/
+- Redeia — la búsqueda de beca en Madrid lista puestos técnicos, no una práctica de estudiante. https://talento.carrerasenred.com/
+
+No se pudo revisar:
+- ACCIONA Agua, Repsol e Iberdrola en Workday — mantenimiento programado; el CXS de ACCIONA, Repsol e Iberdrola dio 429. No reintento. Las fichas de Repsol e Iberdrola se quedan.
+- ACCIONA Agua, relectura posterior — WebFetch 429. No reintento.
+- Sonnedix — 429. No reintento. https://www.sonnedix.com/careers
+- Siemens — el buscador de internship Madrid no devolvió una práctica de Madrid. https://jobs.siemens.com/en_US/externaljobs
+- Siemens Energy / Omterra — la página de carreras no lista una práctica concreta. https://www.omterra.com/global/en/home/careers/working-with-us.html?sitc=wwsei10002
+- Ignis — la página de talento no lista una práctica con horas y sueldo. https://ignis.es/talento/
+- Naturgy empleo — la URL de empleo sigue en transición justa y no lista prácticas. El programa Impulsa sí se leyó.
+- LinkedIn de Creara — 404, ya tratado en descartadas. El resto de LinkedIn no se reabrió en este carril.
+
+Pendiente para el próximo run:
+- Releer ACCIONA Agua en Workday cuando no esté en mantenimiento ni dé 429, y sacarla si el anuncio ya no está.
+- Confirmar que el cierre de PSI sigue siendo el 31/01/2027 si cambia el texto.
+- El 31/12 comprobar si la OCDE ha republicado la vacante.
+- CIEMAT sigue en el carril 2. Framatome, EDF, Orano, newcleo y EUROfusion siguen en el carril 3.
+
 ## 2026-12-14 · carril 0 · semana ISO 51
 
 Plazos hasta el 04/01/2027. El primer pendiente era releer ACCIONA Agua; Workday volvió a dar 429. El carril 0 sigue con InfoJobs, Indeed, Euraxess y el COIE sin listado.

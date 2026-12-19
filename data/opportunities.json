@@ -1,5 +1,5 @@
 {
-  "updated": "14/12/2026",
+  "updated": "19/12/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -134,7 +134,7 @@
       "status": "cumple",
       "url": "https://www.talentoteca.es/finder/details/72902544/westem-practicas-para-talento-femenino-stem-digital-industries-smart-infrastructure",
       "source": "Talentoteca (FUE)",
-      "verified_on": "2026-11-30",
+      "verified_on": "2026-12-19",
       "first_seen": "2026-11-25"
     },
     {
@@ -160,33 +160,7 @@
       "status": "cumple",
       "url": "https://www.talentoteca.es/finder/details/87794817/practicas-innovacion",
       "source": "Talentoteca (FUE), programa START",
-      "verified_on": "2026-11-25",
-      "first_seen": "2026-11-25"
-    },
-    {
-      "id": "creara-eficiencia",
-      "org": "Creara, Energy Experts",
-      "title": "Becario/a proyectos de Eficiencia Energética (2 plazas)",
-      "location": "Madrid",
-      "modality": "hibrido",
-      "modality_label": "Híbrido: 3 días oficina + 2 teletrabajo",
-      "hours": "No indicadas (prácticas curriculares o extracurriculares por convenio)",
-      "hours_confirmed": false,
-      "pay": "Remunerada (importe no indicado)",
-      "pay_confirmed": true,
-      "deadline": "No indicada (publicada hace ~1 semana)",
-      "start": "6 meses",
-      "fit": 3,
-      "fit_reason": "Consultoría energética: auditorías, certificados de ahorro (CAE) y medidas de eficiencia. Es híbrido, pero no es investigación.",
-      "caveats": "Perfil preferente: Industrial, Minas o Energía. Se valoran CE3x y AutoCAD.",
-      "categories": [
-        "consultoria",
-        "energia"
-      ],
-      "status": "por_confirmar",
-      "url": "https://www.linkedin.com/jobs/view/4491509316/",
-      "source": "LinkedIn",
-      "verified_on": "2026-11-25",
+      "verified_on": "2026-12-19",
       "first_seen": "2026-11-25"
     },
     {
@@ -501,6 +475,11 @@
       "name": "Pase del 14/12/2026 · carril 0",
       "detail": "ITER publica ahora la primera tanda del 16/11 al 13/12/2026 y la segunda del 01 al 28/03/2027, y no dice que esté cerrada. PSI sigue sin abrir y cierra el 31/01/2027. CERN Summer sigue al 21/01/2027. ACCIONA Agua dio 429. LinkedIn 429. Talentoteca Madrid: una práctica de innovación del agua de ACCIONA en Getafe (5 h/día, 650 €) solo en el agregador. InfoJobs 405, Indeed 403, Euraxess 403. CIEMAT sigue con TLS inválido.",
       "status": "parcial"
+    },
+    {
+      "name": "Pase del 19/12/2026 · carril 1",
+      "detail": "ITER sigue invitando a solicitar tras la ventana del 13/12 y lista la segunda tanda del 01 al 28/03/2027. PSI Summer 2027 ya está abierta y cierra el 31/01/2027. CERN Summer sigue al 21/01/2027. ACCIONA Agua: Workday en mantenimiento y luego 429; no se confirma el cierre del 15/12. Creara eficiencia: el enlace de LinkedIn da 404 y la web oficial ya no lista esa beca. Moeve Welcome U: combustibles/HVO, pricing y eventos, fuera de perfil. Analytical Innovation no está en el portal oficial.",
+      "status": "parcial"
     }
   ],
   "international": {
@@ -514,8 +493,8 @@
         "org": "ITER Organization",
         "title": "Internships 2027 (Categoría A: estudiantes de máster)",
         "location": "Saint-Paul-lez-Durance (Provenza)",
-        "deadline": "Primera tanda: 16/11/2026–13/12/2026. Segunda tanda: 01–28/03/2027. El 14/12/2026 la página no dice que esté cerrada y sigue invitando a solicitar.",
-        "dl_sort": "2026-12-13",
+        "deadline": "Primera tanda impresa: 16/11/2026–13/12/2026 (esa fecha ya pasó). Segunda tanda: 01–28/03/2027. El 19/12/2026 la página no dice que esté cerrada y sigue invitando a solicitar.",
+        "dl_sort": "2027-03-28",
         "start": "A acordar en la entrevista (indicarlo en la carta)",
         "duration": "Hasta 6 meses (ampliable a 1 año)",
         "pay": "No indicada en la web oficial",
@@ -525,7 +504,7 @@
         "why": "Fusión: hay temas de ingeniería, ciencia y seguridad. Se pueden elegir hasta 5 temas.",
         "req": "Estar matriculada durante las prácticas, pasaporte de un miembro de ITER (UE ✔), inglés fluido. Carta con fechas disponibles y documento de nacionalidad (DNI/pasaporte).",
         "url": "https://www.iter.org/public/jobs/internships",
-        "source": "iter.org + anuncio ITER (plazo de la ola 1)",
+        "source": "iter.org",
         "first_seen": "2026-11-25"
       },
       {
@@ -580,16 +559,16 @@
         "org": "Paul Scherrer Institut (PSI)",
         "title": "Summer Student Programme 2027",
         "location": "Villigen",
-        "deadline": "Aún no abierta el 14/12/2026: abre a mediados de diciembre de 2026 y cierra el 31/01/2027. Los enlaces de proyectos pueden seguir en la edición 2026.",
-        "dl_sort": "2026-12-15",
+        "deadline": "Abierta el 19/12/2026. Cierra el 31/01/2027. Los anuncios de centro están publicados desde el 14/12/2026.",
+        "dl_sort": "2027-01-31",
         "start": "Programa central: 02/07–20/08/2027",
         "duration": "Normalmente 8–12 semanas",
         "pay": "Ayuda económica para manutención en la zona (importe no indicado)",
         "hours": "Presencial",
         "fit": 4,
-        "status": "proxima",
+        "status": "abierta",
         "why": "Tiene un centro de Ingeniería y Ciencias Nucleares y otro de Energía y Medio Ambiente. Encaja con su máster.",
-        "req": "Al menos 3 años de universidad: grado completo y matriculada en un máster (✔); no se admite si ya se termina el máster antes del verano. Solo se puede solicitar un centro. CV (máx. 2 pág.) y carta (1 pág.). Resolución esperada en abril de 2027.",
+        "req": "Al menos 3 años de universidad: grado completo y matriculada en un máster (✔); no se admite si ya se termina el máster antes del verano de 2027. Solo se puede solicitar un centro. CV tabular (máx. 2 pág.); las cartas de referencia son opcionales y no se espera carta de motivación. Tras el cierre se eligen hasta 2 proyectos. Resolución esperada en abril de 2027.",
         "url": "https://www.psi.ch/en/summerstudents/how-to-apply",
         "source": "psi.ch",
         "first_seen": "2026-11-25"
@@ -1313,7 +1292,7 @@
       },
       {
         "name": "ITER, ola 2",
-        "detail": "Se abrirá del 01/03 al 28/03/2027 con nuevos temas.",
+        "detail": "La página del 19/12/2026 sigue imprimiendo la segunda tanda del 01/03 al 28/03/2027.",
         "url": "https://www.iter.org/public/jobs/internships"
       },
       {
@@ -1325,12 +1304,12 @@
     "timeline": [
       {
         "date": "13/12/2026",
-        "event": "Cierra la ola 1 de prácticas de ITER",
+        "event": "Terminó la ventana impresa de la ola 1 de ITER; el 19/12 la página no dice que esté cerrada",
         "kind": "dl"
       },
       {
         "date": "Mediados de dic. 2026",
-        "event": "Abren las solicitudes del PSI Summer Student 2027",
+        "event": "Abrieron las solicitudes del PSI Summer Student 2027 (anuncios del 14/12/2026)",
         "kind": "open"
       },
       {
