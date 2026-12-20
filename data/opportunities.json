@@ -1,5 +1,5 @@
 {
-  "updated": "19/12/2026",
+  "updated": "20/12/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -217,31 +217,6 @@
       "first_seen": "2026-11-25"
     },
     {
-      "id": "westinghouse-training",
-      "org": "Westinghouse Electric Spain",
-      "title": "Innovative Training Intern (Engineer)",
-      "location": "San Sebastián de los Reyes (Madrid)",
-      "modality": "hibrido",
-      "modality_label": "Híbrido (remoto + oficina)",
-      "hours": "No indicadas",
-      "hours_confirmed": false,
-      "pay": "Remunerada (importe no indicado)",
-      "pay_confirmed": true,
-      "deadline": "No indicada",
-      "start": "6 meses 'a partir de septiembre' (el anuncio no dice de qué año)",
-      "fit": 3,
-      "fit_reason": "Sector nuclear, híbrido y remunerada; prepara material de formación y simulación para centrales, no materiales.",
-      "caveats": "Pide grado en mecánica, eléctrica o energía. Confirma la fecha de inicio: el anuncio podría ser de una edición anterior republicada.",
-      "categories": [
-        "nuclear"
-      ],
-      "status": "por_confirmar",
-      "url": "https://www.linkedin.com/jobs/view/4438320744/",
-      "source": "LinkedIn",
-      "verified_on": "2026-11-25",
-      "first_seen": "2026-11-25"
-    },
-    {
       "id": "enertis-testing-lab",
       "org": "Enertis Applus+",
       "title": "Beca Testing – Laboratorio (módulos fotovoltaicos)",
@@ -314,7 +289,7 @@
       "status": "por_confirmar",
       "url": "https://empre.teamtailor.com/jobs/7096801-becarios-as-career-opportunities",
       "source": "Portal de empleo de EAG (Teamtailor)",
-      "verified_on": "2026-12-12",
+      "verified_on": "2026-12-20",
       "first_seen": "2026-11-25"
     }
   ],
@@ -346,7 +321,7 @@
   "upcoming": [
     {
       "name": "CSIC – JAE Intro",
-      "detail": "El 08/12/2026 la sede dice «JAE Intro ICU 2027 (Próximamente)» y «JAE INTRO 2026 (CERRADA)». Sigue sin fecha de la convocatoria 2027. El formato de 2026 fue 20 h/semana y 600 €/mes.",
+      "detail": "El 20/12/2026 la sede sigue en «JAE Intro ICU 2027 (Próximamente)» y «JAE INTRO 2026 (CERRADA)». Sigue sin fecha de la convocatoria 2027. El formato de 2026 fue 20 h/semana y 600 €/mes.",
       "url": "https://sede.csic.gob.es/tramites/programa-jae"
     },
     {
@@ -356,13 +331,13 @@
     },
     {
       "name": "IMDEA Materiales – Research Initiation Fellowship",
-      "detail": "El 08/12/2026 la página de prácticas dice que hay 0 ofertas. La convocatoria Research Initiation Fellowship sigue sin vacantes abiertas.",
+      "detail": "El 20/12/2026 la página de prácticas dice que hay 0 ofertas. La convocatoria Research Initiation Fellowship sigue sin vacantes abiertas.",
       "url": "https://jobs.materials.imdea.org/internship"
     },
     {
       "name": "UAM – Convocatorias conjuntas mensuales",
-      "detail": "La conjunta nacional de noviembre cerró el 25/11/2026 y el 30/11 figura «En evaluación». La de diciembre no estaba publicada.",
-      "url": "https://www.uam.es/uam/investigacion/ofertas-empleo/contrato-conjuntanoviembre2026nacional"
+      "detail": "La conjunta nacional de diciembre está abierta del 14/12/2026 al 28/12/2026. Es una oferta de contrato de investigadores y técnicos de apoyo, no una práctica de estudiante.",
+      "url": "https://www.uam.es/uam/investigacion/ofertas-empleo/contrato-conjuntadiciembre2026nacional"
     },
     {
       "name": "UPM – COIE (plataforma de prácticas)",
@@ -479,6 +454,11 @@
     {
       "name": "Pase del 19/12/2026 · carril 1",
       "detail": "ITER sigue invitando a solicitar tras la ventana del 13/12 y lista la segunda tanda del 01 al 28/03/2027. PSI Summer 2027 ya está abierta y cierra el 31/01/2027. CERN Summer sigue al 21/01/2027. ACCIONA Agua: Workday en mantenimiento y luego 429; no se confirma el cierre del 15/12. Creara eficiencia: el enlace de LinkedIn da 404 y la web oficial ya no lista esa beca. Moeve Welcome U: combustibles/HVO, pricing y eventos, fuera de perfil. Analytical Innovation no está en el portal oficial.",
+      "status": "parcial"
+    },
+    {
+      "name": "Pase del 20/12/2026 · carril 2",
+      "detail": "PSI Summer 2027 sigue abierta y cierra el 31/01/2027. CERN Summer sigue al 21/01/2027. ACCIONA Agua en Workday dio 429. EAG sigue a 25–30 h sin sueldo. Westinghouse: el Innovative Training Intern de Madrid da 404 en LinkedIn y no está en el portal oficial. El Chemical Engineering Intern es en L'Hospitalet. CIEMAT respondió: predoctorales y escalas, sin prácticas universitarias. JAE Intro 2027 próximamente. IMDEA Materiales, 0 prácticas. UAM diciembre: contratos, cierre 28/12/2026.",
       "status": "parcial"
     }
   ],

@@ -2,6 +2,58 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2026-12-20 · carril 2 · semana ISO 51
+
+Plazos hasta el 10/01/2027. El primer pendiente era releer ACCIONA Agua. El carril 2 es la lista B. CIEMAT se reintentó.
+
+Aplicar esta semana:
+- PSI Summer 2027 — sigue abierta y cierra el 31/01/2027. https://www.psi.ch/en/summerstudents/how-to-apply
+- CERN Summer 2027 — sigue abierta y cierra el 21/01/2027 a las 23:59 de Ginebra. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+- EAG — la beca de Madrid sigue: 25–30 h de mañana. El sueldo no aparece. El Departamento de Seguridad sigue pidiendo cálculos radiológicos. https://empre.teamtailor.com/jobs/7096801-becarios-as-career-opportunities
+
+Preguntar antes de aplicar:
+- EAG — la remuneración, que el anuncio sigue sin publicar.
+- ACCIONA Agua — el fin de anuncio anotado era el 15/12/2026. Hoy Workday dio 429. La ficha se queda hasta poder confirmar si el anuncio sigue o ha cerrado.
+
+Radar o largo plazo:
+- Framatome Spain, prácticas de IA en Pozuelo — la ficha de Talentoteca sigue a 7 h/día y 1.050 €. Sigue en radar por horas. https://www.talentoteca.es/finder/details/04885702/practicas-en-proyectos-ia-madrid
+- CSIC JAE Intro — la sede sigue en «JAE Intro ICU 2027 (Próximamente)» y 2026 cerrada. https://sede.csic.gob.es/tramites/programa-jae
+- IMDEA Materiales — la página de prácticas sigue en 0 ofertas. https://jobs.materials.imdea.org/internship
+- UAM — la conjunta nacional de diciembre está abierta del 14/12 al 28/12/2026. Es contrato de investigadores y técnicos, no práctica de estudiante. https://www.uam.es/uam/investigacion/ofertas-empleo/contrato-conjuntadiciembre2026nacional
+- CIEMAT — la web de empleo respondió. Lista predoctorales y escalas de OPI. No hay práctica universitaria. https://www.ciemat.es/ofertas-de-empleo
+- IMDEA Energía — hay un puesto de ingeniero de planta piloto electroquímica, publicado el 17/12/2026 y con cierre el 31/12/2026. Es empleo, no práctica de estudiante. https://jobs.energy.imdea.org/
+
+Descartadas:
+- Westinghouse, Innovative Training Intern (Engineer), San Sebastián de los Reyes — el enlace guardado de LinkedIn da 404 y el portal oficial no lista ese puesto. Sale de la lista activa. https://www.linkedin.com/jobs/view/4438320744/
+- Westinghouse, Chemical Engineering Intern, L'Hospitalet de l'Infant — remunerada y a tiempo parcial, presencial, escuela de formación. Fuera de Madrid. No dice las horas. https://careers.westinghousenuclear.com/job/L%27Hospitalet-de-L%27Infant-Chemical-Engineering-Intern-T-43890/1420037800/
+- Westinghouse, Instructor Intern y Instrumentation and Control Engineering Intern — Almaraz y L'Hospitalet, fuera de Madrid.
+- EAG, Beca Documentalista — 25–30 h en Madrid, pero pide Información y Documentación o Biblioteconomía. No es química ni nuclear. https://empre.teamtailor.com/jobs/8704783-beca-documentalista
+- ENRESA — las convocatorias abiertas son de personal titulado u oficios, no una beca de máster. https://www.enresa.es/empleo-trabaja-con-nosotros/
+- CSN — la página de becas sigue en la convocatoria de 2024. https://www.csn.es/becas
+- Framatome — el portal oficial no devuelve ofertas de Madrid, Pozuelo ni España. https://framatome-career.talent-soft.com/
+- Sener — las becas de Madrid son de software o hardware aeroespacial, no de química ni nuclear. https://www.engineering-jobs.sener/jobs?query=beca
+- IDOM — la página de empleos no lista vacantes. https://www.idom.com/empleos/
+- IDAE — solo bolsas de técnicos y administrativos. https://www.idae.es/conozcanos/recursos-humanos/bolsas-de-trabajo
+- IMDEA Nanociencia — postdoc y gestión, no prácticas. https://www.nanociencia.imdea.org/es/empleo
+
+No se pudo revisar:
+- ACCIONA Agua en Workday — 429. No reintento. El fin de anuncio del 15/12/2026 se queda como estaba.
+- ENUSA — la web de empleo no lista vacantes y la bolsa Cegid pide JavaScript y captcha. https://www.enusa.es/trabaja-con-nosotros/
+- GDES — el canal de España no muestra un listado de ofertas en el HTML. https://gdes.com/corporate/es/unete-a-nuestro-equipo-gdes-corporate/
+- UCM — la página de investigación no lista convocatorias de personal. https://www.ucm.es/investigacion/convocatorias-de-personal-investigador
+- URJC — la página del servicio de investigación no lista una práctica. https://www.urjc.es/i-d-i/servicio-de-investigacion
+- UC3M — la home de empleo no lista una práctica de estudiante. https://www.uc3m.es/empleo/inicio
+- UAH — el tablón habla de una beca DALÍ 2027, sin ficha abierta en esa página. https://www.uah.es/es/investigacion/
+- Técnicas Reunidas — la página de prácticas no publica una convocatoria concreta con horas. https://www.tecnicasreunidas.es/es/empleo/programas-practicas/
+- UPM HRS4R — las ofertas destacadas están cerradas o son de personal investigador. https://web.upm.es/hrs4r/
+- CIEMAT por curl — el certificado TLS no valida; la lectura se hizo por otra vía y la página sí respondió.
+
+Pendiente para el próximo run:
+- Releer ACCIONA Agua en Workday cuando no dé 429, y sacarla si el anuncio ya no está.
+- El 31/12 comprobar si la OCDE ha republicado la vacante.
+- Reintentar la bolsa de empleo de ENUSA y el listado de GDES.
+- Framatome, EDF, Orano, newcleo y EUROfusion siguen en el carril 3.
+
 ## 2026-12-19 · carril 1 · semana ISO 51
 
 Plazos hasta el 09/01/2027. Los pases del 15, 16, 17 y 18/12 no corrieron. El primer pendiente era confirmar ACCIONA Agua en Workday. El carril 1 es la lista A.
