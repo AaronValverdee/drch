@@ -2,6 +2,63 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2026-12-21 · carril 3 · semana ISO 52
+
+Plazos hasta el 11/01/2027. El primer pendiente era releer ACCIONA Agua. El carril 3 es la lista C. El log pedía Framatome, EDF, Orano, newcleo y EUROfusion.
+
+Aplicar esta semana:
+- PSI Summer 2027 — sigue abierta y cierra el 31/01/2027. https://www.psi.ch/en/summerstudents/how-to-apply
+- CERN Summer 2027 — sigue abierta y cierra el 21/01/2027 a las 23:59 de Ginebra. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+- CERN Short Term, química y materiales — la ficha oficial sigue abierta y cierra el 01/11/2027 a las 23:59 de Ginebra. 1.593 CHF/mes. El enlace pasa a careers.cern. https://careers.cern/jobs/short-term-internship-2027-chemical-materials-process-engineering/
+- ASNR, yodo-129 — el stage sigue en el portal oficial, en Le Vésinet, inicio 01/02/2027, sin teletrabajo. El enlace de LinkedIn ya no hace falta. https://asnr-career.talent-soft.com/offre-de-emploi/emploi-stage-ingenieur-etude-et-recherche-en-chimie-junior-h-f_1819.aspx
+- Framatome Lyon, química del sodio — la ficha oficial sigue. Publica 12.600–17.400 € anuales y no dice duración ni horas. https://framatome-career.talent-soft.com/offre-de-emploi/emploi-stage-ingenieur-chimie-du-sodium-f-h_28297.aspx
+- Framatome, granallado de materiales — stage de 6 meses en La Défense, publicado el 11/12/2026. Pide ciencia de materiales y habla de corrosión bajo tensión. Nueva ficha `fra-grenaillage`. https://framatome-career.talent-soft.com/offre-de-emploi/emploi-stage-materiaux-optimisation-d-un-procede-de-grenaillage-f-h_28468.aspx
+- ITER — la página sigue imprimiendo la primera tanda del 16/11 al 13/12/2026 y la segunda del 01 al 28/03/2027. No dice que esté cerrada. https://www.iter.org/public/jobs/internships
+- CEA Cadarache, punto de fusión del combustible — la ficha oficial sigue: 6 meses, disponibilidad 01/02/2027. https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-developpement-d-une-experience-pour-la-mesure-du-point-de-fusion-du-combustible-h-f_42311.aspx
+
+Preguntar antes de aplicar:
+- Framatome, granallado — si el rango anual publicado es la gratificación del stage, y las horas.
+- Framatome, química del sodio — duración, horas e inicio.
+- Andra, resuspensión — duración, horas y gratificación. Nueva ficha `andra-remise-suspension`. https://andra-career.talent-soft.com/offre-de-emploi/emploi-stage-analyse-critique-surete-nucleaire-f-h_681.aspx
+
+Radar o largo plazo:
+- Andra — el stage de análisis crítico de coeficientes de resuspensión es de seguridad de residuos, en Châtenay-Malabry. Encaje 3: es análisis, no laboratorio.
+- CEA IRESNE — el PDF 2027 se descargó. Incluye un stage de química analítica de compuestos orgánicos en residuos, en el LARC de Cadarache. El buscador de emploi.cea.fr no devolvió esa oferta con la palabra Orbitrap. Sin ficha hasta que haya anuncio individual.
+- OCDE — el 21/12 la página sigue en admisión continua, con NEA e IEA. La comprobación de republicación queda para el 31/12. https://www.oecd.org/en/about/careers/internships.html
+- SCK CEN — la lista de temas de TFM y prácticas sigue publicada. https://www.sckcen.be/en/thesis-and-internship-topics
+- IAEA — el programa sigue: 1.450 €/mes, de 3 a 12 meses. https://www.iaea.org/about/employment/internships
+- F4E — la página del programa sigue publicada y habla de acoger trainees en octubre de 2026. No hay una convocatoria nueva abierta. https://fusionforenergy.europa.eu/traineeships/
+- CERN Technical Studentship — no hay plazas abiertas. https://careers.cern/programmes/technical-studentship/
+
+Descartadas:
+- ACCIONA Agua — Workday responde y marca `postingAvailable: false`. Sale de la lista de Madrid y del top 5. Entra EAG, que tiene fit 4 y horas confirmadas. https://acciona.wd3.myworkdayjobs.com/en-US/ACCIONA_Employment_Channel/job/Madrid/Beca-Apoyo-a-la-Innovacin_20098182
+- Framatome, permeación de tritio — la URL oficial redirige a la portada. Sale de internacional. https://framatome-career.talent-soft.com/offre-de-emploi/emploi-stage-etude-de-la-permeation-et-du-degazage-du-tritium-dans-les-materiaux-f-h_27933.aspx
+- CEA Saclay, acero irradiado (_42060); CEA Marcoule, radioquímica (_41916); CEA Cadarache, CABRI (_42431) y microestructuras 3D (_42728) — las fichas oficiales redirigen a la portada.
+- CEA Marcoule, radiólisis — el enlace de LinkedIn da 404 y el buscador del CEA solo devuelve un postdoc. https://www.linkedin.com/jobs/view/4478146915/
+- ASNR, cromo — LinkedIn 404 y el portal oficial no lista esa palabra. Bitumen (_1767) y Téléray (_1787) redirigen a la portada.
+- EDF, tasa de dosis de combustible gastado — el enlace de LinkedIn da 404. https://www.linkedin.com/jobs/view/4488897442/
+- Orano, evaluación de recursos de uranio no convencional — stage de 6 meses en Châtillon, inicio 01/02/2027, híbrido. Pide minas, geología y economía minera, no química. https://jobs.orano.group/en_US/jobs/JobDetail/Evaluation-de-ressources-en-uranium-non-conventionnel-F-H/17669
+- Orano, otros stages del listado — planificación, RR. HH., estrategia y asistencia de proyecto. No son química ni laboratorio.
+- ASNR, calidad, tectónica, genio civil e IA — fuera de perfil.
+- Andra, stage de comunicación — no es química ni laboratorio.
+
+No se pudo revisar:
+- LinkedIn — tras varios 404, la siguiente ficha dio 429. No reintento. Quedan sin releer asnr-loca, asnr-mircom, cea-crit, cea-surete, cea-decay, cea-mhd, orano-emb, fra-3d y corrosion-andra.
+- EDF — el listado de ofertas dio 403. No reintento. https://www.edf.fr/edf-recrute
+- EUROfusion — WebFetch 500 y curl con TLS inválido. https://euro-fusion.org/programme/training-and-education/
+- CEA DAM — el PDF del catálogo dio 503. https://www-dam.cea.fr/dam/wp-content/uploads/2026/10/Livret.StagesDAM.2027.pdf
+- newcleo — la home no lista vacantes y /careers da 404. https://www.newcleo.com/
+- Jimmy Energy — la página de Welcome to the Jungle no respondió a tiempo.
+- Stellaria — la web corporativa no lista una práctica. https://www.stellaria.fr/
+- KIT y NRG Pallas — no cupieron después de los portales pendientes.
+
+Pendiente para el próximo run:
+- Releer en LinkedIn las fichas internacionales que quedaron tras el 429, sin insistir si vuelve a bloquear.
+- Reintentar EDF, EUROfusion y el PDF del DAM.
+- El 31/12 comprobar si la OCDE ha republicado la vacante.
+- Buscar en emploi.cea.fr el stage IRESNE de compuestos orgánicos en residuos cuando tenga anuncio individual.
+- El carril 0 del próximo día laborable es tableros de Madrid. ENUSA y GDES siguen pendientes del carril 2.
+
 ## 2026-12-20 · carril 2 · semana ISO 51
 
 Plazos hasta el 10/01/2027. El primer pendiente era releer ACCIONA Agua. El carril 2 es la lista B. CIEMAT se reintentó.
