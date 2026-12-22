@@ -1,5 +1,5 @@
 {
-  "updated": "21/12/2026",
+  "updated": "22/12/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -67,22 +67,22 @@
       "location": "Madrid",
       "modality": "no_indicado",
       "modality_label": "No indicada",
-      "hours": "Part-time (según LinkedIn); horario adaptado a tu disponibilidad e itinerario formativo",
-      "hours_confirmed": true,
+      "hours": "Flexibilidad con objetivos y horarios académicos. La web no publica el número de horas.",
+      "hours_confirmed": false,
       "pay": "Ayuda al estudio remunerada (importe no indicado)",
       "pay_confirmed": true,
       "deadline": "No indicada (candidaturas abiertas desde el 2/11)",
       "start": "1.ª edición: febrero 2027 (unos 6 meses, ampliable)",
       "fit": 4,
       "fit_reason": "Programa de prácticas de una energética pensado para compaginar con estudios; admite máster y TFM vinculado.",
-      "caveats": "Requisitos: último año de grado o máster, ≥50 % de créditos y convenio. El área concreta se asigna en el proceso.",
+      "caveats": "El enlace de LinkedIn da 404. La web oficial del programa sigue abierta desde el 2/11. Requisitos: grado o máster con al menos el 50 % de créditos y convenio. El área se asigna en el proceso.",
       "categories": [
         "energia"
       ],
-      "status": "cumple",
-      "url": "https://www.linkedin.com/jobs/view/4489556639/",
-      "source": "LinkedIn (oferta de Naturgy); info del programa en naturgy.com/programa-impulso",
-      "verified_on": "2026-11-25",
+      "status": "por_confirmar",
+      "url": "https://www.naturgy.com/programa-impulso",
+      "source": "naturgy.com, programa Impulsa",
+      "verified_on": "2026-12-22",
       "first_seen": "2026-11-25"
     },
     {
@@ -108,7 +108,7 @@
       "status": "cumple",
       "url": "https://www.talentoteca.es/finder/details/72902544/westem-practicas-para-talento-femenino-stem-digital-industries-smart-infrastructure",
       "source": "Talentoteca (FUE)",
-      "verified_on": "2026-12-19",
+      "verified_on": "2026-12-22",
       "first_seen": "2026-11-25"
     },
     {
@@ -134,34 +134,7 @@
       "status": "cumple",
       "url": "https://www.talentoteca.es/finder/details/87794817/practicas-innovacion",
       "source": "Talentoteca (FUE), programa START",
-      "verified_on": "2026-12-19",
-      "first_seen": "2026-11-25"
-    },
-    {
-      "id": "ignis-proyectos-energeticos",
-      "org": "IGNIS",
-      "title": "Beca en Proyectos Energéticos Industriales",
-      "location": "Madrid",
-      "modality": "no_indicado",
-      "modality_label": "No indicada",
-      "hours": "No indicadas (LinkedIn la etiqueta 'Full-time')",
-      "hours_confirmed": false,
-      "pay": "No indicada",
-      "pay_confirmed": false,
-      "deadline": "No indicada (publicada hace ~2 semanas)",
-      "start": "No indicado",
-      "fit": 3,
-      "fit_reason": "Estudios técnico-económicos de autoconsumo, cogeneración y almacenamiento con baterías (BESS); valoran Python.",
-      "caveats": "Pide estar cursando Industrial, Energía, Minas o similar. Confirmar horas y bolsa.",
-      "categories": [
-        "almacenamiento",
-        "consultoria",
-        "energia"
-      ],
-      "status": "por_confirmar",
-      "url": "https://www.linkedin.com/jobs/view/4485846711/",
-      "source": "LinkedIn",
-      "verified_on": "2026-11-25",
+      "verified_on": "2026-12-22",
       "first_seen": "2026-11-25"
     },
     {
@@ -187,7 +160,7 @@
       "status": "por_confirmar",
       "url": "https://www.linkedin.com/jobs/view/4481245305/",
       "source": "LinkedIn",
-      "verified_on": "2026-11-25",
+      "verified_on": "2026-12-22",
       "first_seen": "2026-11-25"
     },
     {
@@ -213,7 +186,7 @@
       "status": "por_confirmar",
       "url": "https://www.linkedin.com/jobs/view/4485524017/",
       "source": "LinkedIn",
-      "verified_on": "2026-11-25",
+      "verified_on": "2026-12-22",
       "first_seen": "2026-11-25"
     },
     {
@@ -238,7 +211,7 @@
       "status": "por_confirmar",
       "url": "https://www.linkedin.com/jobs/view/4493008788/",
       "source": "LinkedIn",
-      "verified_on": "2026-11-25",
+      "verified_on": "2026-12-22",
       "first_seen": "2026-11-25"
     },
     {
@@ -310,7 +283,7 @@
     },
     {
       "name": "UAM – Convocatorias conjuntas mensuales",
-      "detail": "La conjunta nacional de diciembre está abierta del 14/12/2026 al 28/12/2026. Es una oferta de contrato de investigadores y técnicos de apoyo, no una práctica de estudiante.",
+      "detail": "El 22/12/2026 la conjunta nacional de diciembre sigue abierta del 14/12/2026 al 28/12/2026. Es contrato de investigadores y técnicos, no práctica de estudiante.",
       "url": "https://www.uam.es/uam/investigacion/ofertas-empleo/contrato-conjuntadiciembre2026nacional"
     },
     {
@@ -438,6 +411,11 @@
     {
       "name": "Pase del 21/12/2026 · carril 3",
       "detail": "PSI sigue abierta al 31/01/2027. CERN Summer sigue al 21/01/2027. ITER sigue invitando a solicitar y lista la segunda tanda en marzo. ACCIONA Agua: Workday marca postingAvailable false. Framatome: química del sodio sigue; tritio retirado; nuevo stage de granallado. ASNR: yodo-129 sigue en el portal oficial; cromo, bitumen y Téléray retirados. CEA: varias fichas oficiales redirigen a la portada. Andra: stage de resuspensión. Orano: el stage de uranio no convencional pide minas o geología. EDF 403. EUROfusion 500 y TLS. Catálogo DAM 503. IRESNE PDF descargado.",
+      "status": "parcial"
+    },
+    {
+      "name": "Pase del 22/12/2026 · carril 0",
+      "detail": "CERN Summer sigue al 21/01/2027. PSI sigue abierta al 31/01/2027. UAM diciembre sigue abierta hasta el 28/12/2026. LinkedIn Madrid sí respondió. Naturgy Impulsa: el LinkedIn da 404 y la web oficial sigue abierta; las horas dejan de estar confirmadas. Ignis: LinkedIn 404 y la web de talento no lista la beca. Enagás innovación: jornada completa, sin enlace oficial porque Workday dio 429. EDP Energy Assessment: jornada completa, datos, y la ficha oficial dice solicitar hasta el 11/09/2026. InfoJobs 405 y captcha. Talentoteca no filtró Madrid. Euraxess no devolvió Madrid. COIE sin sesión.",
       "status": "parcial"
     }
   ],

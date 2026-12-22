@@ -2,6 +2,54 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2026-12-22 · carril 0 · semana ISO 52
+
+Plazos hasta el 12/01/2027. El carril 0 es tableros de Madrid. El primer pendiente del log era releer LinkedIn internacional; eso es del carril 3 y hoy no se recorre.
+
+Aplicar esta semana:
+- CERN Summer 2027 — sigue abierta y cierra el 21/01/2027 a las 23:59 de Ginebra. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+- PSI Summer 2027 — sigue abierta y cierra el 31/01/2027. https://www.psi.ch/en/summerstudents/how-to-apply
+- Naturgy Impulsa — el enlace de LinkedIn da 404. La web oficial del programa sigue abierta desde el 2/11, con ayuda remunerada, Madrid y flexibilidad académica. No publica el número de horas. El enlace de la ficha pasa a la web oficial. https://www.naturgy.com/programa-impulso
+- Siemens WeSTEM — la ficha de Talentoteca sigue: 5 h/día, 800 €, febrero 2027. https://www.talentoteca.es/finder/details/72902544/westem-practicas-para-talento-femenino-stem-digital-industries-smart-infrastructure
+- ACCIONA Energía, prácticas de innovación — la ficha sigue: 5 h/día, 650 €. https://www.talentoteca.es/finder/details/87794817/practicas-innovacion
+- Enertis, beca de laboratorio — LinkedIn sigue. Sigue sin horas ni sueldo. https://www.linkedin.com/jobs/view/4485524017/
+- Sonnedix, BESS Intern — LinkedIn sigue. Sigue sin horas ni sueldo. https://www.linkedin.com/jobs/view/4481245305/
+- FISAIR, beca de I+D — LinkedIn sigue: remunerada, mañana intensiva, horas no indicadas. https://www.linkedin.com/jobs/view/4493008788/
+
+Preguntar antes de aplicar:
+- Naturgy Impulsa — las horas, que la web oficial no publica.
+- Enertis, Sonnedix y FISAIR — horas y sueldo.
+
+Radar o largo plazo:
+- UAM — la conjunta nacional de diciembre sigue abierta hasta el 28/12/2026. Es contrato, no práctica de estudiante. https://www.uam.es/uam/investigacion/ofertas-empleo/contrato-conjuntadiciembre2026nacional
+- OCDE — el 22/12 la página sigue en admisión continua, con NEA e IEA. La republicación se mira el 31/12. https://www.oecd.org/en/about/careers/internships.html
+- Framatome Spain, IA en Pozuelo — Talentoteca sigue a 7 h/día. Sigue en radar. https://www.talentoteca.es/finder/details/04885702/practicas-en-proyectos-ia-madrid
+- Enagás, asuntos regulatorios — LinkedIn sigue a jornada completa. Sigue en radar. https://www.linkedin.com/jobs/view/4487808298/
+- Enagás, beca de innovación tecnológica, descarbonización y gases renovables — Madrid, pide ingeniería química, remuneración competitiva, jornada completa, 1 año. No entra en la lista de Madrid por horas. No hay ficha nueva de radar porque Workday dio 429 y el enlace visto es LinkedIn o Indeed. https://www.linkedin.com/jobs/view/4495712144/
+
+Descartadas:
+- IGNIS, beca en proyectos energéticos industriales — el enlace de LinkedIn da 404 y la web de talento no lista esa beca. Sale de la lista activa. https://www.linkedin.com/jobs/view/4485846711/
+- EDP, Energy Assessment Intern — el portal oficial la lista en Madrid, jornada completa, Power BI y datos de parques eólicos. La ficha dice solicitar hasta el 11/09/2026. No es química ni laboratorio. https://jobs.edp.com/job/Madrid-Energy-Assessment-Intern/1465719333/
+- Imagina Energía, Energy Management Intern — ofertas comerciales y Power BI. No publica horas ni sueldo. No es química ni I+D. https://www.linkedin.com/jobs/view/4501339253/
+- Nippon Gases — Indeed muestra un programa de prácticas a 25 h y 700 €, pero el portal oficial no lista vacantes. Sin enlace oficial, no hay ficha. https://nippongases.csod.com/ux/ats/careersite/1/home?c=nippongases
+- Talentoteca — el listado visible es de FP de ACCIONA o de prácticas fuera de Madrid. https://www.talentoteca.es/finder/
+- LinkedIn, otras fichas de la búsqueda — finanzas, M&A, selección de personal, datos, comercial y planificación EPC. Fuera de perfil.
+
+No se pudo revisar:
+- InfoJobs — la búsqueda dio 500 y luego 405 con captcha. No reintento. https://www.infojobs.net/
+- Enagás Workday — 429 al buscar becas. No reintento. https://enagas.wd3.myworkdayjobs.com/Portal_Externo
+- Talentoteca — el buscador no aplicó el filtro de Madrid ni de química en el HTML. Se reabrieron las fichas ya guardadas.
+- Euraxess — la búsqueda de chemistry y Madrid devolvió ofertas de otros países. https://euraxess.ec.europa.eu/jobs/search
+- COIE UPM — la home responde y las ofertas de dentro piden la cuenta. https://www.upm.es/
+- Indeed — respondió. Solo se usó para encontrar anuncios; el enlace final tiene que ser el de la empresa.
+
+Pendiente para el próximo run:
+- Releer Enagás en Workday cuando no dé 429 y, si la beca de innovación sigue y hay enlace oficial, dejarla en radar por jornada completa.
+- El 28/12 comprobar si cerró la conjunta de la UAM.
+- El 31/12 comprobar si la OCDE ha republicado la vacante.
+- Reintentar InfoJobs.
+- LinkedIn internacional, EDF, EUROfusion y el PDF del DAM siguen en el carril 3. ENUSA y GDES siguen en el carril 2.
+
 ## 2026-12-21 · carril 3 · semana ISO 52
 
 Plazos hasta el 11/01/2027. El primer pendiente era releer ACCIONA Agua. El carril 3 es la lista C. El log pedía Framatome, EDF, Orano, newcleo y EUROfusion.
