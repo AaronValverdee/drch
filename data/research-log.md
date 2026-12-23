@@ -2,6 +2,54 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2026-12-23 · carril 1 · semana ISO 52
+
+Plazos hasta el 13/01/2027. El primer pendiente era releer Enagás en Workday. El carril 1 es la lista A.
+
+Aplicar esta semana:
+- Repsol Talent Energy 2027 — Workday responde. El anuncio se titula ahora «Febrero/Marzo 2027» y la fecha de fin es el 31/03/2027. Antes figuraba el 30/06/2027. Sigue remunerada, 500–900 € según jornada, híbrida hasta el 40 %. Workday la marca Full time. https://repsol.wd3.myworkdayjobs.com/en-US/Repsol/job/Prcticas-Talent-Energy-2027---Primer-Semestre_84151-1
+- Iberdrola Alumni 2027 — sigue: part time, horario de mañana, Madrid y otras sedes, fin de anuncio 30/06/2027. El sueldo no aparece. https://iberdrola.wd3.myworkdayjobs.com/en-US/Iberdrola/job/XMLNAME------Programa-Prcticas-Alumni-2027_R-35158
+- Naturgy Impulsa — la web oficial sigue abierta desde el 2/11. No publica horas. https://www.naturgy.com/programa-impulso
+- Siemens WeSTEM — Talentoteca sigue: 5 h/día, 800 €, febrero 2027. https://www.talentoteca.es/finder/details/72902544/westem-practicas-para-talento-femenino-stem-digital-industries-smart-infrastructure
+- ACCIONA Energía, prácticas de innovación — Talentoteca sigue: 5 h/día, 650 €. https://www.talentoteca.es/finder/details/87794817/practicas-innovacion
+- Sonnedix, BESS Intern — el LinkedIn guardado sigue. Sigue sin horas ni sueldo. https://www.linkedin.com/jobs/view/4481245305/
+- CERN Summer 2027 — sigue abierta y cierra el 21/01/2027 a las 23:59 de Ginebra. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+- PSI Summer 2027 — sigue abierta y cierra el 31/01/2027. https://www.psi.ch/en/summerstudents/how-to-apply
+
+Preguntar antes de aplicar:
+- Repsol — media jornada en Technology Lab, y el nuevo fin de anuncio del 31/03/2027.
+- Iberdrola — el sueldo, que el anuncio sigue sin publicar.
+- Naturgy Impulsa — las horas.
+
+Radar o largo plazo:
+- UAM — la conjunta nacional de diciembre sigue abierta hasta el 28/12/2026. Es contrato, no práctica de estudiante. https://www.uam.es/uam/investigacion/ofertas-empleo/contrato-conjuntadiciembre2026nacional
+- OCDE — el 23/12 la página sigue en admisión continua, con NEA e IEA. La republicación se mira el 31/12. https://www.oecd.org/en/about/careers/internships.html
+- ACCIONA — la web de becas sigue hablando de 6 meses y jornada parcial o completa, sin un anuncio nuevo de laboratorio. https://www.acciona.com/es/nuestro-proposito/trabaja-con-nosotros/graduados-becas
+- Enagás — la web de empleo no lista la beca de innovación. Workday dio 429, así que no hay enlace oficial nuevo. Sigue sin ficha de radar.
+
+Descartadas:
+- Moeve — el sitemap oficial lista Welcome U de eventos internos y de combustibles/HVO. Pricing Excellence ya no aparece. Analytical Innovation sigue sin estar. https://jobs.moeveglobal.com/sitemap.xml
+- Endesa, Beca Planificación del mantenimiento y Oficina Técnica en la CT Granadilla — publicada el 21/12/2026, Canarias, no Madrid. https://jobs.enel.com/en_US/careers
+- Endesa, Ingenieros/as nuevas oportunidades — sigue siendo el anuncio de empleo visto el 19/12, no una práctica.
+- Redeia — la búsqueda de beca en Madrid no devuelve vacantes. https://talento.carrerasenred.com/search/?q=beca&locationsearch=Madrid
+- Creara — las ofertas activas siguen siendo jefe de obra, consultoría estratégica y analista de mercados. No hay beca nueva de laboratorio. https://www.creara.es/trabaja-con-nosotros/
+- Siemens — el buscador de internship Madrid no devolvió una práctica de Madrid. https://jobs.siemens.com/en_US/externaljobs
+- Omterra — la página de carreras no lista una práctica concreta. https://www.omterra.com/global/en/home/careers/working-with-us.html
+- Ignis — la página de talento no lista una práctica. https://ignis.es/talento/
+
+No se pudo revisar:
+- Enagás Workday — 429. No reintento. https://enagas.wd3.myworkdayjobs.com/Portal_Externo
+- ACCIONA Workday, búsqueda de beca Madrid — 429. No reintento. La portada del canal sí cargó y no mostraba una beca de Madrid en esa primera página.
+- Sonnedix careers — la página no lista la vacante; el LinkedIn guardado sí respondió.
+- Endesa, ficha de Granadilla — la lectura de la ficha no terminó. El listado ya dice Canarias.
+
+Pendiente para el próximo run:
+- Releer Enagás en Workday cuando no dé 429.
+- El 28/12 comprobar si cerró la conjunta de la UAM.
+- El 31/12 comprobar si la OCDE ha republicado la vacante.
+- Reintentar la búsqueda de becas de ACCIONA en Workday.
+- InfoJobs sigue en el carril 0. LinkedIn internacional, EDF, EUROfusion y el PDF del DAM siguen en el carril 3. ENUSA y GDES siguen en el carril 2.
+
 ## 2026-12-22 · carril 0 · semana ISO 52
 
 Plazos hasta el 12/01/2027. El carril 0 es tableros de Madrid. El primer pendiente del log era releer LinkedIn internacional; eso es del carril 3 y hoy no se recorre.

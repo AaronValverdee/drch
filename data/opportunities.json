@@ -1,5 +1,5 @@
 {
-  "updated": "22/12/2026",
+  "updated": "23/12/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -12,7 +12,7 @@
     {
       "id": "repsol-talent-energy",
       "org": "Repsol",
-      "title": "Prácticas Talent Energy 2027 – Primer semestre",
+      "title": "Prácticas Talent Energy 2027 – Febrero/Marzo 2027",
       "location": "Campus Repsol (Madrid) o Repsol Technology Lab (Móstoles), entre otras sedes",
       "modality": "hibrido",
       "modality_label": "Híbrido: hasta 40 % en remoto (según universidad y área)",
@@ -20,8 +20,8 @@
       "hours_confirmed": false,
       "pay": "500–900 €/mes según perfil y jornada",
       "pay_confirmed": true,
-      "deadline": "No indicada (anuncio activo hasta 30/06/2027; revisan candidaturas de forma continua)",
-      "start": "Incorporaciones principales en febrero 2027",
+      "deadline": "31/03/2027 (fecha de fin del anuncio en Workday; revisan candidaturas de forma continua)",
+      "start": "Incorporaciones principales en febrero y septiembre; el anuncio dice febrero/marzo 2027",
       "fit": 4,
       "fit_reason": "Energía con opción de plaza en el Repsol Technology Lab (I+D), remuneración explícita, teletrabajo parcial y flexibilidad para estudios.",
       "caveats": "Workday la etiqueta como 'Full time' aunque el importe depende de la jornada: confirma media jornada en la entrevista. Áreas citadas: data/IA, tecnología, estrategia, sostenibilidad.",
@@ -32,7 +32,7 @@
       "status": "por_confirmar",
       "url": "https://repsol.wd3.myworkdayjobs.com/en-US/Repsol/job/Prcticas-Talent-Energy-2027---Primer-Semestre_84151-1",
       "source": "Portal de empleo de Repsol (Workday)",
-      "verified_on": "2026-11-30",
+      "verified_on": "2026-12-23",
       "first_seen": "2026-11-25"
     },
     {
@@ -57,7 +57,7 @@
       "status": "por_confirmar",
       "url": "https://iberdrola.wd3.myworkdayjobs.com/en-US/Iberdrola/job/XMLNAME------Programa-Prcticas-Alumni-2027_R-35158",
       "source": "Portal de empleo de Iberdrola (Workday)",
-      "verified_on": "2026-11-30",
+      "verified_on": "2026-12-23",
       "first_seen": "2026-11-25"
     },
     {
@@ -82,7 +82,7 @@
       "status": "por_confirmar",
       "url": "https://www.naturgy.com/programa-impulso",
       "source": "naturgy.com, programa Impulsa",
-      "verified_on": "2026-12-22",
+      "verified_on": "2026-12-23",
       "first_seen": "2026-11-25"
     },
     {
@@ -108,7 +108,7 @@
       "status": "cumple",
       "url": "https://www.talentoteca.es/finder/details/72902544/westem-practicas-para-talento-femenino-stem-digital-industries-smart-infrastructure",
       "source": "Talentoteca (FUE)",
-      "verified_on": "2026-12-22",
+      "verified_on": "2026-12-23",
       "first_seen": "2026-11-25"
     },
     {
@@ -134,7 +134,7 @@
       "status": "cumple",
       "url": "https://www.talentoteca.es/finder/details/87794817/practicas-innovacion",
       "source": "Talentoteca (FUE), programa START",
-      "verified_on": "2026-12-22",
+      "verified_on": "2026-12-23",
       "first_seen": "2026-11-25"
     },
     {
@@ -160,7 +160,7 @@
       "status": "por_confirmar",
       "url": "https://www.linkedin.com/jobs/view/4481245305/",
       "source": "LinkedIn",
-      "verified_on": "2026-12-22",
+      "verified_on": "2026-12-23",
       "first_seen": "2026-11-25"
     },
     {
@@ -283,7 +283,7 @@
     },
     {
       "name": "UAM – Convocatorias conjuntas mensuales",
-      "detail": "El 22/12/2026 la conjunta nacional de diciembre sigue abierta del 14/12/2026 al 28/12/2026. Es contrato de investigadores y técnicos, no práctica de estudiante.",
+      "detail": "El 23/12/2026 la conjunta nacional de diciembre sigue abierta del 14/12/2026 al 28/12/2026. Es contrato de investigadores y técnicos, no práctica de estudiante.",
       "url": "https://www.uam.es/uam/investigacion/ofertas-empleo/contrato-conjuntadiciembre2026nacional"
     },
     {
@@ -416,6 +416,11 @@
     {
       "name": "Pase del 22/12/2026 · carril 0",
       "detail": "CERN Summer sigue al 21/01/2027. PSI sigue abierta al 31/01/2027. UAM diciembre sigue abierta hasta el 28/12/2026. LinkedIn Madrid sí respondió. Naturgy Impulsa: el LinkedIn da 404 y la web oficial sigue abierta; las horas dejan de estar confirmadas. Ignis: LinkedIn 404 y la web de talento no lista la beca. Enagás innovación: jornada completa, sin enlace oficial porque Workday dio 429. EDP Energy Assessment: jornada completa, datos, y la ficha oficial dice solicitar hasta el 11/09/2026. InfoJobs 405 y captcha. Talentoteca no filtró Madrid. Euraxess no devolvió Madrid. COIE sin sesión.",
+      "status": "parcial"
+    },
+    {
+      "name": "Pase del 23/12/2026 · carril 1",
+      "detail": "UAM diciembre sigue abierta hasta el 28/12/2026. CERN Summer sigue al 21/01/2027. PSI sigue abierta al 31/01/2027. Repsol Talent Energy: Workday pone fin el 31/03/2027, antes el 30/06/2027, y el título dice febrero/marzo 2027. Iberdrola Alumni sigue hasta el 30/06/2027. Naturgy Impulsa sigue en la web oficial. Enagás Workday dio 429. Moeve: Welcome U de eventos y combustibles/HVO; no hay Analytical Innovation. Endesa: beca en Granadilla, Canarias. ACCIONA Workday: la búsqueda de beca Madrid dio 429.",
       "status": "parcial"
     }
   ],
