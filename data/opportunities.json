@@ -1,5 +1,5 @@
 {
-  "updated": "23/12/2026",
+  "updated": "24/12/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -236,7 +236,7 @@
       "status": "por_confirmar",
       "url": "https://empre.teamtailor.com/jobs/7096801-becarios-as-career-opportunities",
       "source": "Portal de empleo de EAG (Teamtailor)",
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-24",
       "first_seen": "2026-11-25"
     }
   ],
@@ -251,7 +251,7 @@
     {
       "org": "Framatome Spain (Pozuelo)",
       "title": "Prácticas en Proyectos IA (sector nuclear)",
-      "why": "Supera el límite: 7 h/día (35 h). Paga 1.050 €/mes, es semipresencial y empieza en noviembre de 2026.",
+      "why": "Supera el límite: 7 h/día (35 h). Paga 1.050 €/mes, es semipresencial y la ficha dice incorporación en febrero 2027.",
       "deadline": "No indicada",
       "url": "https://www.talentoteca.es/finder/details/04885702/practicas-en-proyectos-ia-madrid",
       "first_seen": "2026-11-25"
@@ -268,7 +268,7 @@
   "upcoming": [
     {
       "name": "CSIC – JAE Intro",
-      "detail": "El 20/12/2026 la sede sigue en «JAE Intro ICU 2027 (Próximamente)» y «JAE INTRO 2026 (CERRADA)». Sigue sin fecha de la convocatoria 2027. El formato de 2026 fue 20 h/semana y 600 €/mes.",
+      "detail": "El 24/12/2026 la sede sigue en «JAE Intro ICU 2027 (Próximamente)» y «JAE INTRO 2026 (CERRADA)». Sigue sin fecha de la convocatoria 2027. El formato de 2026 fue 20 h/semana y 600 €/mes.",
       "url": "https://sede.csic.gob.es/tramites/programa-jae"
     },
     {
@@ -278,12 +278,12 @@
     },
     {
       "name": "IMDEA Materiales – Research Initiation Fellowship",
-      "detail": "El 20/12/2026 la página de prácticas dice que hay 0 ofertas. La convocatoria Research Initiation Fellowship sigue sin vacantes abiertas.",
+      "detail": "El 24/12/2026 la página de prácticas dice que hay 0 ofertas. La convocatoria Research Initiation Fellowship sigue sin vacantes abiertas.",
       "url": "https://jobs.materials.imdea.org/internship"
     },
     {
       "name": "UAM – Convocatorias conjuntas mensuales",
-      "detail": "El 23/12/2026 la conjunta nacional de diciembre sigue abierta del 14/12/2026 al 28/12/2026. Es contrato de investigadores y técnicos, no práctica de estudiante.",
+      "detail": "El 24/12/2026 la conjunta nacional de diciembre sigue abierta del 14/12/2026 al 28/12/2026. Es contrato de investigadores y técnicos, no práctica de estudiante.",
       "url": "https://www.uam.es/uam/investigacion/ofertas-empleo/contrato-conjuntadiciembre2026nacional"
     },
     {
@@ -421,6 +421,11 @@
     {
       "name": "Pase del 23/12/2026 · carril 1",
       "detail": "UAM diciembre sigue abierta hasta el 28/12/2026. CERN Summer sigue al 21/01/2027. PSI sigue abierta al 31/01/2027. Repsol Talent Energy: Workday pone fin el 31/03/2027, antes el 30/06/2027, y el título dice febrero/marzo 2027. Iberdrola Alumni sigue hasta el 30/06/2027. Naturgy Impulsa sigue en la web oficial. Enagás Workday dio 429. Moeve: Welcome U de eventos y combustibles/HVO; no hay Analytical Innovation. Endesa: beca en Granadilla, Canarias. ACCIONA Workday: la búsqueda de beca Madrid dio 429.",
+      "status": "parcial"
+    },
+    {
+      "name": "Pase del 24/12/2026 · carril 2",
+      "detail": "UAM diciembre sigue abierta hasta el 28/12/2026. CERN Summer sigue al 21/01/2027. PSI sigue abierta al 31/01/2027. EAG sigue a 25–30 h sin sueldo. Westinghouse: prácticas en Almaraz y L'Hospitalet, no en Madrid. CIEMAT: predoctorales y escalas, sin práctica universitaria. JAE Intro 2027 próximamente. IMDEA Materiales, 0 prácticas. Framatome IA en Pozuelo sigue a 7 h/día, ahora con inicio en febrero 2027. ENUSA no respondió a tiempo. GDES España no lista vacantes. ENRESA: convocatorias de personal, no beca de máster.",
       "status": "parcial"
     }
   ],
