@@ -1,5 +1,5 @@
 {
-  "updated": "25/12/2026",
+  "updated": "26/12/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -108,7 +108,7 @@
       "status": "cumple",
       "url": "https://www.talentoteca.es/finder/details/72902544/westem-practicas-para-talento-femenino-stem-digital-industries-smart-infrastructure",
       "source": "Talentoteca (FUE)",
-      "verified_on": "2026-12-23",
+      "verified_on": "2026-12-26",
       "first_seen": "2026-11-25"
     },
     {
@@ -134,7 +134,7 @@
       "status": "cumple",
       "url": "https://www.talentoteca.es/finder/details/87794817/practicas-innovacion",
       "source": "Talentoteca (FUE), programa START",
-      "verified_on": "2026-12-23",
+      "verified_on": "2026-12-26",
       "first_seen": "2026-11-25"
     },
     {
@@ -160,7 +160,7 @@
       "status": "por_confirmar",
       "url": "https://www.linkedin.com/jobs/view/4481245305/",
       "source": "LinkedIn",
-      "verified_on": "2026-12-23",
+      "verified_on": "2026-12-26",
       "first_seen": "2026-11-25"
     },
     {
@@ -238,6 +238,58 @@
       "source": "Portal de empleo de EAG (Teamtailor)",
       "verified_on": "2026-12-24",
       "first_seen": "2026-11-25"
+    },
+    {
+      "id": "segula-reciclaje-fv",
+      "org": "SEGULA Technologies",
+      "title": "Beca Ingeniería Química – I+D+i / Procesos químicos y recuperación de materiales",
+      "location": "Madrid",
+      "modality": "no_indicado",
+      "modality_label": "No indicada",
+      "hours": "30 h/semana, lunes a viernes de 8:00 a 14:00",
+      "hours_confirmed": true,
+      "pay": "Beca remunerada (importe no indicado)",
+      "pay_confirmed": false,
+      "deadline": "No indicada",
+      "start": "Enero 2027 (3–4 meses)",
+      "fit": 4,
+      "fit_reason": "I+D de química: reciclaje de módulos fotovoltaicos y recuperación de plata por lixiviación, flotación y afinado. 30 h y convenio.",
+      "caveats": "La ficha dice remunerada y no publica el importe. El encabezado pone tiempo completo y el cuerpo fija 30 h. Pide grado o máster de Ingeniería Química o Industrial.",
+      "categories": [
+        "energia",
+        "investigacion"
+      ],
+      "status": "por_confirmar",
+      "url": "https://careers.segulatechnologies.com/es/annonce/4734429-beca-ingenieria-quimica-idi-procesos-quimicos-y-recuperacion-de-materiales-madrid",
+      "source": "Portal de empleo de SEGULA Technologies",
+      "verified_on": "2026-12-26",
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "segula-magnetocalorica",
+      "org": "SEGULA Technologies",
+      "title": "Beca Ingeniería Industrial – I+D+i / Termodinámica y diseño CAD",
+      "location": "Madrid",
+      "modality": "no_indicado",
+      "modality_label": "No indicada",
+      "hours": "30 h/semana, lunes a viernes de 8:00 a 14:00",
+      "hours_confirmed": true,
+      "pay": "Beca remunerada (importe no indicado)",
+      "pay_confirmed": false,
+      "deadline": "No indicada",
+      "start": "Enero 2027 (3–4 meses)",
+      "fit": 3,
+      "fit_reason": "I+D de refrigeración magnetocalórica: materiales magnéticos, fluidos y ciclo termodinámico. Acepta Ingeniería Química. También pide CAD.",
+      "caveats": "La ficha dice remunerada y no publica el importe. El encabezado pone tiempo completo y el cuerpo fija 30 h. El perfil pedido es grado de Ingeniería Industrial o Química.",
+      "categories": [
+        "energia",
+        "investigacion"
+      ],
+      "status": "por_confirmar",
+      "url": "https://careers.segulatechnologies.com/es/annonce/4734441-beca-ingenieria-industrial-idi-termodinamica-y-diseno-cad-madrid",
+      "source": "Portal de empleo de SEGULA Technologies",
+      "verified_on": "2026-12-26",
+      "first_seen": "2026-12-26"
     }
   ],
   "top5": [
@@ -245,7 +297,7 @@
     "iberdrola-alumni-2027",
     "naturgy-impulsa-2027",
     "eag-seguridad",
-    "siemens-westem-si"
+    "segula-reciclaje-fv"
   ],
   "radar": [
     {
@@ -263,6 +315,14 @@
       "deadline": "No indicada",
       "url": "https://www.linkedin.com/jobs/view/4487808298/",
       "first_seen": "2026-11-25"
+    },
+    {
+      "org": "Enagás",
+      "title": "Beca Innovación Tecnológica – Descarbonización y Gases Renovables",
+      "why": "Madrid, pide ingeniería química y toca hidrógeno e I+D+i, pero Workday la marca Full time y jornada completa.",
+      "deadline": "No indicada",
+      "url": "https://enagas.wd3.myworkdayjobs.com/en-US/Portal_Externo/job/BECA-INNOVACIN-TECNOLGICA---DESCARBONIZACIN-Y-GASES-RENOVABLES---MADRID_R0003977",
+      "first_seen": "2026-12-26"
     }
   ],
   "upcoming": [
@@ -283,7 +343,7 @@
     },
     {
       "name": "UAM – Convocatorias conjuntas mensuales",
-      "detail": "El 25/12/2026 la conjunta nacional de diciembre sigue abierta del 14/12/2026 al 28/12/2026. Es contrato de investigadores y técnicos, no práctica de estudiante.",
+      "detail": "El 26/12/2026 la conjunta nacional de diciembre sigue abierta del 14/12/2026 al 28/12/2026. Es contrato de investigadores y técnicos, no práctica de estudiante.",
       "url": "https://www.uam.es/uam/investigacion/ofertas-empleo/contrato-conjuntadiciembre2026nacional"
     },
     {
@@ -431,6 +491,11 @@
     {
       "name": "Pase del 25/12/2026 · carril 3",
       "detail": "UAM diciembre sigue abierta hasta el 28/12/2026. OCDE sigue en admisión continua. IMDEA Energía: el puesto de ingeniero cierra el 31/12/2026. CERN Summer sigue al 21/01/2027. PSI Summer sigue al 31/01/2027. CERN Technical Studentship 2027-2 abierta, materiales hasta el 03/03/2027. Nuevas fichas: PSI polímeros porosos, ASNR tritio y microplásticos, CEA hidrógeno, DHC y fluencia de vainas, CEA criticidad. ASNR APRP pasa al portal oficial. Se retiran CH3I y corrosión Andra. LinkedIn dio 429. EDF: la portada responde y las fichas de oferta dan 404. EUROfusion 500. PDF del DAM 503. El PDF IRESNE sigue con el tema de compuestos orgánicos; emploi.cea.fr no tiene ficha individual.",
+      "status": "parcial"
+    },
+    {
+      "name": "Pase del 26/12/2026 · carril 0",
+      "detail": "UAM diciembre sigue abierta hasta el 28/12/2026. OCDE sigue en admisión continua. IMDEA Energía: el puesto de ingeniero cierra el 31/12/2026. CERN Summer sigue al 21/01/2027. PSI sigue abierta al 31/01/2027. LinkedIn Madrid respondió; al releer fichas dio 429. Talentoteca: WeSTEM y ACCIONA Innovación siguen; el listado visible no filtró Madrid. InfoJobs: la home y una búsqueda respondieron; otra URL dio 500. Indeed se usó solo para localizar. Euraxess no devolvió Madrid. COIE sin sesión. Nuevas fichas SEGULA de reciclaje fotovoltaico y refrigeración magnetocalórica, 30 h. Enagás innovación: Workday confirma jornada completa; pasa a radar con enlace oficial. La beca SEGULA de calor residual ya no está abierta.",
       "status": "parcial"
     }
   ],
