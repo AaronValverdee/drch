@@ -1,5 +1,5 @@
 {
-  "updated": "26/12/2026",
+  "updated": "27/12/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -32,7 +32,7 @@
       "status": "por_confirmar",
       "url": "https://repsol.wd3.myworkdayjobs.com/en-US/Repsol/job/Prcticas-Talent-Energy-2027---Primer-Semestre_84151-1",
       "source": "Portal de empleo de Repsol (Workday)",
-      "verified_on": "2026-12-23",
+      "verified_on": "2026-12-27",
       "first_seen": "2026-11-25"
     },
     {
@@ -57,7 +57,7 @@
       "status": "por_confirmar",
       "url": "https://iberdrola.wd3.myworkdayjobs.com/en-US/Iberdrola/job/XMLNAME------Programa-Prcticas-Alumni-2027_R-35158",
       "source": "Portal de empleo de Iberdrola (Workday)",
-      "verified_on": "2026-12-23",
+      "verified_on": "2026-12-27",
       "first_seen": "2026-11-25"
     },
     {
@@ -82,7 +82,7 @@
       "status": "por_confirmar",
       "url": "https://www.naturgy.com/programa-impulso",
       "source": "naturgy.com, programa Impulsa",
-      "verified_on": "2026-12-23",
+      "verified_on": "2026-12-27",
       "first_seen": "2026-11-25"
     },
     {
@@ -108,7 +108,7 @@
       "status": "cumple",
       "url": "https://www.talentoteca.es/finder/details/72902544/westem-practicas-para-talento-femenino-stem-digital-industries-smart-infrastructure",
       "source": "Talentoteca (FUE)",
-      "verified_on": "2026-12-26",
+      "verified_on": "2026-12-27",
       "first_seen": "2026-11-25"
     },
     {
@@ -134,7 +134,7 @@
       "status": "cumple",
       "url": "https://www.talentoteca.es/finder/details/87794817/practicas-innovacion",
       "source": "Talentoteca (FUE), programa START",
-      "verified_on": "2026-12-26",
+      "verified_on": "2026-12-27",
       "first_seen": "2026-11-25"
     },
     {
@@ -290,6 +290,31 @@
       "source": "Portal de empleo de SEGULA Technologies",
       "verified_on": "2026-12-26",
       "first_seen": "2026-12-26"
+    },
+    {
+      "id": "solaria-becas-graduados",
+      "org": "Solaria",
+      "title": "Programa de Becas Solaria – Recién graduados",
+      "location": "Madrid (sede)",
+      "modality": "no_indicado",
+      "modality_label": "No indicada",
+      "hours": "No indicadas",
+      "hours_confirmed": false,
+      "pay": "No indicada",
+      "pay_confirmed": false,
+      "deadline": "No indicada",
+      "start": "Beca de 6 meses o 1 año",
+      "fit": 3,
+      "fit_reason": "Energética de renovables y almacenamiento en Madrid. Admite último curso e Ingeniería de la Energía. No publica horas ni sueldo.",
+      "caveats": "El programa se llama de recién graduados, aunque también admite último curso. Hay que confirmar convenio, horas y remuneración.",
+      "categories": [
+        "energia"
+      ],
+      "status": "por_confirmar",
+      "url": "https://career.solariaenergia.com/jobs/8264626-programa-de-becas-solaria-recien-graduados",
+      "source": "Portal de empleo de Solaria",
+      "verified_on": "2026-12-27",
+      "first_seen": "2026-12-27"
     }
   ],
   "top5": [
@@ -323,6 +348,14 @@
       "deadline": "No indicada",
       "url": "https://enagas.wd3.myworkdayjobs.com/en-US/Portal_Externo/job/BECA-INNOVACIN-TECNOLGICA---DESCARBONIZACIN-Y-GASES-RENOVABLES---MADRID_R0003977",
       "first_seen": "2026-12-26"
+    },
+    {
+      "org": "Enagás",
+      "title": "Beca Hidrógeno",
+      "why": "Madrid y pide ingeniería química, pero es jornada completa y el trabajo es seguimiento de asociaciones, regulación y reporting, no laboratorio.",
+      "deadline": "No indicada",
+      "url": "https://enagas.wd3.myworkdayjobs.com/en-US/Portal_Externo/job/BECA-HIDRGENO---MADRID_R0003947",
+      "first_seen": "2026-12-27"
     }
   ],
   "upcoming": [
@@ -343,7 +376,7 @@
     },
     {
       "name": "UAM – Convocatorias conjuntas mensuales",
-      "detail": "El 26/12/2026 la conjunta nacional de diciembre sigue abierta del 14/12/2026 al 28/12/2026. Es contrato de investigadores y técnicos, no práctica de estudiante.",
+      "detail": "El 27/12/2026 la conjunta nacional de diciembre sigue abierta del 14/12/2026 al 28/12/2026. Es contrato de investigadores y técnicos, no práctica de estudiante.",
       "url": "https://www.uam.es/uam/investigacion/ofertas-empleo/contrato-conjuntadiciembre2026nacional"
     },
     {
@@ -496,6 +529,11 @@
     {
       "name": "Pase del 26/12/2026 · carril 0",
       "detail": "UAM diciembre sigue abierta hasta el 28/12/2026. OCDE sigue en admisión continua. IMDEA Energía: el puesto de ingeniero cierra el 31/12/2026. CERN Summer sigue al 21/01/2027. PSI sigue abierta al 31/01/2027. LinkedIn Madrid respondió; al releer fichas dio 429. Talentoteca: WeSTEM y ACCIONA Innovación siguen; el listado visible no filtró Madrid. InfoJobs: la home y una búsqueda respondieron; otra URL dio 500. Indeed se usó solo para localizar. Euraxess no devolvió Madrid. COIE sin sesión. Nuevas fichas SEGULA de reciclaje fotovoltaico y refrigeración magnetocalórica, 30 h. Enagás innovación: Workday confirma jornada completa; pasa a radar con enlace oficial. La beca SEGULA de calor residual ya no está abierta.",
+      "status": "parcial"
+    },
+    {
+      "name": "Pase del 27/12/2026 · carril 1",
+      "detail": "UAM diciembre sigue abierta hasta el 28/12/2026. OCDE sigue en admisión continua. IMDEA Energía: el puesto de ingeniero cierra el 31/12/2026. CERN Summer sigue al 21/01/2027. PSI sigue abierta al 31/01/2027. Repsol Talent Energy sigue hasta el 31/03/2027. Iberdrola Alumni sigue a tiempo parcial hasta el 30/06/2027. Naturgy Impulsa sigue abierta. Enagás Workday responde: innovación y hidrógeno a jornada completa. ACCIONA Workday responde: becas de Madrid de documentación, calidad, planificación u obra; la de mejora continua es de 35 h. Moeve: Welcome U de eventos; Analytical Innovation no aparece. Solaria: programa de becas sin horas ni sueldo. Endesa: beca en Granadilla, Canarias. Siemens WeSTEM sigue en Talentoteca.",
       "status": "parcial"
     }
   ],
