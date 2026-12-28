@@ -1,5 +1,5 @@
 {
-  "updated": "27/12/2026",
+  "updated": "28/12/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -236,7 +236,7 @@
       "status": "por_confirmar",
       "url": "https://empre.teamtailor.com/jobs/7096801-becarios-as-career-opportunities",
       "source": "Portal de empleo de EAG (Teamtailor)",
-      "verified_on": "2026-12-24",
+      "verified_on": "2026-12-28",
       "first_seen": "2026-11-25"
     },
     {
@@ -361,7 +361,7 @@
   "upcoming": [
     {
       "name": "CSIC – JAE Intro",
-      "detail": "El 24/12/2026 la sede sigue en «JAE Intro ICU 2027 (Próximamente)» y «JAE INTRO 2026 (CERRADA)». Sigue sin fecha de la convocatoria 2027. El formato de 2026 fue 20 h/semana y 600 €/mes.",
+      "detail": "El 28/12/2026 la sede sigue en «JAE Intro ICU 2027 (Próximamente)» y «JAE INTRO 2026 (CERRADA)». Sigue sin fecha de la convocatoria 2027. El formato de 2026 fue 20 h/semana y 600 €/mes.",
       "url": "https://sede.csic.gob.es/tramites/programa-jae"
     },
     {
@@ -371,12 +371,12 @@
     },
     {
       "name": "IMDEA Materiales – Research Initiation Fellowship",
-      "detail": "El 24/12/2026 la página de prácticas dice que hay 0 ofertas. La convocatoria Research Initiation Fellowship sigue sin vacantes abiertas.",
+      "detail": "El 28/12/2026 la página de prácticas dice que hay 0 ofertas. La convocatoria Research Initiation Fellowship sigue sin vacantes abiertas.",
       "url": "https://jobs.materials.imdea.org/internship"
     },
     {
       "name": "UAM – Convocatorias conjuntas mensuales",
-      "detail": "El 27/12/2026 la conjunta nacional de diciembre sigue abierta del 14/12/2026 al 28/12/2026. Es contrato de investigadores y técnicos, no práctica de estudiante.",
+      "detail": "El 28/12/2026 la conjunta nacional de diciembre sigue en «Plazo de solicitud abierto», del 14/12/2026 al 28/12/2026. Es contrato de investigadores y técnicos, no práctica de estudiante.",
       "url": "https://www.uam.es/uam/investigacion/ofertas-empleo/contrato-conjuntadiciembre2026nacional"
     },
     {
@@ -534,6 +534,11 @@
     {
       "name": "Pase del 27/12/2026 · carril 1",
       "detail": "UAM diciembre sigue abierta hasta el 28/12/2026. OCDE sigue en admisión continua. IMDEA Energía: el puesto de ingeniero cierra el 31/12/2026. CERN Summer sigue al 21/01/2027. PSI sigue abierta al 31/01/2027. Repsol Talent Energy sigue hasta el 31/03/2027. Iberdrola Alumni sigue a tiempo parcial hasta el 30/06/2027. Naturgy Impulsa sigue abierta. Enagás Workday responde: innovación y hidrógeno a jornada completa. ACCIONA Workday responde: becas de Madrid de documentación, calidad, planificación u obra; la de mejora continua es de 35 h. Moeve: Welcome U de eventos; Analytical Innovation no aparece. Solaria: programa de becas sin horas ni sueldo. Endesa: beca en Granadilla, Canarias. Siemens WeSTEM sigue en Talentoteca.",
+      "status": "parcial"
+    },
+    {
+      "name": "Pase del 28/12/2026 · carril 2",
+      "detail": "UAM diciembre sigue abierta hoy hasta el 28/12/2026. OCDE sigue en admisión continua. IMDEA Energía: el puesto de ingeniero cierra el 31/12/2026. CERN Summer sigue al 21/01/2027. PSI sigue abierta al 31/01/2027. IAEA: la práctica de medicina nuclear sigue y cierra hoy. EAG sigue a 25–30 h sin sueldo. Westinghouse: prácticas en Almaraz y L'Hospitalet, no en Madrid. CIEMAT: predoctorales y escalas, sin práctica universitaria. JAE Intro 2027 próximamente. IMDEA Materiales, 0 prácticas. Framatome IA en Pozuelo sigue a 7 h/día. ENUSA no respondió a tiempo. GDES España no lista vacantes. ENRESA: convocatorias de personal, no beca de máster.",
       "status": "parcial"
     }
   ],
@@ -1308,7 +1313,7 @@
       },
       {
         "name": "Prácticas IAEA (Viena o Seibersdorf)",
-        "detail": "Convocatoria continua, plaza a plaza, en el tablón oficial. El 25/12/2026 el tablón lista una práctica de medicina nuclear que cierra el 28/12/2026. 1.450 €/mes a jornada completa, de 3 a 12 meses. Hacen falta dos cartas firmadas.",
+        "detail": "Convocatoria continua, plaza a plaza, en el tablón oficial. El 28/12/2026 el tablón sigue listando una práctica de medicina nuclear que cierra hoy. 1.450 €/mes a jornada completa, de 3 a 12 meses. Hacen falta dos cartas firmadas.",
         "url": "https://www.iaea.org/about/employment/internships"
       }
     ],
