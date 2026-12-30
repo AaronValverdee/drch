@@ -1,5 +1,5 @@
 {
-  "updated": "29/12/2026",
+  "updated": "30/12/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -32,7 +32,7 @@
       "status": "por_confirmar",
       "url": "https://repsol.wd3.myworkdayjobs.com/en-US/Repsol/job/Prcticas-Talent-Energy-2027---Primer-Semestre_84151-1",
       "source": "Portal de empleo de Repsol (Workday)",
-      "verified_on": "2026-12-27",
+      "verified_on": "2026-12-30",
       "first_seen": "2026-11-25"
     },
     {
@@ -57,7 +57,7 @@
       "status": "por_confirmar",
       "url": "https://iberdrola.wd3.myworkdayjobs.com/en-US/Iberdrola/job/XMLNAME------Programa-Prcticas-Alumni-2027_R-35158",
       "source": "Portal de empleo de Iberdrola (Workday)",
-      "verified_on": "2026-12-27",
+      "verified_on": "2026-12-30",
       "first_seen": "2026-11-25"
     },
     {
@@ -82,7 +82,7 @@
       "status": "por_confirmar",
       "url": "https://www.naturgy.com/programa-impulso",
       "source": "naturgy.com, programa Impulsa",
-      "verified_on": "2026-12-27",
+      "verified_on": "2026-12-30",
       "first_seen": "2026-11-25"
     },
     {
@@ -108,7 +108,7 @@
       "status": "cumple",
       "url": "https://www.talentoteca.es/finder/details/72902544/westem-practicas-para-talento-femenino-stem-digital-industries-smart-infrastructure",
       "source": "Talentoteca (FUE)",
-      "verified_on": "2026-12-27",
+      "verified_on": "2026-12-30",
       "first_seen": "2026-11-25"
     },
     {
@@ -134,84 +134,33 @@
       "status": "cumple",
       "url": "https://www.talentoteca.es/finder/details/87794817/practicas-innovacion",
       "source": "Talentoteca (FUE), programa START",
-      "verified_on": "2026-12-27",
-      "first_seen": "2026-11-25"
-    },
-    {
-      "id": "sonnedix-bess",
-      "org": "Sonnedix",
-      "title": "BESS Intern (almacenamiento con baterías)",
-      "location": "Madrid",
-      "modality": "hibrido",
-      "modality_label": "Híbrido (según la empresa)",
-      "hours": "No indicadas (LinkedIn la etiqueta 'Full-time')",
-      "hours_confirmed": false,
-      "pay": "No indicada",
-      "pay_confirmed": false,
-      "deadline": "No indicada (publicada hace ~2 semanas)",
-      "start": "No indicado",
-      "fit": 3,
-      "fit_reason": "Almacenamiento con baterías: análisis de activos en operación, puesta en marcha y revisiones técnicas.",
-      "caveats": "Perfil deseado de Ingeniería Eléctrica e inglés fluido. Confirmar horas y bolsa.",
-      "categories": [
-        "almacenamiento",
-        "energia"
-      ],
-      "status": "por_confirmar",
-      "url": "https://www.linkedin.com/jobs/view/4481245305/",
-      "source": "LinkedIn",
-      "verified_on": "2026-12-26",
+      "verified_on": "2026-12-30",
       "first_seen": "2026-11-25"
     },
     {
       "id": "enertis-testing-lab",
       "org": "Enertis Applus+",
       "title": "Beca Testing – Laboratorio (módulos fotovoltaicos)",
-      "location": "Madrid",
+      "location": "San Sebastián de los Reyes (Madrid)",
       "modality": "presencial",
       "modality_label": "Presencial (laboratorio)",
-      "hours": "No indicadas (LinkedIn la etiqueta 'Full-time')",
+      "hours": "No indicadas",
       "hours_confirmed": false,
       "pay": "No indicada",
       "pay_confirmed": false,
-      "deadline": "No indicada (publicada hace ~2 semanas)",
+      "deadline": "No indicada",
       "start": "No indicado",
       "fit": 2,
       "fit_reason": "Ensayos de laboratorio de módulos fotovoltaicos y reportes técnicos, con bastante carga administrativa.",
-      "caveats": "Pide estudiar Eléctrica, Energía o Mecánica e inglés B2.",
+      "caveats": "Pide estudiar Eléctrica, Energía o Mecánica e inglés B2. La ficha oficial no publica horas ni sueldo.",
       "categories": [
         "energia",
         "investigacion"
       ],
       "status": "por_confirmar",
-      "url": "https://www.linkedin.com/jobs/view/4485524017/",
-      "source": "LinkedIn",
-      "verified_on": "2026-12-22",
-      "first_seen": "2026-11-25"
-    },
-    {
-      "id": "fisair-idi",
-      "org": "FISAIR (control de humedad)",
-      "title": "Becario/a de desarrollo e investigación (I+D+i)",
-      "location": "Madrid",
-      "modality": "presencial",
-      "modality_label": "Presencial",
-      "hours": "Horario intensivo de mañana (horas no indicadas)",
-      "hours_confirmed": false,
-      "pay": "Prácticas remuneradas (importe no indicado)",
-      "pay_confirmed": true,
-      "deadline": "No indicada (publicada el 24/11/2026)",
-      "start": "No indicado",
-      "fit": 2,
-      "fit_reason": "Departamento de I+D+i, pero las tareas son sobre todo documentales (memorias técnicas y subvenciones), en un sector ajeno a la energía.",
-      "caveats": "Orientada a FP superior o ingeniería mecánica o industrial.",
-      "categories": [
-        "investigacion"
-      ],
-      "status": "por_confirmar",
-      "url": "https://www.linkedin.com/jobs/view/4493008788/",
-      "source": "LinkedIn",
-      "verified_on": "2026-12-22",
+      "url": "https://careers.enertisapplus.com/es/jobs/8664989-beca-testing-laboratorio",
+      "source": "Portal de empleo de Enertis Applus+ (Teamtailor)",
+      "verified_on": "2026-12-30",
       "first_seen": "2026-11-25"
     },
     {
@@ -262,7 +211,7 @@
       "status": "por_confirmar",
       "url": "https://careers.segulatechnologies.com/es/annonce/4734429-beca-ingenieria-quimica-idi-procesos-quimicos-y-recuperacion-de-materiales-madrid",
       "source": "Portal de empleo de SEGULA Technologies",
-      "verified_on": "2026-12-26",
+      "verified_on": "2026-12-30",
       "first_seen": "2026-12-26"
     },
     {
@@ -288,7 +237,7 @@
       "status": "por_confirmar",
       "url": "https://careers.segulatechnologies.com/es/annonce/4734441-beca-ingenieria-industrial-idi-termodinamica-y-diseno-cad-madrid",
       "source": "Portal de empleo de SEGULA Technologies",
-      "verified_on": "2026-12-26",
+      "verified_on": "2026-12-30",
       "first_seen": "2026-12-26"
     },
     {
@@ -313,7 +262,7 @@
       "status": "por_confirmar",
       "url": "https://career.solariaenergia.com/jobs/8264626-programa-de-becas-solaria-recien-graduados",
       "source": "Portal de empleo de Solaria",
-      "verified_on": "2026-12-27",
+      "verified_on": "2026-12-30",
       "first_seen": "2026-12-27"
     }
   ],
@@ -544,6 +493,11 @@
     {
       "name": "Pase del 29/12/2026 · carril 3",
       "detail": "UAM diciembre: En evaluación, plazo cerrado el 28/12/2026. IAEA: la práctica de medicina nuclear ya no está en el tablón. OCDE sigue en admisión continua. IMDEA Energía: el puesto de ingeniero cierra el 31/12/2026. CERN Summer sigue al 21/01/2027. PSI sigue abierta al 31/01/2027. CERN Technical Studentship materiales sigue al 03/03/2027. Se retiran fichas LinkedIn sin portal oficial vivo: Framatome oxidación y 3D, ASNR MIRCOM, CEA criticidad, sûreté, calor residual y MHD, Orano embalaje. Nueva ficha ASNR AMANDE. EDF listados 403. EUROfusion 500 y TLS. PDF DAM 503. IRESNE PDF: tema 45 de compuestos orgánicos, sin ficha individual en emploi.cea.fr.",
+      "status": "parcial"
+    },
+    {
+      "name": "Pase del 30/12/2026 · carril 0",
+      "detail": "OCDE sigue en admisión continua. IMDEA Energía: el puesto de ingeniero cierra el 31/12/2026. CERN Summer sigue al 21/01/2027. PSI sigue abierta al 31/01/2027. LinkedIn Madrid respondió. Enertis: ficha oficial en Teamtailor, sin horas ni sueldo. FISAIR: LinkedIn 404 y la web oficial no lista la beca; se retira. Sonnedix: LinkedIn sigue, la web de careers no lista la vacante; se retira por falta de enlace oficial. SEGULA, WeSTEM, ACCIONA Innovación, Naturgy Impulsa, Solaria, Repsol e Iberdrola siguen. InfoJobs respondió: selección, junior eléctrico, CAPEX y FP. Indeed se usó solo para localizar. Euraxess no devolvió Madrid. COIE sin sesión. Talentoteca no filtró Madrid.",
       "status": "parcial"
     }
   ],

@@ -2,7 +2,63 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
-## 2026-12-29 · carril 3 · semana ISO 53
+## 2026-12-30 · carril 0 · semana ISO 53
+
+Plazos hasta el 20/01/2027. El carril 0 es tableros de Madrid. El primer pendiente de este carril era releer Enertis y FISAIR en LinkedIn y reintentar InfoJobs.
+
+Aplicar esta semana:
+- SEGULA, reciclaje de módulos fotovoltaicos — ficha oficial: Madrid, I+D+i, 30 h, remunerada, convenio, enero 2027. El importe no aparece. https://careers.segulatechnologies.com/es/annonce/4734429-beca-ingenieria-quimica-idi-procesos-quimicos-y-recuperacion-de-materiales-madrid
+- SEGULA, refrigeración magnetocalórica — ficha oficial: Madrid, I+D+i, 30 h, remunerada, acepta Ingeniería Química. El importe no aparece. https://careers.segulatechnologies.com/es/annonce/4734441-beca-ingenieria-industrial-idi-termodinamica-y-diseno-cad-madrid
+- Siemens WeSTEM — Talentoteca sigue: 5 h/día, 800 €, febrero 2027. https://www.talentoteca.es/finder/details/72902544/westem-practicas-para-talento-femenino-stem-digital-industries-smart-infrastructure
+- ACCIONA Energía, prácticas de innovación — Talentoteca sigue: 5 h/día, 650 €. https://www.talentoteca.es/finder/details/87794817/practicas-innovacion
+- Enertis Applus+, beca de laboratorio — ficha oficial: San Sebastián de los Reyes, ensayos de módulos fotovoltaicos. No publica horas ni sueldo. Pide Eléctrica, Energía o Mecánica. https://careers.enertisapplus.com/es/jobs/8664989-beca-testing-laboratorio
+- Naturgy Impulsa — la web oficial sigue abierta. No publica horas. https://www.naturgy.com/programa-impulso
+- Repsol Talent Energy 2027 — Workday sigue: remunerada, 500–900 € según jornada, fin de anuncio 31/03/2027. Sigue marcada Full time. https://repsol.wd3.myworkdayjobs.com/en-US/Repsol/job/Prcticas-Talent-Energy-2027---Primer-Semestre_84151-1
+- Iberdrola Alumni 2027 — sigue: part time, horario de mañana, fin de anuncio 30/06/2027. El sueldo no aparece. https://iberdrola.wd3.myworkdayjobs.com/en-US/Iberdrola/job/XMLNAME------Programa-Prcticas-Alumni-2027_R-35158
+- CERN Summer 2027 — sigue abierta y cierra el 21/01/2027 a las 23:59 de Ginebra. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+- PSI Summer 2027 — sigue abierta y cierra el 31/01/2027. https://www.psi.ch/en/summerstudents/how-to-apply
+
+Preguntar antes de aplicar:
+- SEGULA, las dos becas — el importe de la remuneración.
+- Enertis — horas y sueldo.
+- Repsol — media jornada en Technology Lab.
+- Iberdrola — el sueldo.
+- Naturgy Impulsa — las horas.
+- Solaria — horas, sueldo y si admite convenio de máster.
+
+Radar o largo plazo:
+- OCDE — el 30/12 la página sigue en admisión continua, con NEA e IEA. La republicación se mira el 31/12. https://www.oecd.org/en/about/careers/internships.html
+- IMDEA Energía — el puesto de ingeniero de planta piloto sigue con cierre el 31/12/2026. Es empleo, no práctica. https://jobs.energy.imdea.org/
+- Framatome Spain, IA en Pozuelo — Talentoteca sigue a 7 h/día y 1.050 €, incorporación febrero 2027. Sigue en radar por horas. https://www.talentoteca.es/finder/details/04885702/practicas-en-proyectos-ia-madrid
+- Enagás, innovación tecnológica — Workday sigue: jornada completa. Sigue en radar. https://enagas.wd3.myworkdayjobs.com/en-US/Portal_Externo/job/BECA-INNOVACIN-TECNOLGICA---DESCARBONIZACIN-Y-GASES-RENOVABLES---MADRID_R0003977
+- Enagás, asuntos regulatorios — LinkedIn sigue: jornada completa. Sigue en radar. https://www.linkedin.com/jobs/view/4487808298/
+- Serveo, beca de energía en Madrid — ficha oficial de gestión energética y Power BI. No publica horas. No entra: no es química ni laboratorio. https://jobs.serveo.com/job/Madrid-Beca-Energ%C3%ADa-Madrid-II-1-Madr/1375073955/
+
+Descartadas:
+- FISAIR, becario de desarrollo e investigación — el LinkedIn da 404 y la web oficial no lista la beca. https://www.linkedin.com/jobs/view/4493008788/
+- Sonnedix, BESS Intern — LinkedIn sigue; la web de careers no lista la vacante. Sin enlace oficial no se deja en la lista. https://www.linkedin.com/jobs/view/4481245305/
+- InfoJobs, prácticas energía Madrid — selección de personal, ingeniero junior eléctrico a jornada completa, CAPEX de Veolia y beca FP de NTT DATA. Fuera de perfil o de horas. https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword=practicas%20energia&provinceIds=33
+- InfoJobs, beca I+D química Madrid — 0 ofertas. https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword=beca%20I%2BD%20quimica&provinceIds=33
+- Indeed — prácticas ambientales de Iberian Mining, 5 h/día, perfil de minas y geología. No es química. https://es.indeed.com/jobs?q=pr%C3%A1cticas+energ%C3%ADa&l=Madrid
+- Indeed, beca I+D química — solo reaparece la beca de Enagás a jornada completa, ya en radar.
+- LinkedIn, otras fichas — finanzas, M&A, datos, comercial, planificación EPC, people y quality de ACCIONA. Fuera de perfil.
+- Talentoteca — el listado visible es ADE en Mahón, FP de ACCIONA o prácticas fuera de Madrid. https://www.talentoteca.es/finder/
+- SEGULA, recuperación energética — pide ingeniería eléctrica o CAD. No es química. https://careers.segulatechnologies.com/es/annonce/4745759-beca-desarrollo-de-sistema-de-recuperaciongeneracion-de-energia-electrica-madrid
+- Sostelia — expedientes CAE y documentación. No es laboratorio.
+- Amara NZero — no hay ficha oficial de prácticas en Madrid.
+
+No se pudo revisar:
+- Talentoteca — el buscador no aplicó el filtro de Madrid ni de química. Se reabrieron las fichas ya guardadas. https://www.talentoteca.es/finder/
+- Euraxess — chemistry y nuclear devolvieron ofertas de otros países o de Castellón, no de Madrid. https://euraxess.ec.europa.eu/jobs/search
+- COIE UPM — la home responde y las ofertas de dentro piden la cuenta. https://www.upm.es/
+- Sonnedix careers — la página no lista la vacante BESS. https://www.sonnedix.com/careers
+
+Pendiente para el próximo run:
+- El 31/12 comprobar si la OCDE ha republicado la vacante, y el cierre del puesto de IMDEA Energía.
+- El carril 1 del 31/12 es energéticas de Madrid. Reintentar Engie y Fertiberia cuando respondan.
+- ENUSA y GDES siguen en el carril 2. EDF, EUROfusion y el PDF del DAM siguen en el carril 3.
+
+
 
 Plazos hasta el 19/01/2027. El carril 3 es la lista C. El primer pendiente era releer las fichas internacionales de LinkedIn, reintentar EDF, EUROfusion y el PDF del DAM, y buscar una ficha individual del stage IRESNE de compuestos orgánicos.
 
