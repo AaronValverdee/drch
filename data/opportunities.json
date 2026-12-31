@@ -1,5 +1,5 @@
 {
-  "updated": "30/12/2026",
+  "updated": "31/12/2026",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -32,7 +32,7 @@
       "status": "por_confirmar",
       "url": "https://repsol.wd3.myworkdayjobs.com/en-US/Repsol/job/Prcticas-Talent-Energy-2027---Primer-Semestre_84151-1",
       "source": "Portal de empleo de Repsol (Workday)",
-      "verified_on": "2026-12-30",
+      "verified_on": "2026-12-31",
       "first_seen": "2026-11-25"
     },
     {
@@ -57,7 +57,7 @@
       "status": "por_confirmar",
       "url": "https://iberdrola.wd3.myworkdayjobs.com/en-US/Iberdrola/job/XMLNAME------Programa-Prcticas-Alumni-2027_R-35158",
       "source": "Portal de empleo de Iberdrola (Workday)",
-      "verified_on": "2026-12-30",
+      "verified_on": "2026-12-31",
       "first_seen": "2026-11-25"
     },
     {
@@ -82,7 +82,7 @@
       "status": "por_confirmar",
       "url": "https://www.naturgy.com/programa-impulso",
       "source": "naturgy.com, programa Impulsa",
-      "verified_on": "2026-12-30",
+      "verified_on": "2026-12-31",
       "first_seen": "2026-11-25"
     },
     {
@@ -108,7 +108,7 @@
       "status": "cumple",
       "url": "https://www.talentoteca.es/finder/details/72902544/westem-practicas-para-talento-femenino-stem-digital-industries-smart-infrastructure",
       "source": "Talentoteca (FUE)",
-      "verified_on": "2026-12-30",
+      "verified_on": "2026-12-31",
       "first_seen": "2026-11-25"
     },
     {
@@ -134,7 +134,7 @@
       "status": "cumple",
       "url": "https://www.talentoteca.es/finder/details/87794817/practicas-innovacion",
       "source": "Talentoteca (FUE), programa START",
-      "verified_on": "2026-12-30",
+      "verified_on": "2026-12-31",
       "first_seen": "2026-11-25"
     },
     {
@@ -262,7 +262,7 @@
       "status": "por_confirmar",
       "url": "https://career.solariaenergia.com/jobs/8264626-programa-de-becas-solaria-recien-graduados",
       "source": "Portal de empleo de Solaria",
-      "verified_on": "2026-12-30",
+      "verified_on": "2026-12-31",
       "first_seen": "2026-12-27"
     }
   ],
@@ -498,6 +498,11 @@
     {
       "name": "Pase del 30/12/2026 · carril 0",
       "detail": "OCDE sigue en admisión continua. IMDEA Energía: el puesto de ingeniero cierra el 31/12/2026. CERN Summer sigue al 21/01/2027. PSI sigue abierta al 31/01/2027. LinkedIn Madrid respondió. Enertis: ficha oficial en Teamtailor, sin horas ni sueldo. FISAIR: LinkedIn 404 y la web oficial no lista la beca; se retira. Sonnedix: LinkedIn sigue, la web de careers no lista la vacante; se retira por falta de enlace oficial. SEGULA, WeSTEM, ACCIONA Innovación, Naturgy Impulsa, Solaria, Repsol e Iberdrola siguen. InfoJobs respondió: selección, junior eléctrico, CAPEX y FP. Indeed se usó solo para localizar. Euraxess no devolvió Madrid. COIE sin sesión. Talentoteca no filtró Madrid.",
+      "status": "parcial"
+    },
+    {
+      "name": "Pase del 31/12/2026 · carril 1",
+      "detail": "OCDE: el 31/12 no se pudo releer (timeout y 403); el 30/12 seguía en admisión continua. IMDEA Energía: el puesto de ingeniero sigue listado y cierra hoy 31/12/2026. CERN Summer sigue al 21/01/2027. PSI sigue abierta al 31/01/2027. Repsol Talent Energy sigue hasta el 31/03/2027. Iberdrola Alumni sigue a tiempo parcial hasta el 30/06/2027. Naturgy Impulsa sigue abierta. Enagás Workday: innovación e hidrógeno a jornada completa. ACCIONA: el listado Workday responde; la búsqueda CXS dio 429. Moeve: no hay beca ni Analytical Innovation en el portal. Engie: la búsqueda de internship Madrid no lista puestos. Fertiberia 403. Solaria: programa de becas sin horas ni sueldo. Siemens WeSTEM y ACCIONA Innovación siguen en Talentoteca.",
       "status": "parcial"
     }
   ],
@@ -776,7 +781,7 @@
         "org": "OCDE – Nuclear Energy Agency",
         "title": "Prácticas en la NEA (admisión continua)",
         "location": "París y Boulogne-Billancourt (sede de la NEA). Híbrido posible según el equipo",
-        "deadline": "Sin plazo único. Admisión continua y la vacante se republica. Conviene mirar el formulario otra vez el 31/12/2026",
+        "deadline": "Sin plazo único. El 30/12/2026 la página seguía en admisión continua. El 31/12/2026 no se pudo releer: timeout y 403.",
         "dl_sort": "continua",
         "start": "A acordar con el equipo. El proceso puede tardar unos tres meses",
         "duration": "De 1 a 6 meses, renovable hasta 12",
@@ -1135,7 +1140,7 @@
       },
       {
         "date": "31/12/2026",
-        "event": "Comprobar si la OCDE ha republicado la vacante de prácticas (NEA / IEA)",
+        "event": "El 31/12/2026 no se pudo releer la página de prácticas de la OCDE (timeout y 403). El 30/12 seguía en admisión continua.",
         "kind": "info"
       },
       {

@@ -2,7 +2,64 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
-## 2026-12-30 · carril 0 · semana ISO 53
+## 2026-12-31 · carril 1 · semana ISO 53
+
+Plazos hasta el 21/01/2027. El carril 1 es la lista A. El primer pendiente era comprobar la OCDE y el cierre de IMDEA Energía, y reintentar Engie y Fertiberia.
+
+Aplicar esta semana:
+- Repsol Talent Energy 2027 — Workday sigue: remunerada, 500–900 € según jornada, híbrida hasta el 40 %, fin de anuncio 31/03/2027. Sigue marcada Full time. https://repsol.wd3.myworkdayjobs.com/en-US/Repsol/job/Prcticas-Talent-Energy-2027---Primer-Semestre_84151-1
+- Iberdrola Alumni 2027 — sigue: part time, horario de mañana, Madrid y otras sedes, fin de anuncio 30/06/2027. El sueldo no aparece. https://iberdrola.wd3.myworkdayjobs.com/en-US/Iberdrola/job/XMLNAME------Programa-Prcticas-Alumni-2027_R-35158
+- Naturgy Impulsa — la web oficial sigue abierta desde el 2/11. No publica horas. https://www.naturgy.com/programa-impulso
+- Siemens WeSTEM — Talentoteca sigue: 5 h/día, 800 €, febrero 2027. https://www.talentoteca.es/finder/details/72902544/westem-practicas-para-talento-femenino-stem-digital-industries-smart-infrastructure
+- ACCIONA Energía, prácticas de innovación — Talentoteca sigue: 5 h/día, 650 €. https://www.talentoteca.es/finder/details/87794817/practicas-innovacion
+- Solaria, programa de becas — ficha oficial en Madrid. Admite último curso. No publica horas ni sueldo. https://career.solariaenergia.com/jobs/8264626-programa-de-becas-solaria-recien-graduados
+- CERN Summer 2027 — sigue abierta y cierra el 21/01/2027 a las 23:59 de Ginebra. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+- PSI Summer 2027 — sigue abierta y cierra el 31/01/2027. https://www.psi.ch/en/summerstudents/how-to-apply
+
+Preguntar antes de aplicar:
+- Repsol — media jornada en Technology Lab.
+- Iberdrola — el sueldo.
+- Naturgy Impulsa — las horas.
+- Solaria — horas, sueldo y si admite convenio de máster.
+
+Radar o largo plazo:
+- OCDE — el 31/12 no se pudo releer la página: WebFetch agotó el tiempo y curl devolvió 403. No reintento. El 30/12 seguía en admisión continua. https://www.oecd.org/en/about/careers/internships.html
+- IMDEA Energía — el puesto de ingeniero de planta piloto sigue listado y cierra hoy 31/12/2026. Es empleo, no práctica. https://jobs.energy.imdea.org/
+- Enagás, innovación tecnológica — Workday sigue: jornada completa. Sigue en radar. https://enagas.wd3.myworkdayjobs.com/en-US/Portal_Externo/job/BECA-INNOVACIN-TECNOLGICA---DESCARBONIZACIN-Y-GASES-RENOVABLES---MADRID_R0003977
+- Enagás, beca de hidrógeno — Workday: Madrid, ingeniería química, jornada completa. El trabajo es asociaciones, regulación y reporting. Sigue en radar por horas. https://enagas.wd3.myworkdayjobs.com/en-US/Portal_Externo/job/BECA-HIDRGENO---MADRID_R0003947
+- ACCIONA — la web de becas sigue hablando de 6 meses y jornada parcial o completa. https://www.acciona.com/es/nuestro-proposito/trabaja-con-nosotros/graduados-becas
+- Creara, becario de consultoría estratégica — la ficha oficial sigue: 6 meses, 600–800 €, híbrido. No publica horas. Es consultoría, no laboratorio. https://www.creara.es/ofertas-de-trabajo/becario-consultoria-estrategica-sector-energia/
+
+Descartadas:
+- ACCIONA — el listado de Madrid es de IA, FP, planificación, procesos, datos, saneamiento, producción, arquitectura, selección y calidad. No hay una beca nueva de laboratorio. https://acciona.wd3.myworkdayjobs.com/ACCIONA_Employment_Channel
+- Moeve — la búsqueda de beca en Madrid y de Analytical Innovation no devuelve puestos. https://jobs.moeveglobal.com/search/?q=Analytical+Innovation
+- Endesa / Enel — la home lista técnicos de otros países, no una práctica de Madrid. https://jobs.enel.com/en_US/careers
+- Siemens — la búsqueda de internship Madrid no devolvió resultados. WeSTEM sigue en Talentoteca. https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship%20Madrid
+- Redeia — la búsqueda de beca en Madrid no devuelve vacantes. https://talento.carrerasenred.com/search/?q=beca&locationsearch=Madrid
+- Solaria, centro de control — pide recién titulado y el trabajo es mercado eléctrico. https://career.solariaenergia.com/jobs
+- Capital Energy — Personio lista parque en Palencia y Zaragoza y administración de personal en Pozuelo. No hay beca. https://capitalenergyholding.jobs.personio.com/
+- Air Liquide — el listado visible no trae una beca de Madrid. https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer
+- Nippon Gases — el portal no lista vacantes. https://nippongases.csod.com/ux/ats/careersite/1/home?c=nippongases
+- Creara — jefe de obra, analista de mercados y proyectista, además de la beca de consultoría. No hay laboratorio. https://www.creara.es/trabaja-con-nosotros/
+
+No se pudo revisar:
+- OCDE — WebFetch agotó el tiempo y curl devolvió 403. No reintento. https://www.oecd.org/en/about/careers/internships.html
+- Engie — la home responde. La búsqueda de internship Madrid no lista puestos. https://jobs.engie.com/search/?q=internship+Madrid&locationsearch=Madrid
+- Fertiberia — 403. No reintento. https://www.fertiberia.com/es/unete/
+- ACCIONA Workday CXS — 429 al buscar becas. No reintento. El listado del canal sí respondió.
+- Sonnedix careers — la página no lista vacantes. https://www.sonnedix.com/careers
+- Ignis — la página de talento no lista una práctica. https://ignis.es/talento/
+- Grenergy, Statkraft, Carburos y Linde — las páginas de empleo no listan una práctica de Madrid.
+- EDP — la home no lista vacantes. https://jobs.edp.com/
+- Omterra — la página de carreras no lista una práctica concreta. https://www.omterra.com/global/en/home/careers/working-with-us.html
+
+Pendiente para el próximo run:
+- Releer la página de prácticas de la OCDE cuando responda, para ver si se republicó.
+- El 01/01 comprobar si el puesto de IMDEA Energía sigue listado tras el cierre del 31/12.
+- Reintentar Fertiberia y la búsqueda CXS de ACCIONA cuando respondan.
+- El carril 2 del 01/01 es nuclear y laboratorios. ENUSA y GDES siguen ahí. EDF, EUROfusion y el PDF del DAM siguen en el carril 3.
+
+
 
 Plazos hasta el 20/01/2027. El carril 0 es tableros de Madrid. El primer pendiente de este carril era releer Enertis y FISAIR en LinkedIn y reintentar InfoJobs.
 
