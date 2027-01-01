@@ -2,6 +2,53 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2027-01-01 · carril 2 · semana ISO 53
+
+Plazos hasta el 22/01/2027. El día 1 del año daría carril 1 (1 % 4 = 1), igual que el 31/12. Para no repetir el carril 1, se continúa la rotación con el carril 2, nuclear y laboratorios. El primer pendiente de este carril era reintentar ENUSA y GDES. También se relee la OCDE y se comprueba si el puesto de IMDEA Energía sigue listado tras el 31/12.
+
+Aplicar esta semana:
+- EAG, beca de ingeniería — la ficha oficial sigue: Madrid, 25–30 h, jornada de mañana, convenio. No publica sueldo. Incluye el Departamento de Seguridad. https://empre.teamtailor.com/jobs/7096801-becarios-as-career-opportunities
+- CERN Summer 2027 — sigue abierta y cierra el 21/01/2027 a las 23:59 de Ginebra. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+- PSI Summer 2027 — sigue abierta y cierra el 31/01/2027. https://www.psi.ch/en/summerstudents/how-to-apply
+
+Preguntar antes de aplicar:
+- EAG — el sueldo, y que el convenio pueda ir al Departamento de Seguridad.
+
+Radar o largo plazo:
+- OCDE — el 01/01 la página volvió a leerse. Sigue en admisión continua, 1–6 meses, 1.000 €/mes en París, 40 h. La NEA y la IEA siguen en la lista. No hay una vacante nueva con plazo. https://www.oecd.org/en/about/careers/internships.html
+- IMDEA Energía — el puesto de ingeniero de planta piloto sigue listado. El plazo impreso sigue siendo el 31/12/2026 y ahora figura en proceso de evaluación. Es empleo, no práctica. https://jobs.energy.imdea.org/
+- Framatome, prácticas de IA — Talentoteca sigue: 7 h/día, 1.050 €, febrero 2027. Sigue en radar por horas y por perfil de informática. https://www.talentoteca.es/finder/details/04885702/practicas-en-proyectos-ia-madrid
+- CSIC, JAE Intro — la sede sigue en «JAE Intro ICU 2027 (Próximamente)» y «JAE INTRO 2026 (CERRADA)». https://sede.csic.gob.es/tramites/programa-jae
+
+Descartadas:
+- Westinghouse — las prácticas de España están en Almaraz y L'Hospitalet de l'Infant, fuera de Madrid. En San Sebastián de los Reyes hay puestos de plantilla, no una práctica. https://careers.westinghousenuclear.com/search/?q=intern&locationsearch=Spain
+- Framatome España — la búsqueda de Madrid en el portal oficial no devuelve ofertas. https://framatome-career.talent-soft.com/offre-de-emploi/liste-offres.aspx?LCID=1036&Keywords=Madrid
+- ENRESA — hay procesos abiertos de personal titulado, entre ellos cooperación internacional e I+D, del 29/12/2026 al 13/01/2027. No es una beca de máster. https://www.enresa.es/empleo-trabaja-con-nosotros/
+- ENUSA — la página respondió y no lista una beca. https://www.enusa.es/trabaja-con-nosotros/
+- CSN — la última convocatoria colgada sigue siendo la de 2024. https://www.csn.es/becas
+- CIEMAT — el listado es de personal, predoctorales y oposiciones. No hay práctica universitaria. https://www.ciemat.es/ofertas-de-empleo
+- IMDEA Materiales — la página de prácticas dice que hay 0 ofertas. https://jobs.materials.imdea.org/internship
+- IMDEA Nanociencia — postdoctoral y gestión. No hay práctica. https://www.nanociencia.imdea.org/es/empleo
+- UAM — las conjuntas de diciembre cerraron el 28/12. Son contratos, no prácticas de estudiante. https://www.uam.es/uam/investigacion/ofertas-empleo
+- UPM HRS4R — las ofertas destacadas están cerradas y son de personal investigador. https://web.upm.es/hrs4r/
+- UC3M, UCM, URJC y UAH — las páginas de empleo e investigación no listan una práctica de estudiante afín.
+- IDAE — solo bolsas de personal técnico y administrativo. https://www.idae.es/conozcanos/recursos-humanos/bolsas-de-trabajo
+- Técnicas Reunidas — el programa de prácticas no publica una beca concreta de Madrid. https://www.tecnicasreunidas.es/es/empleo/programas-practicas/
+- IDOM — la página dice que no hay resultados. https://www.idom.com/empleos/
+- Sener — las becas de la búsqueda están en Barcelona, Getxo, México o aeroespacial. No hay una beca nuclear o de I+D en Madrid. https://www.engineering-jobs.sener/jobs?query=beca
+- GDES — el canal de España y servicios generales no lista vacantes. https://gdes.com/corporate/es/unete-a-nuestro-equipo-gdes-corporate/
+- EAG, beca documentalista — pide Información y Documentación, no química ni nuclear. https://empre.teamtailor.com/jobs/8704783-beca-documentalista
+
+No se pudo revisar:
+- Fertiberia — 403. No reintento. https://www.fertiberia.com/es/unete/
+- ACCIONA Workday CXS — 429 al buscar becas. No reintento. https://acciona.wd3.myworkdayjobs.com/ACCIONA_Employment_Channel
+- COIE de la UPM — hace falta la cuenta. No hay sesión.
+
+Pendiente para el próximo run:
+- El carril 3 del 02/01 es internacional. EDF, EUROfusion y el PDF del DAM siguen ahí.
+- Reintentar Fertiberia y la búsqueda CXS de ACCIONA cuando respondan.
+- CERN Summer cierra el 21/01/2027. PSI Summer cierra el 31/01/2027.
+
 ## 2026-12-31 · carril 1 · semana ISO 53
 
 Plazos hasta el 21/01/2027. El carril 1 es la lista A. El primer pendiente era comprobar la OCDE y el cierre de IMDEA Energía, y reintentar Engie y Fertiberia.
