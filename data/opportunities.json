@@ -1,5 +1,5 @@
 {
-  "updated": "01/01/2027",
+  "updated": "02/01/2027",
   "profile": "Ingeniera Química, máster en Ingeniería Nuclear (UPM), experiencia en I+D de almacenamiento de energía (ICMM-CSIC)",
   "criteria": [
     "Madrid (híbrido > remoto > presencial)",
@@ -509,6 +509,11 @@
       "name": "Pase del 01/01/2027 · carril 2",
       "detail": "Rotación continuada al carril 2 por el salto de año (día 1 % 4 = 1, igual que el 31/12). OCDE: la página volvió a leerse y sigue en admisión continua; no hay una vacante nueva con plazo. IMDEA Energía: el puesto de ingeniero de planta piloto sigue listado, plazo 31/12/2026, y ahora figura en proceso de evaluación. CERN Summer sigue al 21/01/2027. PSI sigue abierta al 31/01/2027. EAG: la beca de ingeniería sigue, 25–30 h, sueldo no indicado. ENUSA respondió y no lista una beca. GDES no lista vacantes. ENRESA: proceso de personal titulado en I+D, no beca. CSN: última convocatoria 2024. CIEMAT: sin práctica universitaria. JAE Intro 2027 sigue próxima. IMDEA Materiales: 0 ofertas. Framatome IA sigue a 7 h/día. Fertiberia 403. ACCIONA CXS 429.",
       "status": "parcial"
+    },
+    {
+      "name": "Pase del 02/01/2027 · carril 3",
+      "detail": "En 2027 el carril es (día + 1) % 4, para seguir la rotación tras el carril 2 de ayer. CERN Summer sigue al 21/01/2027. PSI Summer sigue al 31/01/2027. ITER sigue imprimiendo la ola 2 del 01–28/03/2027. Las fichas internacionales ya guardadas siguen abiertas. Nuevas: ASNR, relación 234U/238U, y ASNR, lixiviación de materiales de corium. El PDF IRESNE 2027 sigue con el tema 45; emploi.cea.fr no tiene ficha individual. EDF: portada sí, listados 403. EUROfusion 500 y error de certificado. PDF del DAM 503. JRC sigue no disponible hasta el 3/01/2027 inclusive. OCDE 403. IAEA: el tablón no lista prácticas. Fertiberia 403. ACCIONA CXS 429.",
+      "status": "parcial"
     }
   ],
   "international": {
@@ -522,7 +527,7 @@
         "org": "ITER Organization",
         "title": "Internships 2027 (Categoría A: estudiantes de máster)",
         "location": "Saint-Paul-lez-Durance (Provenza)",
-        "deadline": "Primera tanda impresa: 16/11/2026–13/12/2026 (esa fecha ya pasó). Segunda tanda: 01–28/03/2027. El 29/12/2026 la página no dice que esté cerrada y sigue invitando a solicitar.",
+        "deadline": "Primera tanda impresa: 16/11/2026–13/12/2026 (esa fecha ya pasó). Segunda tanda: 01–28/03/2027. El 02/01/2027 la página no dice que esté cerrada y sigue invitando a solicitar.",
         "dl_sort": "2027-03-28",
         "start": "A acordar en la entrevista (indicarlo en la carta)",
         "duration": "Hasta 6 meses (ampliable a 1 año)",
@@ -1085,6 +1090,50 @@
         "url": "https://asnr-career.talent-soft.com/offre-de-emploi/emploi-stage-extraction-d-ions-sur-l-installation-amande-h-f_1828.aspx",
         "source": "asnr-career (TalentSoft)",
         "first_seen": "2026-12-29"
+      },
+      {
+        "id": "asnr-u234",
+        "group": "stage",
+        "country": "FR",
+        "country_label": "Francia",
+        "org": "ASNR (LT2S, Fontenay-aux-Roses)",
+        "title": "Variación de la relación 234U/238U en el medio ambiente",
+        "location": "Fontenay-aux-Roses (Altos del Sena)",
+        "deadline": "No indicado",
+        "dl_sort": "",
+        "start": "01/02/2027",
+        "duration": "No indicada",
+        "pay": "No indicada en la oferta (en Francia la gratificación es obligatoria en prácticas de más de 2 meses)",
+        "hours": "Presencial; la ficha dice que no hay teletrabajo",
+        "fit": 4,
+        "status": "abierta",
+        "why": "Radioquímica ambiental: medir la relación de actividad 234U/238U en aguas de un observatorio granítico, con ICP-MS/MS y HR-ICP-MS, para separar el uranio natural del de antiguas minas.",
+        "req": "Máster 2 o último año de ingeniería, con geoquímica isotópica, geoquímica, ciencias ambientales o química analítica. Sin teletrabajo.",
+        "url": "https://asnr-career.talent-soft.com/offre-de-emploi/emploi-stage-variation-234u-238u-dans-l-environnement_1865.aspx",
+        "source": "asnr-career (TalentSoft)",
+        "first_seen": "2027-01-02"
+      },
+      {
+        "id": "asnr-corium-lixiviacion",
+        "group": "stage",
+        "country": "FR",
+        "country_label": "Francia",
+        "org": "ASNR (L2EC, Cadarache)",
+        "title": "Lixiviación experimental de materiales representativos de un corium",
+        "location": "Cadarache (Saint-Paul-lez-Durance)",
+        "deadline": "No indicado",
+        "dl_sort": "",
+        "start": "01/03/2027",
+        "duration": "No indicada",
+        "pay": "No indicada en la oferta (en Francia la gratificación es obligatoria en prácticas de más de 2 meses)",
+        "hours": "Presencial; la ficha indica teletrabajo ocasional",
+        "fit": 4,
+        "status": "abierta",
+        "why": "Laboratorio de química de materiales: ensayos de lixiviación de cerámicas modelo de corium y análisis de las soluciones por ICP-AES o ICP-MS, con apoyo de MEB-EDX.",
+        "req": "Máster 2 o escuela de ingeniería en química, fisicoquímica, ciencia de materiales o ingeniería de procesos. Francés e inglés avanzados.",
+        "url": "https://asnr-career.talent-soft.com/offre-de-emploi/emploi-stage-etude-experimentale-de-la-lixiviation-de-materiaux-representatifs-d-un-corium-h-f_1816.aspx",
+        "source": "asnr-career (TalentSoft)",
+        "first_seen": "2027-01-02"
       }
     ],
     "extra_links": [
@@ -1118,17 +1167,17 @@
       },
       {
         "name": "JRC Traineeships (Comisión Europea)",
-        "detail": "La última convocatoria cerró el 28/10/2026. El 29/12/2026 el portal sigue diciendo que el servicio no está disponible hasta el 3/01/2027 inclusive. Próxima: fecha no publicada.",
+        "detail": "La última convocatoria cerró el 28/10/2026. El 02/01/2027 el portal sigue diciendo que el servicio no está disponible hasta el 3/01/2027 inclusive. Próxima: fecha no publicada.",
         "url": "https://recruitment.jrc.ec.europa.eu/graduate-trainees"
       },
       {
         "name": "ITER, ola 2",
-        "detail": "La página del 29/12/2026 sigue imprimiendo la segunda tanda del 01/03 al 28/03/2027. La primera tanda impresa terminó el 13/12/2026 y la página no dice que esté cerrada.",
+        "detail": "La página del 02/01/2027 sigue imprimiendo la segunda tanda del 01/03 al 28/03/2027. La primera tanda impresa terminó el 13/12/2026 y la página no dice que esté cerrada.",
         "url": "https://www.iter.org/public/jobs/internships"
       },
       {
         "name": "Prácticas IAEA (Viena o Seibersdorf)",
-        "detail": "Convocatoria continua, plaza a plaza, en el tablón oficial. El 29/12/2026 el tablón ya no lista la práctica de medicina nuclear que cerraba el 28/12/2026. No hay otra práctica de química o materiales en el listado visible. 1.450 €/mes a jornada completa, de 3 a 12 meses. Hacen falta dos cartas firmadas.",
+        "detail": "Convocatoria continua, plaza a plaza, en el tablón oficial. El 02/01/2027 el tablón lista puestos de plantilla y consultoría, no una práctica. 1.450 €/mes a jornada completa, de 3 a 12 meses. Hacen falta dos cartas firmadas.",
         "url": "https://www.iaea.org/about/employment/internships"
       }
     ],

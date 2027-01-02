@@ -2,6 +2,68 @@
 
 Lo más nuevo va arriba. El procedimiento está en `AGENTS.md`.
 
+## 2027-01-02 · carril 3 · semana ISO 53
+
+Plazos hasta el 23/01/2027. En 2027 el carril es (día + 1) % 4, para seguir la rotación después del carril 2 de ayer. El carril 3 es la lista C. El primer pendiente era reintentar EDF, EUROfusion y el PDF del DAM, y seguir buscando la ficha individual del stage IRESNE de compuestos orgánicos.
+
+Aplicar esta semana:
+- CERN Summer 2027 — sigue abierta y cierra el 21/01/2027 a las 23:59 de Ginebra. https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+- PSI Summer 2027 — sigue abierta y cierra el 31/01/2027. https://www.psi.ch/en/summerstudents/how-to-apply
+- ASNR, relación 234U/238U — ficha oficial nueva en el informe. Fontenay-aux-Roses, inicio 01/02/2027. ICP-MS. El sueldo no aparece. https://asnr-career.talent-soft.com/offre-de-emploi/emploi-stage-variation-234u-238u-dans-l-environnement_1865.aspx
+- ASNR, lixiviación de materiales de corium — ficha oficial nueva en el informe. Cadarache, inicio 01/03/2027. Química de materiales e ICP. El sueldo no aparece. https://asnr-career.talent-soft.com/offre-de-emploi/emploi-stage-etude-experimentale-de-la-lixiviation-de-materiaux-representatifs-d-un-corium-h-f_1816.aspx
+- CERN Technical Studentship 2027-2, Material & Surface Science — abierta, 3.486 CHF/mes, cierra el 03/03/2027. https://careers.cern/jobs/tsc-ms/
+- ASNR, tritio orgánicamente ligado en Orsay — la ficha oficial sigue, inicio 01/02/2027. https://asnr-career.talent-soft.com/offre-de-emploi/emploi-stage-bac-5-etude-prealable-a-l-etude-de-la-degradation-thermique-pour-la-speciation-du-tritium-h-f_1771.aspx
+- CEA Saclay, hidrógeno en vainas de circonio — la ficha oficial sigue, 5–6 meses, inicio 01/02/2027. https://www.emploi.cea.fr/offre-de-emploi/emploi-effet-des-defauts-d-irradiation-sur-la-vitesse-de-relachement-de-l-hydrogene-des-gaines-en-alliages-h-f_42365.aspx
+- PSI, polímeros porosos para imanes — la ficha oficial sigue, 3 meses, 100 %. https://www.psi.ch/en/hr/job-opportunities/75648-trainee-for-the-screening-of-porous-polymer-materials-for
+
+Preguntar antes de aplicar:
+- ASNR 234U/238U y ASNR lixiviación de corium — el sueldo no está en la ficha.
+- ASNR tritio, ASNR microplásticos, CEA vainas, PSI polímeros y ASNR AMANDE — el sueldo no está en la ficha.
+- CERN Technical Studentship — la ficha no indica las horas semanales.
+
+Radar o largo plazo:
+- ITER — la página del 02/01 sigue imprimiendo la ola 2 del 01/03 al 28/03/2027. La ola 1 impresa terminó el 13/12 y la página no dice que esté cerrada. https://www.iter.org/public/jobs/internships
+- IAEA — el 02/01 el tablón lista puestos de plantilla y consultoría, no una práctica. Austria no tiene bandera en el informe. https://iaea.taleo.net/careersection/ex/jobsearch.ftl
+- SCK CEN — el catálogo sigue con temas de residuos orgánicos y materiales. https://www.sckcen.be/en/thesis-and-internship-topics
+- Andra — el stage de análisis de coeficientes de resuspensión sigue. https://andra-career.talent-soft.com/offre-de-emploi/emploi-stage-analyse-critique-surete-nucleaire-f-h_681.aspx
+- Framatome — la química del sodio y el grenaillage siguen en el portal oficial. https://framatome-career.talent-soft.com/offre-de-emploi/emploi-stage-ingenieur-chimie-du-sodium-f-h_28297.aspx
+- CERN Short Term, química y materiales — sigue abierta y cierra el 01/11/2027. https://careers.cern/jobs/short-term-internship-2027-chemical-materials-process-engineering/
+- EPFL LRS y PSI LNM — siguen sin convocatoria; solo contacto. No se escribe.
+
+Descartadas:
+- CEA IRESNE, compuestos orgánicos en matrices nucleares — el PDF de 2027 sigue con el tema 45; emploi.cea.fr no tiene ficha individual de stage. La búsqueda de Orbitrap da 0. https://www.cea.fr/energies/iresne/Documents/6%20Carri%C3%A8re/Offres%20de%20stages%20IRESNE%202027%20-%20Fr%20&%20Eng.pdf
+- ASNR, ensayos de arranque de reactores de investigación — pide francés lengua materna y es una síntesis, no laboratorio. https://asnr-career.talent-soft.com/offre-de-emploi/emploi-stage-bac-5-etat-des-connaissances-des-essais-de-demarrage-des-reacteurs-de-recherche-h-f_1890.aspx
+- ASNR, bomba electroquímica de oxígeno — el perfil pedido es BUT, no máster. https://asnr-career.talent-soft.com/offre-de-emploi/emploi-stage-qualification-d-un-equipement-de-generation-d-oxygene-par-pompe-electrochimique-h-f_1823.aspx
+- ASNR, transporte de gas en medio poroso — modelización y software, perfil de mecánica o informática. https://asnr-career.talent-soft.com/offre-de-emploi/emploi-stage-modelisation-du-transport-de-gaz-en-milieu-poreux-h-f_1877.aspx
+- Framatome, modelización de proceso en Jarrie — control de una columna de destilación de circonio, perfil de control y señal. https://framatome-career.talent-soft.com/offre-de-emploi/emploi-stage-ingenieur-r-d-modelisation-procede-f-h_28689.aspx
+- PSI, impresión 3D de cerámica — estructura de acelerador, no combustible ni residuos. https://www.psi.ch/en/hr/job-opportunities/75563-trainee-for-ceramic-3d-printing
+- F4E — sigue en «applications are now closed». https://fusionforenergy.europa.eu/traineeships/
+- newcleo — la búsqueda de intern no lista una práctica. https://careers.newcleo.com/
+- IPP — el tablón de vacantes no devuelve puestos. https://www.ipp.mpg.de/2702379/mpg
+- UKAEA — Year in Industry está abierto; FOSTER es para estudiantes británicos. El Reino Unido no tiene bandera en el informe. https://careers.ukaea.uk/early-careers/
+- CEA Grenoble, química orgánica — ya descartada: no es nuclear. https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-bac5-chimie-organique-h-f_42064.aspx
+
+No se pudo revisar:
+- EDF — la portada de edf-recrute responde. Los listados de ofertas dan 403. No se añadió ninguna ficha. https://www.edf.fr/edf-recrute
+- EUROfusion — WebFetch 500 y curl con error de certificado. https://euro-fusion.org/programme/training-and-education/
+- CEA DAM — el PDF del catálogo 2027 devolvió 503. https://www-dam.cea.fr/dam/wp-content/uploads/2026/10/Livret.StagesDAM.2027.pdf
+- OCDE — curl devolvió 403. No reintento. El 01/01 seguía en admisión continua. https://www.oecd.org/en/about/careers/internships.html
+- JRC — el portal sigue diciendo que el servicio no está disponible hasta el 3/01/2027 inclusive. https://recruitment.jrc.ec.europa.eu/graduate-trainees
+- KIT — la URL de ofertas de AGENTS.md da 404. https://www.pse.kit.edu/english/karriere/joboffer.php
+- Jimmy — Welcome to the Jungle da 404. https://www.welcometothejungle.com/en/companies/jimmy
+- Stellaria — Welcome to the Jungle no devolvió el listado. La web corporativa no lista una práctica. https://www.stellaria.fr/
+- Orano — la home de empleo no lista vacantes en el HTML. https://jobs.orano.group/en_US/jobs
+- NRG PALLAS — la home habla de prácticas y no lista una vacante concreta. https://www.werkenbijnrgpallas.nl/
+- Fertiberia — 403. No reintento. https://www.fertiberia.com/es/unete/
+- ACCIONA Workday CXS — 429 al buscar becas. No reintento. https://acciona.wd3.myworkdayjobs.com/ACCIONA_Employment_Channel
+
+Pendiente para el próximo run:
+- El carril 0 del 03/01 es tableros de Madrid.
+- Reintentar EDF, EUROfusion y el PDF del DAM.
+- Seguir buscando ficha individual CEA del stage IRESNE de compuestos orgánicos.
+- El 04/01 volver a mirar el portal del JRC, cuando termine la indisponibilidad impresa.
+- CERN Summer cierra el 21/01/2027. PSI Summer cierra el 31/01/2027.
+
 ## 2027-01-01 · carril 2 · semana ISO 53
 
 Plazos hasta el 22/01/2027. El día 1 del año daría carril 1 (1 % 4 = 1), igual que el 31/12. Para no repetir el carril 1, se continúa la rotación con el carril 2, nuclear y laboratorios. El primer pendiente de este carril era reintentar ENUSA y GDES. También se relee la OCDE y se comprueba si el puesto de IMDEA Energía sigue listado tras el 31/12.
